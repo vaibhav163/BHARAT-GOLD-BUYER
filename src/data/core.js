@@ -237,8 +237,8 @@ B("can-i-sell-gold-without-bill-in-delhi", "/images/blog-6.webp", "Selling Guide
       
       "Not having an original gold purchase bill should not stop you from understanding the value of your jewellery. Visit Bharat Gold Buyer in South Extension, Delhi, for transparent gold testing, clear valuation and a hassle-free selling experience."
     ]),
-
-B("how-to-sell-gold-safely-in-delhi", "/images/blog-7.webp", "Selling Guide", "2026-11-29", "8 min read",
+    
+B("how-to-sell-gold-safely-in-delhi", "/images/blog-3.webp", "Selling Guide", "2026-11-29", "8 min read",
     "How to Sell Gold Safely in Delhi and Get a Fair Price | Bharat Gold Buyer",
     "How to Sell Gold Safely in Delhi and Get a Fair Price",
     "Learn how to sell gold safely in Delhi, calculate old gold value, understand purity testing and deductions, compare buyers and get a fair price for your jewellery.",
