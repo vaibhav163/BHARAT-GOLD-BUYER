@@ -406,3 +406,25 @@ footer{background:#2E1A0C !important;}
 .f-col a:hover{color:#E9B949;}
 .footer-bottom{color:rgba(255,246,224,0.6);border-top-color:rgba(233,185,73,0.25);}
 .cookie-settings-link{color:rgba(255,246,224,0.7);}
+
+/* Lead popup v2 (2026-11-30) — photo header, business-name heading, two-column fields, consent, rust submit */
+.popup-v2{max-width:640px}
+.popup-v2 .popup-media img{width:100%;height:220px;object-fit:cover;display:block}
+.popup-v2 .popup-close{background:rgba(10,10,10,.55);z-index:2}
+.popup-v2 .popup-close:hover{background:rgba(10,10,10,.8)}
+.popup-v2 .popup-body{padding:20px 26px 24px}
+.popup-v2 .popup-body h3{text-align:center;font-size:24px;margin:0 0 4px}
+.popup-sub{text-align:center;color:#7a6a55;font-size:13.5px;margin:0 0 8px;font-family:'Poppins',sans-serif}
+.popup-v2 .popup-body label{display:grid;gap:5px;font-weight:600;font-size:13.5px}
+.popup-v2 .popup-body input,.popup-v2 .popup-body select{border:0;border-bottom:1.5px solid rgba(199,154,10,.35);border-radius:0;background:transparent;padding:9px 2px;font-size:14px}
+.popup-v2 .popup-body input:focus,.popup-v2 .popup-body select:focus{outline:none;border-bottom-color:#bc5a1e}
+.popup-v2 .leadpop-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.popup-v2 .leadpop-phone{display:flex;align-items:center;gap:8px;border-bottom:1.5px solid rgba(199,154,10,.35)}
+.popup-v2 .leadpop-phone input{border:0!important;flex:1;min-width:0}
+.popup-v2 .leadpop-cc{background:#f3e7d7;border-radius:6px;padding:4px 9px;font-weight:700;font-size:.85rem;white-space:nowrap}
+.popup-v2 .leadpop-consent{display:flex!important;gap:9px;align-items:flex-start;font-weight:400!important;font-size:.78rem;color:#7a6a55;line-height:1.45}
+.popup-v2 .leadpop-consent input{width:16px;height:16px;margin-top:2px;flex:0 0 auto;accent-color:#bc5a1e;border:0!important;padding:0!important}
+.popup-v2 .leadpop-submit{background:#bc5a1e;color:#fff;border:0;padding:14px;border-radius:9px;font-weight:700;font-size:1rem;cursor:pointer;width:100%;font-family:'Poppins',sans-serif}
+.popup-v2 .leadpop-submit:hover{background:#a34e18}
+.popup-v2 .popup-note{text-align:center}
+@media (max-width:560px){.popup-v2 .leadpop-grid{grid-template-columns:1fr}.popup-v2 .popup-media img{height:170px}}

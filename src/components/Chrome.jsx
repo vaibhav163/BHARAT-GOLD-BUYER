@@ -103,32 +103,67 @@ export function LeadPopup() {
   }, []);
   const close = () => setOpen(false);
   const onSubmit = makeSubmitHandler(
-    (form) => "Free Gold Valuation Request — wants to sell: " + ((form.item && form.item.value) || "Gold Jewellery"),
+    (form) => {
+      const bits = ["Free Gold Valuation Request — wants to sell: " + ((form.item && form.item.value) || "Gold Jewellery")];
+      if (form.email && form.email.value.trim()) bits.push("Email: " + form.email.value.trim());
+      if (form.message && form.message.value.trim()) bits.push("Message: " + form.message.value.trim());
+      if (form.consent && form.consent.checked) bits.push("Consent: Yes — call/SMS/email/WhatsApp.");
+      return bits.join(" · ");
+    },
     setStatus,
     () => setTimeout(close, 1500)
   );
   return (
     <div className={"popup-overlay" + (open ? " open" : "")} id="lead-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title"
       onClick={(e) => { if (e.target === e.currentTarget) close(); }}>
-      <div className="popup-modal">
+      <div className="popup-modal popup-v2">
         <button className="popup-close" aria-label="Close popup" onClick={close}>×</button>
-        <div className="popup-head">
-          <div className="p-tag">Free &amp; No Obligation</div>
-          <h3 id="popup-title">Get Your Free Gold Valuation</h3>
-          <p>Find out what your gold is worth at today's rate.</p>
+        <div className="popup-media" aria-hidden="true">
+          <img src="/images/about-gold.webp" alt="" />
         </div>
         <div className="popup-body">
+          <h3 id="popup-title">Bharat Gold Buyer</h3>
+          <p className="popup-sub">Get the best value for your gold today with our expert assistance.</p>
           <form id="lead-popup-form" onSubmit={onSubmit}>
-            <input type="text" name="name" placeholder="Your Full Name" required />
-            <input type="tel" name="phone" placeholder="Mobile Number" required pattern="[0-9]{10}" maxLength="10" />
-            <select name="item" defaultValue="Gold Jewellery" aria-label="What do you want to sell?">
-              <option>Gold Jewellery</option>
-              <option>Silver Items</option>
-              <option>Diamond Jewellery</option>
-              <option>Gold / Silver Coins</option>
-              <option>Other</option>
-            </select>
-            <button type="submit" className="btn-gold">Get Free Valuation</button>
+            <label>
+              What do you want to sell?
+              <select name="item" defaultValue="Gold Jewellery" aria-label="What do you want to sell?">
+                <option>Gold Jewellery</option>
+                <option>Silver Items</option>
+                <option>Diamond Jewellery</option>
+                <option>Gold / Silver Coins</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <div className="leadpop-grid">
+              <label>
+                Your Name
+                <input type="text" name="name" placeholder="Your Full Name" required autoComplete="name" />
+              </label>
+              <label>
+                Your Mobile Number
+                <span className="leadpop-phone">
+                  <span className="leadpop-cc">+91</span>
+                  <input type="tel" name="phone" placeholder="10-digit mobile number" required pattern="[0-9]{10}" maxLength="10" autoComplete="tel" />
+                </span>
+              </label>
+              <label>
+                Your Email Address
+                <input type="email" name="email" placeholder="you@example.com" autoComplete="email" />
+              </label>
+              <label>
+                Message
+                <input type="text" name="message" placeholder="I want to sell…" />
+              </label>
+            </div>
+            <label className="leadpop-consent">
+              <input type="checkbox" name="consent" defaultChecked required />
+              <span>
+                I authorize company representatives to Call, SMS, Email or WhatsApp me about its products and offers.
+                This consent overrides any registration for DNC/NDNC.
+              </span>
+            </label>
+            <button type="submit" className="leadpop-submit">Submit</button>
           </form>
           <p className="popup-note" id="popup-status"><EnquiryStatus status={status} defaultText="We'll call you back — no spam, ever." /></p>
         </div>
