@@ -1,0 +1,43 @@
+<!-- Mobile bottom bar -->
+<nav class="mobilebar" aria-label="Quick actions">
+  <a href="tel:+919990780499"><span class="mi">☎</span>Call Now</a>
+  <a href="https://wa.me/919990780499" target="_blank" rel="noopener"><span class="mi">✆</span>WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Bharat+Gold+Buyer+South+Extension+New+Delhi" target="_blank" rel="noopener"><span class="mi">⌖</span>Directions</a>
+  <button type="button" id="barChat"><span class="mi">✦</span>AI Assistant</button>
+</nav>
+
+<!-- AI Assistant -->
+<button class="chatbtn" id="chatBtn" aria-label="Open Bharat Gold Buyer AI Assistant">✦ AI Assistant</button>
+<div class="chatpanel" id="chatPanel" role="dialog" aria-label="Bharat Gold Buyer AI Assistant">
+  <div class="chathead"><strong>Bharat Gold Buyer AI Assistant</strong><small>AI assistant · South Extension, New Delhi · 10 AM–8 PM, all 7 days</small></div>
+  <div class="chatbody" id="chatBody"></div>
+  <p class="chatnote">Preview note: this assistant currently answers from our approved business information. Full generative AI (OpenAI API) activation is a next-phase configuration step.</p>
+  <div class="quick" id="chatQuick"></div>
+  <form class="chatform" id="chatForm"><input id="chatInput" type="text" placeholder="Ask about selling gold, documents, rates…" aria-label="Type your question"><button type="submit">Send</button></form>
+  <div class="chatactions">
+    <a href="tel:+919990780499" style="background:var(--maroon);color:#f5ead2">Call +91 9990780499</a>
+    <a href="https://wa.me/919990780499" target="_blank" rel="noopener" style="background:var(--gold);color:#300B0B">WhatsApp</a>
+  </div>
+</div>
+
+<!-- Promo popup: shows once per session, 5 seconds after landing on the homepage -->
+<div class="popup-backdrop" id="promoPopup" hidden>
+  <div class="popup-card" role="dialog" aria-modal="true" aria-label="Sell your old gold, silver and diamonds — free valuation at Bharat Gold Buyer, South Extension">
+    <button class="popup-close" id="promoClose" type="button" aria-label="Close popup">✕</button>
+    <div class="popup-media"><img src="assets/photo-gold.webp" alt="Traditional Indian gold necklace, bangles and gold bars on dark maroon velvet" width="1024" height="1024" loading="lazy"></div>
+    <div class="popup-body">
+      <img class="popup-logo" src="assets/logo.png" alt="Bharat Gold Buyer circular logo" width="112" height="112">
+      <p class="eyebrow" style="margin-bottom:6px">Bharat Gold Buyer · South Extension</p>
+      <h2>Sell Your Old Gold, Silver &amp; Diamonds</h2>
+      <p class="popup-sub">Free German Karat Meter purity testing, transparent valuation and instant payment at our South Extension branch. No obligation to sell.</p>
+      <div class="popup-trust"><span>5+ Years</span><span>2000+ Customers</span><span>Open All 7 Days</span></div>
+      <div class="popup-ctas">
+        <a class="btn btn-gold" href="#enquiry" id="promoValuation">Get Free Valuation</a>
+        <div class="row2">
+          <a class="btn btn-maroon" href="tel:+919990780499" id="promoCall">Call Now</a>
+          <a class="btn btn-outline" href="https://wa.me/919990780499" target="_blank" rel="noopener" id="promoWhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
