@@ -1,7 +1,19 @@
 # Bharat Gold Buyer — React (SSG) Build
 
 Vite 5 + React 18, prerendered to real static HTML, **clean URLs** (no `.html`).
-**52 pages + 404** — core, services, keyword/local-intent, 13 Delhi area pages, 5 blogs.
+**72 pages + 404** — core, services, keyword/local-intent, 25 Delhi area pages, 8 blogs.
+
+## Page expansion — 2026-12-06
+
+20 pages added on the existing templates (no design or fact changes): 12 area pages
+(CR Park, Green Park, Sarita Vihar, Okhla, Jasola, Badarpur, Khanpur, Sangam Vihar,
+Chirag Delhi, Sheikh Sarai, Panchsheel Park, Vasant Kunj — all "areas we serve",
+one South Extension branch), 5 service/keyword pages (/gold-coin-buyer-in-delhi,
+/silver-buyer-in-delhi, /diamond-buyer-in-delhi, /sell-gold-near-me,
+/sell-inherited-gold) and 3 blogs (purity checks at home, best time to sell old
+gold, selling inherited gold jewellery). Header locations menu, homepage areas,
+/our-locations, footer, sitemap page and sitemap.xml all pick the new pages up
+from `AREAS` (config) and `BLOGS` (core data) automatically.
 
 ## Dark redesign — 2026-12-06
 
@@ -37,7 +49,7 @@ npm run preview  -> bane hue dist/ ko local par dekhne ke liye
    and main `.html` → clean-URL 301 redirects.
 
 ## After deploy — indexing (owner's steps)
-- Submit the sitemap in Google Search Console: `https://www.bharatgoldbuyer.com/sitemap.xml` (52 URLs).
+- Submit the sitemap in Google Search Console: `https://www.bharatgoldbuyer.com/sitemap.xml` (72 URLs).
 - Request indexing first for: homepage, /sell-gold, /gold-rate-today, /gold-buyer-near-me,
   /gold-buyer-in-south-extension, /sell-gold-in-south-delhi.
 - Do **one real test enquiry** from the live site and confirm the email arrives.

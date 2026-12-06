@@ -28,7 +28,7 @@ export function GoldBuyerNearMePage() {
       ["Should I sell to the closest buyer or compare?", "Compare — testing is free at genuine buyers. Get your purity tested once, note the exact karat and net weight, then compare final payable amounts from two buyers on the same day, since rates move daily."],
       ["How do I find a scrap gold buyer near me?", "Look for a dedicated gold buyer that accepts broken and scrap gold and tests it by machine. We accept scrap gold, broken jewellery and loose pieces at our South Extension branch."],
       F[9]]}
-    faqPrefix="gbnm" related={[rel.sell, rel.rate, rel.safe]} showAreas />;
+    faqPrefix="gbnm" related={[["/sell-gold-near-me", "Sell Gold Near Me", "Selling gold locally in South Delhi, done properly."], rel.sell, rel.rate, rel.safe]} showAreas />;
 }
 
 export function BestGoldBuyerDelhiPage() {
@@ -61,7 +61,7 @@ export function OldGoldBuyerDelhiPage() {
       ["Is old gold paid less than new gold?", "No. Gold is paid by weight and purity, not by age or design."],
       ["Can I sell inherited gold without a bill?", "Yes. One photo ID is enough (PAN above ₹2 lakh). The machine test decides purity and value."],
       F[1], F[4]]}
-    faqPrefix="ogd" related={[["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], rel.rate, rel.safe]} showServices />;
+    faqPrefix="ogd" related={[["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], ["/sell-inherited-gold", "Sell Inherited Gold", "Documents and family-consent points for inherited jewellery."], rel.rate, rel.safe]} showServices />;
 }
 
 export function WhereToSellGoldPage() {

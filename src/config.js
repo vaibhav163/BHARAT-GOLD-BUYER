@@ -20,7 +20,7 @@ export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Bharat+
 export const MAP_EMBED = "https://www.google.com/maps?q=Bharat%20Gold%20Buyer%2C%20Wazir%20Nagar%2C%20South%20Extension%2C%20New%20Delhi&output=embed";
 export const GTM = ""; // not set for Bharat yet \u2014 tracking is dataLayer-only until the owner provides an ID
 export const GVERIFY = ""; // not set for Bharat yet
-export const LASTMOD = "2026-11-18";
+export const LASTMOD = "2026-12-06";
 export const ADDRESS_LINE = `${STREET}, ${CITY}, ${REGION} ${PIN}, India`;
 export const IMG = {
   hero: "/images/photo-gold.webp",
@@ -54,6 +54,18 @@ export const AREAS = [
   ["gold-buyer-in-nehru-place", "Nehru Place"],
   ["gold-buyer-in-kalkaji", "Kalkaji"],
   ["gold-buyer-in-malviya-nagar", "Malviya Nagar"],
+  ["gold-buyer-in-cr-park", "CR Park"],
+  ["gold-buyer-in-green-park", "Green Park"],
+  ["gold-buyer-in-sarita-vihar", "Sarita Vihar"],
+  ["gold-buyer-in-okhla", "Okhla"],
+  ["gold-buyer-in-jasola", "Jasola"],
+  ["gold-buyer-in-badarpur", "Badarpur"],
+  ["gold-buyer-in-khanpur", "Khanpur"],
+  ["gold-buyer-in-sangam-vihar", "Sangam Vihar"],
+  ["gold-buyer-in-chirag-delhi", "Chirag Delhi"],
+  ["gold-buyer-in-sheikh-sarai", "Sheikh Sarai"],
+  ["gold-buyer-in-panchsheel-park", "Panchsheel Park"],
+  ["gold-buyer-in-vasant-kunj", "Vasant Kunj"],
 ];
 
 export const SERVICES = [

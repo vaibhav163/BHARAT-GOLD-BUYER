@@ -42,6 +42,26 @@ Base: https://www.bharatgoldbuyer.com
 | 36 | German Karat Meter vs old purity test | `/blog-german-karat-meter-vs-old-purity-test` |
 | 37 | How gold price is calculated | `/blog-how-gold-price-is-calculated` |
 | 38 | Documents needed to sell gold | `/blog-documents-needed-to-sell-gold` |
+| 39 | Gold buyer in CR Park (Chittaranjan Park) | `/gold-buyer-in-cr-park` |
+| 40 | Gold buyer in Green Park | `/gold-buyer-in-green-park` |
+| 41 | Gold buyer in Sarita Vihar | `/gold-buyer-in-sarita-vihar` |
+| 42 | Gold buyer in Okhla | `/gold-buyer-in-okhla` |
+| 43 | Gold buyer in Jasola | `/gold-buyer-in-jasola` |
+| 44 | Gold buyer in Badarpur | `/gold-buyer-in-badarpur` |
+| 45 | Gold buyer in Khanpur | `/gold-buyer-in-khanpur` |
+| 46 | Gold buyer in Sangam Vihar | `/gold-buyer-in-sangam-vihar` |
+| 47 | Gold buyer in Chirag Delhi | `/gold-buyer-in-chirag-delhi` |
+| 48 | Gold buyer in Sheikh Sarai | `/gold-buyer-in-sheikh-sarai` |
+| 49 | Gold buyer in Panchsheel Park | `/gold-buyer-in-panchsheel-park` |
+| 50 | Gold buyer in Vasant Kunj | `/gold-buyer-in-vasant-kunj` |
+| 51 | Gold coin buyer in Delhi | `/gold-coin-buyer-in-delhi` |
+| 52 | Silver buyer in Delhi | `/silver-buyer-in-delhi` |
+| 53 | Diamond buyer in Delhi | `/diamond-buyer-in-delhi` |
+| 54 | Sell gold near me | `/sell-gold-near-me` |
+| 55 | Sell inherited gold / estate gold | `/sell-inherited-gold` |
+| 56 | How to check gold purity at home | `/blog-how-to-check-gold-purity-at-home` |
+| 57 | Best time to sell old gold | `/blog-best-time-to-sell-old-gold` |
+| 58 | Sell inherited gold jewellery (guide) | `/blog-sell-inherited-gold-jewellery` |
 
 ## Notes
 - Every area page states plainly that Bharat Gold Buyer has **one branch only**

@@ -46,6 +46,7 @@ export const SellOldGoldPage = make({
     "Gold does not expire. An old 22K piece contains the same gold as a new 22K piece, and at Bharat Gold Buyer it is paid by the same formula: <strong>tested purity × weight × the day's market rate</strong>. Age, design and fashion do not reduce the metal value of your jewellery.",
     "Most old and inherited gold has no purchase bill — that is normal and accepted. You only need one valid photo ID (and PAN for transactions of ₹2 lakh and above). The German Karat Meter test decides the purity in front of you, whether or not the piece carries a hallmark.",
     "If your old jewellery has stones, the gold is tested and weighed, set diamonds are evaluated separately and included, and we show you how each part was treated before you decide.",
+    'If the pieces came to you from a parent or grandparent, our <a href="/sell-inherited-gold">sell inherited gold</a> page covers the documents and family-consent points specific to inherited jewellery.',
   ],
   faqs: [
     ["Can I sell old gold without a purchase bill?", "Yes. Most old and inherited gold has no bill. You only need one valid photo ID (Aadhaar, Voter ID, Driving Licence or Passport) — and PAN for transactions of ₹2 lakh and above. Value is decided by tested purity and weight, not paperwork."],
@@ -63,6 +64,7 @@ export const SellSilverPage = make({
     "Bharat Gold Buyer buys silver in all its common forms: jewellery, utensils, pooja articles, coins and gift items. Each item is weighed in front of you and valued by its silver content at the day's silver rate, with the calculation explained before you decide.",
     "Tarnished or blackened silver is not worth less — tarnish is surface oxidation only, and the silver underneath is unchanged. Broken silver items are likewise valued by content and weight, not condition.",
     "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free and carry no obligation.",
+    'For a fuller guide to choosing a buyer and checking purity grades, see our <a href="/silver-buyer-in-delhi">silver buyer in Delhi</a> page.',
   ],
   faqs: [
     ["Do you buy silver utensils and pooja articles?", "Yes — glasses, plates, bowls, lamps, idols and complete pooja sets are all accepted and valued by weight and purity."],
@@ -80,6 +82,7 @@ export const SellDiamondsPage = make({
     "A diamond's value rests on its cut, colour, clarity and carat weight. At Bharat Gold Buyer, trained staff evaluate each stone carefully and explain the grading to you, so you understand what your diamond is and why it is valued as it is.",
     "The gold or platinum setting is <strong>not</strong> ignored: the metal is tested and weighed separately, and both figures — stone and setting — are included in your offer. A certificate helps the evaluation, but uncertified diamonds are accepted and graded in the same way.",
     "When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation. Evaluation is free and there is no obligation to sell.",
+    'See also our <a href="/diamond-buyer-in-delhi">diamond buyer in Delhi</a> page for how the 4Cs and resale evaluation work in practice.',
   ],
   faqs: [
     ["Do I need a certificate to sell my diamond?", "No. A certificate helps, but our staff can evaluate uncertified diamonds as well and will explain the grading to you."],
@@ -97,6 +100,7 @@ export const SellCoinsPage = make({
     "Coins are among the simplest items to value honestly: weight, purity and the day's rate decide the figure, and all three are shown to you. Sealed packing and bills help, but loose coins and bars are accepted after a free purity test at the counter.",
     "Temple and commemorative coins are valued on their metal content in the same way as investment coins. Plated coins, which carry negligible precious-metal content, will be tested free and we will tell you honestly what they are.",
     "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt.",
+    'Searching specifically for a coin buyer? See our dedicated <a href="/gold-coin-buyer-in-delhi">gold coin buyer in Delhi</a> page for how bank, temple and commemorative coins are graded and paid.',
   ],
   faqs: [
     ["Do you buy coins and bars without the original bill or packing?", "Yes. Sealed packing and bills help, but loose coins and bars are accepted after a free purity test."],
@@ -190,6 +194,92 @@ export const InstantCashPage = make({
     ["Is bank transfer available for all amounts?", "Yes. Bank transfer is available for any transaction, and recommended for larger ones. You receive the transfer confirmation and a proper receipt before you leave."],
     ["Do I get any document for the payment?", "Yes — every sale is completed with documentation and a receipt recording what was sold, its tested purity and weight, and the amount paid."],
     F[0]],
+});
+
+export const GoldCoinBuyerDelhiPage = make({
+  cname: "Gold Coin Buyer in Delhi", slug: "gold-coin-buyer-in-delhi", faqPrefix: "gcb",
+  h1: "Gold Coin Buyer in Delhi — Sell Gold Coins at Our South Extension Branch",
+  intro: "Gold coin buyer in South Delhi — bank, investment, temple and commemorative gold coins valued by weight, tested purity and the day's market rate, in front of you.",
+  bullets: ["Bank and investment gold coins of all weights", "Temple and commemorative gold coins", "Gold coins in sealed packing or loose", "Silver coins and gold/silver bars also bought"],
+  detailH2: "How Gold Coins Are Valued",
+  paras: [
+    "A gold coin's value is its metal: <strong>weight × tested purity × the day's market rate</strong>. Coins are the most standardised gold you can own — most are struck at 24K (99.9%) or 22K (91.6%) — but the German Karat Meter still confirms the purity of every coin on screen before we quote, so you are never asked to trust a stamp or a packet.",
+    "Sealed bank packing and purchase bills are helpful, but loose coins are accepted in exactly the same way after the free test. Temple and commemorative coins are valued on metal content, just like investment coins. If a coin turns out to be plated, the test will show it and we will tell you honestly — the test is free either way.",
+    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. For silver coins and bars, see our <a href=\"/sell-coins\">sell gold & silver coins</a> page — both are handled at the same counter.",
+  ],
+  faqs: [
+    ["Do you pay extra for sealed-pack or branded coins?", "We pay for the gold itself — weight and tested purity at the day's rate. Sealed packing and bills help confirm what a coin is, but the metal content decides the figure."],
+    ["Can I sell a single small coin?", "Yes. There is no minimum quantity — a single coin is tested and valued the same way as a full set, free of charge."],
+    F[4], F[9]],
+});
+
+export const SilverBuyerDelhiPage = make({
+  cname: "Silver Buyer in Delhi", slug: "silver-buyer-in-delhi", faqPrefix: "svb",
+  h1: "Silver Buyer in Delhi — Sell Silver Jewellery, Utensils & Articles in South Extension",
+  intro: "Silver buyer in South Delhi — silver jewellery, utensils, pooja articles and coins weighed in front of you and valued by silver content at the day's rate.",
+  bullets: ["Silver jewellery — bangles, anklets, chains, rings", "Silver utensils, plates, bowls and pooja articles", "Silver coins, bars and gift items", "Tarnished, blackened or broken silver accepted"],
+  detailH2: "How Silver Is Valued at Our Counter",
+  paras: [
+    "Silver is valued by its content: the item is weighed in front of you, its purity grade is checked, and the day's silver rate is applied with the calculation explained. Sterling silver (92.5%) and lower traditional grades are both accepted — the grade simply decides the per-gram figure, and you see which grade your item was valued at.",
+    "Tarnish changes nothing. Blackened or dull silver is the same metal underneath, and broken pieces are valued by content and weight, not condition. Complete pooja sets, utensils and articles are weighed piece by piece so you can follow every figure.",
+    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free with no obligation — the full service is described on our <a href=\"/sell-silver\">cash for silver</a> page.",
+  ],
+  faqs: [
+    ["Do you buy silver that is not hallmarked?", "Yes. Most household silver carries no hallmark. We check the purity grade at the counter and value the item by its actual silver content."],
+    ["Is tarnished silver worth less?", "No. Tarnish is surface oxidation only; the silver underneath is unchanged, and content is what you are paid for."],
+    F[4], F[9]],
+});
+
+export const DiamondBuyerDelhiPage = make({
+  cname: "Diamond Buyer in Delhi", slug: "diamond-buyer-in-delhi", faqPrefix: "dmb",
+  h1: "Diamond Buyer in Delhi — Sell Diamond Jewellery in South Extension",
+  intro: "Diamond buyer in South Delhi — solitaires, rings and set diamond jewellery evaluated carefully on the 4Cs, with the gold setting valued separately and added.",
+  bullets: ["Diamond solitaires and engagement rings", "Diamond earrings, pendants, bracelets and sets", "Certified and uncertified diamonds", "Loose diamonds and diamond-studded gold jewellery"],
+  detailH2: "How Diamond Resale Value Is Decided",
+  paras: [
+    "A diamond's resale value rests on the 4Cs — <strong>cut, colour, clarity and carat weight</strong> — judged against current demand for that grade and size. At Bharat Gold Buyer, trained staff evaluate each stone carefully and explain the grading to you, so the offer is something you can follow rather than a number you must take on faith.",
+    "The setting is never ignored: the gold or platinum metal is tested on the German Karat Meter, weighed separately, and its value is <strong>added</strong> to the diamond figure. A certificate speeds up the evaluation, but uncertified stones are graded and accepted in the same way.",
+    "When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation and a receipt. Evaluation is free and there is no obligation to sell — see our <a href=\"/sell-diamonds\">cash for diamond</a> page for the service in full.",
+  ],
+  faqs: [
+    ["Do uncertified diamonds fetch less?", "A certificate makes grading quicker to confirm, but an uncertified diamond is still graded on the same 4Cs by our staff and valued on the stone itself."],
+    ["Can I sell just the diamond and keep the ring setting?", "In most set jewellery the stone and setting are valued together as one piece. Bring the item in — we will explain the figures for the stone and the metal separately before you decide."],
+    F[0], F[4]],
+});
+
+export const SellGoldNearMePage = make({
+  cname: "Sell Gold Near Me", slug: "sell-gold-near-me", faqPrefix: "sgnm",
+  h1: "Sell Gold Near Me — Selling Gold Locally in South Delhi, Done Properly",
+  intro: "Searching 'sell gold near me' in South Delhi? What matters is not the nearest counter but the fairest one — machine testing, the day's rate and payment in the same visit.",
+  bullets: ["One established branch in South Extension, South Delhi", "German Karat Meter testing in front of you — free", "Valuation at the day's rate, calculation shown", "Instant payment by cash, cheque or bank transfer"],
+  detailH2: "Near You — and Worth the Short Trip",
+  paras: [
+    "Bharat Gold Buyer has one branch: Wazir Nagar, South Extension Part I, close to the South Extension metro station (Pink Line) and open all 7 days, 10 AM – 8 PM. For South Extension, Lajpat Nagar, Defence Colony, Greater Kailash, Kotla Mubarakpur, Saket and Hauz Khas, that is a genuinely local buyer; for the rest of South Delhi it is one short metro ride or drive.",
+    "Why method beats distance: a buyer five minutes closer who tests by touchstone and quotes one unexplained figure can cost you far more than a short trip saves. At our counter the purity shows on a screen, the scale sits in front of you, and the day's rate is stated before the calculation — you can verify every number on your own phone. Our <a href=\"/gold-buyer-near-me\">gold buyer near me</a> guide lists the five tests any nearby buyer should pass.",
+    "Testing and valuation are free with no obligation. If you accept, payment is completed in the same visit with proper documentation and a receipt; if you don't, your gold goes home with you, undamaged by the non-destructive test.",
+  ],
+  faqs: [
+    ["Where can I sell gold near me in South Delhi?", "At a dedicated buyer with machine testing and documented payment. Our single branch is at Wazir Nagar, South Extension Part I, near the South Extension metro station (Pink Line), open all 7 days."],
+    ["Should I sell to the closest buyer or compare first?", "Compare — testing is free at genuine buyers. Note your exact purity and net weight, then compare final payable amounts the same day, since rates move daily."],
+    F[9], F[4]],
+});
+
+export const SellInheritedGoldPage = make({
+  cname: "Sell Inherited Gold", slug: "sell-inherited-gold", faqPrefix: "sih",
+  h1: "Sell Inherited Gold Jewellery in Delhi — Estate & Family Gold, Handled Carefully",
+  intro: "Sell inherited gold jewellery in South Delhi — a parent's or grandparent's sets valued piece by piece by tested purity and weight, with the documents and family points explained.",
+  bullets: ["Inherited necklaces, bangles, chains and complete sets", "Estate gold with or without purchase bills", "Piece-by-piece valuation the family can follow", "Old, broken or out-of-fashion inherited pieces"],
+  detailH2: "Selling Inherited Gold — What to Know Before You Visit",
+  paras: [
+    "Inherited gold is usually old, often unhallmarked, and rarely has a purchase bill — none of that is a problem. Value is decided by the German Karat Meter test and the scale: <strong>tested purity × weight × the day's market rate</strong>, the same formula as any other gold. Age and design do not reduce metal value. Our <a href=\"/sell-old-gold\">sell old gold</a> page and the <a href=\"/old-gold-buyer-in-delhi\">old gold buyer guide</a> explain the valuation in more detail.",
+    "<strong>Documents and family consent:</strong> bring your own valid photo ID (and PAN if the sale may cross ₹2 lakh). Because inherited pieces can belong to several family members, it is sensible — and we recommend — that the family agrees on the sale before you visit, and that the person selling is the rightful owner or is authorised by the other heirs. If ownership of an estate is disputed or still under legal process, please settle that first; this page is general information only, not legal advice — for a disputed estate, consult a lawyer.",
+    "We value inherited sets <strong>piece by piece</strong>, in front of you, so every family member can see how each item was treated — set diamonds are evaluated separately and added, and non-gold parts are explained openly. Take the written figures home and discuss them before deciding if you prefer; testing is free and there is no obligation. When the family does decide to sell, payment is made in the same visit by cash, cheque or bank transfer, with a proper invoice. Our blog guide on <a href=\"/blog-sell-inherited-gold-jewellery\">selling inherited gold jewellery</a> walks through the steps in order.",
+  ],
+  faqs: [
+    ["Can I sell inherited gold without the original purchase bill?", "Yes. Most inherited gold has no bill. Your own photo ID is enough (PAN above ₹2 lakh); the machine test decides purity and value."],
+    ["Do all heirs need to be present to sell inherited gold?", "The seller must be the rightful owner of the items, or authorised by the other heirs. We recommend the family agrees on the sale beforehand; if an estate is disputed or under legal process, settle that first — for that, consult a lawyer."],
+    ["Can the family get a valuation first and decide later?", "Yes. We value inherited sets piece by piece, free of charge, and you can take the figures home to discuss. There is no obligation to sell."],
+    F[4]],
 });
 
 export function GoldRatePage() {

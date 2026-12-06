@@ -44,7 +44,19 @@ const AREAS = [
   ["gold-buyer-in-hauz-khas", "Hauz Khas"],
   ["gold-buyer-in-nehru-place", "Nehru Place"],
   ["gold-buyer-in-kalkaji", "Kalkaji"],
-  ["gold-buyer-in-malviya-nagar", "Malviya Nagar"]
+  ["gold-buyer-in-malviya-nagar", "Malviya Nagar"],
+  ["gold-buyer-in-cr-park", "CR Park"],
+  ["gold-buyer-in-green-park", "Green Park"],
+  ["gold-buyer-in-sarita-vihar", "Sarita Vihar"],
+  ["gold-buyer-in-okhla", "Okhla"],
+  ["gold-buyer-in-jasola", "Jasola"],
+  ["gold-buyer-in-badarpur", "Badarpur"],
+  ["gold-buyer-in-khanpur", "Khanpur"],
+  ["gold-buyer-in-sangam-vihar", "Sangam Vihar"],
+  ["gold-buyer-in-chirag-delhi", "Chirag Delhi"],
+  ["gold-buyer-in-sheikh-sarai", "Sheikh Sarai"],
+  ["gold-buyer-in-panchsheel-park", "Panchsheel Park"],
+  ["gold-buyer-in-vasant-kunj", "Vasant Kunj"]
 ];
 const SERVICES = [
   ["sell-gold", "Cash Against Gold"],
@@ -311,6 +323,81 @@ const BLOGS = [
       "## A final thought on timing",
       "People often ask whether they should wait for prices to rise further. That is a prediction nobody can make honestly — rates can move either way, and they move daily. What you can control is the quality of your sale whenever you choose to make it: machine-tested purity, a stated rate, a verified calculation and documented instant payment. A fair sale at today's rate is worth more than a careless sale at any rate.",
       "One honest caution: high prices also attract careless selling. At record rates, the gap between a transparent valuation and a sloppy one is worth more than ever, so compare final payable amounts, insist on machine testing, and never accept a price you cannot verify. At Bharat Gold Buyer in South Extension, testing and valuation are free and carry no obligation — the numbers first, the decision yours."
+    ]
+  ),
+  B(
+    "blog-how-to-check-gold-purity-at-home",
+    "/images/blog-3.webp",
+    "Gold Testing Guide",
+    "2026-12-02",
+    "6 min read",
+    "How to Check Gold Purity at Home — and Its Limits | Bharat Gold Buyer Blog",
+    "How to Check Gold Purity at Home — and When You Need a Machine Test",
+    "Magnet, density and hallmark checks you can try at home, what each one can and cannot tell you, and why a free German Karat Meter (XRF) test is the only reading a price should rest on.",
+    [
+      "Before visiting a buyer, many people try to check their gold's purity at home. That instinct is good — an informed seller is a protected seller — but home checks have hard limits, and knowing those limits matters as much as the checks themselves. Here is what each common home method can genuinely tell you, what it cannot, and the one test that settles the question before money is discussed.",
+      "## Start with the hallmark",
+      "The most useful home check is free: look for the BIS hallmark. On modern Indian jewellery it shows the BIS logo, a purity mark such as 22K916 or 18K750, and the jeweller's identification mark. A genuine hallmark is a strong indicator of purity. Its limits: older and inherited jewellery often predates hallmarking or carries worn, unreadable stamps, and a stamp alone can be copied. Treat the hallmark as a good first clue, not proof — and remember that its absence proves nothing either.",
+      "## The magnet test",
+      "Gold is not magnetic. Hold a strong magnet near the piece: if it is pulled firmly towards the magnet, the item is not solid gold — it may be plated or made of another metal. If nothing happens, the piece has passed only the weakest of tests, because several non-gold metals are also non-magnetic. The magnet test can expose an obvious fake; it can never confirm real gold or measure its karat.",
+      "## Weight, density and the water test",
+      "Gold is unusually dense, so a piece that feels light for its size deserves suspicion, and home density tests (weighing the item in air and in water) circulate widely online. In practice, jewellery is hollow, stone-set, spring-fitted and alloyed in ways that make home density readings unreliable — the same method can condemn genuine 18K jewellery and pass a well-made imitation. Use heft as a rough sense check only, never as a purity figure.",
+      "## Tests to avoid completely",
+      "Acid kits and scratch tests sold for home use damage the piece — they file or streak the surface and burn it with acid — and still produce only an estimate read by an untrained eye. Filing, biting and rubbing on ceramic are worse: real cost to your jewellery, no reliable information in return. If a method can harm the item, skip it; a professional machine test harms nothing.",
+      "## What home checks can never tell you",
+      "No home method can give you the number your price depends on: the exact purity percentage. The difference between 22K (91.6%) and 20K (83.3%) is invisible to magnets, water and eyes, yet on a heavy set it is worth a great deal of money. Home checks sort the obviously fake from the plausibly real. Pricing needs a measurement, and that is a different thing entirely.",
+      "## The test that settles it: German Karat Meter (XRF)",
+      'A Karat Meter uses X-ray fluorescence to measure the exact metal composition and displays it on a screen — for example 22K, 91.6% — in seconds, without scratching, cutting or dissolving anything. Read our comparison of the <a href="/blog-german-karat-meter-vs-old-purity-test">German Karat Meter vs the old touchstone test</a> for the full picture, and our <a href="/gold-purity-testing">gold purity testing page</a> for how the free test works.',
+      "Do the home checks if you like — they cost nothing and teach you about your jewellery. But before you accept any price, get the free machine test at our South Extension branch: the reading on screen, your jewellery undamaged, and no obligation to sell. That one number is the difference between guessing and knowing."
+    ]
+  ),
+  B(
+    "blog-best-time-to-sell-old-gold",
+    "/images/blog-1.webp",
+    "Gold Market Guide",
+    "2026-12-04",
+    "6 min read",
+    "When Is the Best Time to Sell Old Gold? | Bharat Gold Buyer Blog, Delhi",
+    "When Is the Best Time to Sell Old Gold? The Factors That Actually Matter",
+    "Price cycles, your own need, and the purity you actually hold — an honest look at gold selling timing, with no price predictions and no pressure, from Bharat Gold Buyer, Delhi.",
+    [
+      "'Should I sell now, or wait?' is the most common question at our South Extension counter — and the honest answer begins with a refusal: nobody can predict gold prices, and anyone who claims otherwise is selling something. What we can do is lay out the factors that genuinely affect the decision, so your timing rests on your circumstances and on facts you can verify, rather than on a forecast nobody can guarantee.",
+      "## Factor one: the price cycle — real, but unknowable in advance",
+      "Gold moves in cycles driven by central-bank buying, interest rates, currency movements and global uncertainty. Rates rise for months, correct, and rise again. The uncomfortable truth is that the top of a cycle is only visible afterwards. Sellers who wait for 'the peak' are making a market prediction, and predictions cut both ways: for every seller who gained by waiting, another watched a correction take the gain away. Treat the cycle as background, not as a plan.",
+      "## Factor two: your need — the one you control",
+      "The strongest reason to sell is a purpose: settling a loan that charges interest every month, meeting an expense, releasing money locked in jewellery nobody wears, or simplifying an estate. A loan's interest is a certain, compounding cost; a hoped-for price rise is an uncertain gain. When gold sits against a real need, the arithmetic of your own finances usually answers the timing question better than any market view.",
+      "## Factor three: what you actually hold",
+      "Old gold's value today is tested purity × weight × today's rate — and the first two numbers surprise many owners. Jewellery bought decades ago was purchased at a fraction of today's rate, and unworn sets are often heavier and purer than the family assumes. Before timing anything, get the free German Karat Meter test and a valuation: deciding with your real figure in hand is entirely different from deciding with a guess.",
+      "## Factor four: the quality of the sale itself",
+      "Whenever you sell, the spread between a careful sale and a careless one is worth more than a few days of price movement. Machine-tested purity shown on screen, the day's rate stated openly, every deduction named, payment in the same visit with an invoice — those are worth real money on any day of the cycle. A fair sale at today's rate beats a sloppy sale at a slightly better rate, almost every time.",
+      "## A practical way to decide",
+      "Ask three questions. Is there a purpose the money serves now? Do I know my exact purity, weight and today's valuation — from a free test, not an estimate? Am I comfortable that I cannot know next month's rate, whichever way it moves? If the answers are yes, yes, and yes, the timing question has answered itself. If the gold is a sentimental heirloom, that too is a complete answer — keep it, and let no rate talk you out of it.",
+      "This article is general information, not financial advice — your decision should rest on your own circumstances. When you want the facts your decision needs, walk into Bharat Gold Buyer in South Extension for a free on-screen valuation: the numbers first, the decision entirely yours, whenever you choose to make it."
+    ]
+  ),
+  B(
+    "blog-sell-inherited-gold-jewellery",
+    "/images/blog-2.webp",
+    "Selling Guide",
+    "2026-12-06",
+    "7 min read",
+    "How to Sell Inherited Gold Jewellery — Steps & Documents | Bharat Gold Buyer Blog",
+    "Selling Inherited Gold Jewellery: Steps, Documents and Family Considerations",
+    "Inherited sets, missing bills, several heirs — a step-by-step guide to selling inherited gold jewellery in Delhi: valuation first, family agreement, documents, and keeping what matters.",
+    [
+      "Inherited gold arrives with two kinds of weight: the metal, and the memories. A mother's bridal set or a grandmother's bangles are rarely just an asset, which is why selling them deserves a calm, ordered process rather than a hurried trip to the nearest counter. This guide walks through the steps in the order that protects both the value and the family's peace of mind.",
+      "## Step 1: Decide together, before anyone visits a buyer",
+      "Inherited jewellery often belongs, in fairness and sometimes in law, to more than one person. Agree as a family first: which pieces are to be sold, which are to be kept, and who will handle the sale. If the estate is still under legal process, or ownership of any piece is disputed, settle that before selling — a buyer can only purchase from the rightful owner or someone the other heirs have authorised. This is general information, not legal advice; for a disputed estate, consult a lawyer.",
+      "## Step 2: Separate the keepers from the sellers",
+      "Go through the collection slowly and divide it into three groups: pieces with real sentimental value that the family wants to keep, pieces that will be worn again, and pieces that are broken, duplicated or simply unused. Only the third group needs a price. There is no rule that an inheritance must be sold whole — most families keep a few meaningful pieces and sell the rest, and that is usually the decision nobody regrets.",
+      "## Step 3: Get a piece-by-piece valuation — free",
+      "Inherited gold is typically old, often unhallmarked, and its purity varies piece by piece, so a single lump-sum quote hides everything that matters. At our South Extension branch, each piece is tested on the German Karat Meter in front of you and weighed separately, set diamonds are evaluated and added, and you receive the figures item by item. Take those figures home and discuss them as a family — the valuation is free and there is no obligation to sell.",
+      "## Step 4: The documents you will need",
+      'The seller needs one valid government photo ID — Aadhaar, PAN, driving licence or passport — and a PAN card if the transaction is ₹2 lakh or above. The original purchase bills are helpful if they survive, but most inherited gold has none, and that is normal: the machine test, not the paperwork, decides purity and value. Our full guide to <a href="/blog-documents-needed-to-sell-gold">documents needed to sell gold</a> covers the list in detail.',
+      "## Step 5: Complete the sale with a proper record",
+      "When the family is ready, the sale itself is one visit: the agreed pieces are re-confirmed, payment is made to the seller by cash, cheque or bank transfer, and a proper invoice records what was sold, its tested purity and weight, and the amount paid. Keep that invoice with the family's records — it is the clean proof of a legitimate, documented sale that any heir can refer to later.",
+      "## A note on the sentimental side",
+      'Selling inherited jewellery is not a betrayal of the person who left it. For most families, converting unworn gold into something useful — a loan closed, an education funded, a home deposit — is exactly what the previous generation would have wanted their savings to do. Keep the pieces that carry the memories; let the rest do its work. Our <a href="/sell-inherited-gold">sell inherited gold page</a> summarises how we handle estate pieces at the counter, and the door is open all 7 days when the family is ready — and not a day before.'
     ]
   )
 ];
@@ -1724,7 +1811,8 @@ const SellOldGoldPage = make$1({
   paras: [
     "Gold does not expire. An old 22K piece contains the same gold as a new 22K piece, and at Bharat Gold Buyer it is paid by the same formula: <strong>tested purity × weight × the day's market rate</strong>. Age, design and fashion do not reduce the metal value of your jewellery.",
     "Most old and inherited gold has no purchase bill — that is normal and accepted. You only need one valid photo ID (and PAN for transactions of ₹2 lakh and above). The German Karat Meter test decides the purity in front of you, whether or not the piece carries a hallmark.",
-    "If your old jewellery has stones, the gold is tested and weighed, set diamonds are evaluated separately and included, and we show you how each part was treated before you decide."
+    "If your old jewellery has stones, the gold is tested and weighed, set diamonds are evaluated separately and included, and we show you how each part was treated before you decide.",
+    'If the pieces came to you from a parent or grandparent, our <a href="/sell-inherited-gold">sell inherited gold</a> page covers the documents and family-consent points specific to inherited jewellery.'
   ],
   faqs: [
     ["Can I sell old gold without a purchase bill?", "Yes. Most old and inherited gold has no bill. You only need one valid photo ID (Aadhaar, Voter ID, Driving Licence or Passport) — and PAN for transactions of ₹2 lakh and above. Value is decided by tested purity and weight, not paperwork."],
@@ -1744,7 +1832,8 @@ const SellSilverPage = make$1({
   paras: [
     "Bharat Gold Buyer buys silver in all its common forms: jewellery, utensils, pooja articles, coins and gift items. Each item is weighed in front of you and valued by its silver content at the day's silver rate, with the calculation explained before you decide.",
     "Tarnished or blackened silver is not worth less — tarnish is surface oxidation only, and the silver underneath is unchanged. Broken silver items are likewise valued by content and weight, not condition.",
-    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free and carry no obligation."
+    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free and carry no obligation.",
+    'For a fuller guide to choosing a buyer and checking purity grades, see our <a href="/silver-buyer-in-delhi">silver buyer in Delhi</a> page.'
   ],
   faqs: [
     ["Do you buy silver utensils and pooja articles?", "Yes — glasses, plates, bowls, lamps, idols and complete pooja sets are all accepted and valued by weight and purity."],
@@ -1764,7 +1853,8 @@ const SellDiamondsPage = make$1({
   paras: [
     "A diamond's value rests on its cut, colour, clarity and carat weight. At Bharat Gold Buyer, trained staff evaluate each stone carefully and explain the grading to you, so you understand what your diamond is and why it is valued as it is.",
     "The gold or platinum setting is <strong>not</strong> ignored: the metal is tested and weighed separately, and both figures — stone and setting — are included in your offer. A certificate helps the evaluation, but uncertified diamonds are accepted and graded in the same way.",
-    "When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation. Evaluation is free and there is no obligation to sell."
+    "When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation. Evaluation is free and there is no obligation to sell.",
+    'See also our <a href="/diamond-buyer-in-delhi">diamond buyer in Delhi</a> page for how the 4Cs and resale evaluation work in practice.'
   ],
   faqs: [
     ["Do I need a certificate to sell my diamond?", "No. A certificate helps, but our staff can evaluate uncertified diamonds as well and will explain the grading to you."],
@@ -1784,7 +1874,8 @@ const SellCoinsPage = make$1({
   paras: [
     "Coins are among the simplest items to value honestly: weight, purity and the day's rate decide the figure, and all three are shown to you. Sealed packing and bills help, but loose coins and bars are accepted after a free purity test at the counter.",
     "Temple and commemorative coins are valued on their metal content in the same way as investment coins. Plated coins, which carry negligible precious-metal content, will be tested free and we will tell you honestly what they are.",
-    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt."
+    "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt.",
+    'Searching specifically for a coin buyer? See our dedicated <a href="/gold-coin-buyer-in-delhi">gold coin buyer in Delhi</a> page for how bank, temple and commemorative coins are graded and paid.'
   ],
   faqs: [
     ["Do you buy coins and bars without the original bill or packing?", "Yes. Sealed packing and bills help, but loose coins and bars are accepted after a free purity test."],
@@ -1891,6 +1982,106 @@ const InstantCashPage = make$1({
     ["Is bank transfer available for all amounts?", "Yes. Bank transfer is available for any transaction, and recommended for larger ones. You receive the transfer confirmation and a proper receipt before you leave."],
     ["Do I get any document for the payment?", "Yes — every sale is completed with documentation and a receipt recording what was sold, its tested purity and weight, and the amount paid."],
     CORE_FAQS[0]
+  ]
+});
+const GoldCoinBuyerDelhiPage = make$1({
+  cname: "Gold Coin Buyer in Delhi",
+  slug: "gold-coin-buyer-in-delhi",
+  faqPrefix: "gcb",
+  h1: "Gold Coin Buyer in Delhi — Sell Gold Coins at Our South Extension Branch",
+  intro: "Gold coin buyer in South Delhi — bank, investment, temple and commemorative gold coins valued by weight, tested purity and the day's market rate, in front of you.",
+  bullets: ["Bank and investment gold coins of all weights", "Temple and commemorative gold coins", "Gold coins in sealed packing or loose", "Silver coins and gold/silver bars also bought"],
+  detailH2: "How Gold Coins Are Valued",
+  paras: [
+    "A gold coin's value is its metal: <strong>weight × tested purity × the day's market rate</strong>. Coins are the most standardised gold you can own — most are struck at 24K (99.9%) or 22K (91.6%) — but the German Karat Meter still confirms the purity of every coin on screen before we quote, so you are never asked to trust a stamp or a packet.",
+    "Sealed bank packing and purchase bills are helpful, but loose coins are accepted in exactly the same way after the free test. Temple and commemorative coins are valued on metal content, just like investment coins. If a coin turns out to be plated, the test will show it and we will tell you honestly — the test is free either way.",
+    'Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. For silver coins and bars, see our <a href="/sell-coins">sell gold & silver coins</a> page — both are handled at the same counter.'
+  ],
+  faqs: [
+    ["Do you pay extra for sealed-pack or branded coins?", "We pay for the gold itself — weight and tested purity at the day's rate. Sealed packing and bills help confirm what a coin is, but the metal content decides the figure."],
+    ["Can I sell a single small coin?", "Yes. There is no minimum quantity — a single coin is tested and valued the same way as a full set, free of charge."],
+    CORE_FAQS[4],
+    CORE_FAQS[9]
+  ]
+});
+const SilverBuyerDelhiPage = make$1({
+  cname: "Silver Buyer in Delhi",
+  slug: "silver-buyer-in-delhi",
+  faqPrefix: "svb",
+  h1: "Silver Buyer in Delhi — Sell Silver Jewellery, Utensils & Articles in South Extension",
+  intro: "Silver buyer in South Delhi — silver jewellery, utensils, pooja articles and coins weighed in front of you and valued by silver content at the day's rate.",
+  bullets: ["Silver jewellery — bangles, anklets, chains, rings", "Silver utensils, plates, bowls and pooja articles", "Silver coins, bars and gift items", "Tarnished, blackened or broken silver accepted"],
+  detailH2: "How Silver Is Valued at Our Counter",
+  paras: [
+    "Silver is valued by its content: the item is weighed in front of you, its purity grade is checked, and the day's silver rate is applied with the calculation explained. Sterling silver (92.5%) and lower traditional grades are both accepted — the grade simply decides the per-gram figure, and you see which grade your item was valued at.",
+    "Tarnish changes nothing. Blackened or dull silver is the same metal underneath, and broken pieces are valued by content and weight, not condition. Complete pooja sets, utensils and articles are weighed piece by piece so you can follow every figure.",
+    'Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free with no obligation — the full service is described on our <a href="/sell-silver">cash for silver</a> page.'
+  ],
+  faqs: [
+    ["Do you buy silver that is not hallmarked?", "Yes. Most household silver carries no hallmark. We check the purity grade at the counter and value the item by its actual silver content."],
+    ["Is tarnished silver worth less?", "No. Tarnish is surface oxidation only; the silver underneath is unchanged, and content is what you are paid for."],
+    CORE_FAQS[4],
+    CORE_FAQS[9]
+  ]
+});
+const DiamondBuyerDelhiPage = make$1({
+  cname: "Diamond Buyer in Delhi",
+  slug: "diamond-buyer-in-delhi",
+  faqPrefix: "dmb",
+  h1: "Diamond Buyer in Delhi — Sell Diamond Jewellery in South Extension",
+  intro: "Diamond buyer in South Delhi — solitaires, rings and set diamond jewellery evaluated carefully on the 4Cs, with the gold setting valued separately and added.",
+  bullets: ["Diamond solitaires and engagement rings", "Diamond earrings, pendants, bracelets and sets", "Certified and uncertified diamonds", "Loose diamonds and diamond-studded gold jewellery"],
+  detailH2: "How Diamond Resale Value Is Decided",
+  paras: [
+    "A diamond's resale value rests on the 4Cs — <strong>cut, colour, clarity and carat weight</strong> — judged against current demand for that grade and size. At Bharat Gold Buyer, trained staff evaluate each stone carefully and explain the grading to you, so the offer is something you can follow rather than a number you must take on faith.",
+    "The setting is never ignored: the gold or platinum metal is tested on the German Karat Meter, weighed separately, and its value is <strong>added</strong> to the diamond figure. A certificate speeds up the evaluation, but uncertified stones are graded and accepted in the same way.",
+    'When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation and a receipt. Evaluation is free and there is no obligation to sell — see our <a href="/sell-diamonds">cash for diamond</a> page for the service in full.'
+  ],
+  faqs: [
+    ["Do uncertified diamonds fetch less?", "A certificate makes grading quicker to confirm, but an uncertified diamond is still graded on the same 4Cs by our staff and valued on the stone itself."],
+    ["Can I sell just the diamond and keep the ring setting?", "In most set jewellery the stone and setting are valued together as one piece. Bring the item in — we will explain the figures for the stone and the metal separately before you decide."],
+    CORE_FAQS[0],
+    CORE_FAQS[4]
+  ]
+});
+const SellGoldNearMePage = make$1({
+  cname: "Sell Gold Near Me",
+  slug: "sell-gold-near-me",
+  faqPrefix: "sgnm",
+  h1: "Sell Gold Near Me — Selling Gold Locally in South Delhi, Done Properly",
+  intro: "Searching 'sell gold near me' in South Delhi? What matters is not the nearest counter but the fairest one — machine testing, the day's rate and payment in the same visit.",
+  bullets: ["One established branch in South Extension, South Delhi", "German Karat Meter testing in front of you — free", "Valuation at the day's rate, calculation shown", "Instant payment by cash, cheque or bank transfer"],
+  detailH2: "Near You — and Worth the Short Trip",
+  paras: [
+    "Bharat Gold Buyer has one branch: Wazir Nagar, South Extension Part I, close to the South Extension metro station (Pink Line) and open all 7 days, 10 AM – 8 PM. For South Extension, Lajpat Nagar, Defence Colony, Greater Kailash, Kotla Mubarakpur, Saket and Hauz Khas, that is a genuinely local buyer; for the rest of South Delhi it is one short metro ride or drive.",
+    `Why method beats distance: a buyer five minutes closer who tests by touchstone and quotes one unexplained figure can cost you far more than a short trip saves. At our counter the purity shows on a screen, the scale sits in front of you, and the day's rate is stated before the calculation — you can verify every number on your own phone. Our <a href="/gold-buyer-near-me">gold buyer near me</a> guide lists the five tests any nearby buyer should pass.`,
+    "Testing and valuation are free with no obligation. If you accept, payment is completed in the same visit with proper documentation and a receipt; if you don't, your gold goes home with you, undamaged by the non-destructive test."
+  ],
+  faqs: [
+    ["Where can I sell gold near me in South Delhi?", "At a dedicated buyer with machine testing and documented payment. Our single branch is at Wazir Nagar, South Extension Part I, near the South Extension metro station (Pink Line), open all 7 days."],
+    ["Should I sell to the closest buyer or compare first?", "Compare — testing is free at genuine buyers. Note your exact purity and net weight, then compare final payable amounts the same day, since rates move daily."],
+    CORE_FAQS[9],
+    CORE_FAQS[4]
+  ]
+});
+const SellInheritedGoldPage = make$1({
+  cname: "Sell Inherited Gold",
+  slug: "sell-inherited-gold",
+  faqPrefix: "sih",
+  h1: "Sell Inherited Gold Jewellery in Delhi — Estate & Family Gold, Handled Carefully",
+  intro: "Sell inherited gold jewellery in South Delhi — a parent's or grandparent's sets valued piece by piece by tested purity and weight, with the documents and family points explained.",
+  bullets: ["Inherited necklaces, bangles, chains and complete sets", "Estate gold with or without purchase bills", "Piece-by-piece valuation the family can follow", "Old, broken or out-of-fashion inherited pieces"],
+  detailH2: "Selling Inherited Gold — What to Know Before You Visit",
+  paras: [
+    `Inherited gold is usually old, often unhallmarked, and rarely has a purchase bill — none of that is a problem. Value is decided by the German Karat Meter test and the scale: <strong>tested purity × weight × the day's market rate</strong>, the same formula as any other gold. Age and design do not reduce metal value. Our <a href="/sell-old-gold">sell old gold</a> page and the <a href="/old-gold-buyer-in-delhi">old gold buyer guide</a> explain the valuation in more detail.`,
+    "<strong>Documents and family consent:</strong> bring your own valid photo ID (and PAN if the sale may cross ₹2 lakh). Because inherited pieces can belong to several family members, it is sensible — and we recommend — that the family agrees on the sale before you visit, and that the person selling is the rightful owner or is authorised by the other heirs. If ownership of an estate is disputed or still under legal process, please settle that first; this page is general information only, not legal advice — for a disputed estate, consult a lawyer.",
+    'We value inherited sets <strong>piece by piece</strong>, in front of you, so every family member can see how each item was treated — set diamonds are evaluated separately and added, and non-gold parts are explained openly. Take the written figures home and discuss them before deciding if you prefer; testing is free and there is no obligation. When the family does decide to sell, payment is made in the same visit by cash, cheque or bank transfer, with a proper invoice. Our blog guide on <a href="/blog-sell-inherited-gold-jewellery">selling inherited gold jewellery</a> walks through the steps in order.'
+  ],
+  faqs: [
+    ["Can I sell inherited gold without the original purchase bill?", "Yes. Most inherited gold has no bill. Your own photo ID is enough (PAN above ₹2 lakh); the machine test decides purity and value."],
+    ["Do all heirs need to be present to sell inherited gold?", "The seller must be the rightful owner of the items, or authorised by the other heirs. We recommend the family agrees on the sale beforehand; if an estate is disputed or under legal process, settle that first — for that, consult a lawyer."],
+    ["Can the family get a valuation first and decide later?", "Yes. We value inherited sets piece by piece, free of charge, and you can take the figures home to discuss. There is no obligation to sell."],
+    CORE_FAQS[4]
   ]
 });
 function GoldRatePage() {
@@ -2062,6 +2253,78 @@ const MalviyaNagarPage = make("Malviya Nagar", ["Malviya Nagar", "Shivalik", "Be
   CORE_FAQS[1],
   CORE_FAQS[4]
 ]);
+const CrParkPage = make("CR Park", ["Chittaranjan Park", "Greater Kailash II", "Alaknanda", "Kalkaji", "Nehru Enclave area"], "CR Park is a <strong>short drive</strong> from our branch via Greater Kailash II and Lajpat Nagar. By metro, Nehru Enclave and Greater Kailash stations (Magenta Line) serve CR Park — change at Kalkaji Mandir to the Violet Line for Lajpat Nagar, then the Pink Line one stop to <strong>South Extension station</strong>.", "CR Park families often bring heirloom sets bought over decades — bring them in for a free on-screen valuation; old gold is paid by tested purity and weight, never by age.", [
+  ["Do you have a branch in CR Park?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from CR Park travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from CR Park?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const GreenParkPage = make("Green Park", ["Green Park", "Green Park Extension", "Hauz Khas", "Safdarjung Enclave", "Yusuf Sarai"], "Green Park sits just across Aurobindo Marg from South Extension's side of the Ring Road — a <strong>short drive</strong> via AIIMS. By metro, Green Park station (Yellow Line) to INA, then the Pink Line one stop to <strong>South Extension station</strong>.", "Many Green Park customers walk the valuation first and decide later — testing is free, takes minutes, and there is no obligation to sell.", [
+  ["Do you have a branch in Green Park?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Green Park travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Green Park?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const SaritaViharPage = make("Sarita Vihar", ["Sarita Vihar", "Jasola Vihar", "Madanpur Khadar", "Kalindi Kunj side", "Harkesh Nagar"], "From Sarita Vihar, drive via Mathura Road and Ashram to the Ring Road for South Extension, or take the Violet Line from <strong>Sarita Vihar station</strong> to Lajpat Nagar and change to the Pink Line for <strong>South Extension station</strong>.", "Call for the day's rate before you set out — the free counter valuation confirms the exact figure, and payment is completed in the same visit if you accept.", [
+  ["Do you have a branch in Sarita Vihar?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Sarita Vihar travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Sarita Vihar?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const OkhlaPage = make("Okhla", ["Okhla Industrial Estate", "Jamia Nagar", "Sukhdev Vihar", "New Friends Colony", "Harkesh Nagar"], "From Okhla, drive via Mathura Road and Ashram Chowk to the Ring Road for South Extension. By metro, Okhla NSIC, Sukhdev Vihar and Jamia Millia Islamia stations (Magenta Line) connect via Kalkaji Mandir and Lajpat Nagar to <strong>South Extension station</strong> (Pink Line).", "Factory and office staff from the Okhla industrial area often visit after work — we are open until 8 PM, all 7 days, and testing takes only minutes.", [
+  ["Do you have a branch in Okhla?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Okhla travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Okhla?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const JasolaPage = make("Jasola", ["Jasola Vihar", "Jasola District Centre", "Sarita Vihar", "Apollo Hospital area", "Shaheen Bagh side"], "Jasola is served by <strong>Jasola Apollo station</strong> (Violet Line) — ride to Lajpat Nagar and change to the Pink Line for <strong>South Extension station</strong>. By road, Mathura Road via Sarita Vihar and Ashram brings you to the Ring Road and South Extension.", "If you are visiting Apollo Hospital or the District Centre, our branch is one metro ride away — a free valuation fits easily into the same trip.", [
+  ["Do you have a branch in Jasola?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Jasola travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Jasola?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const BadarpurPage = make("Badarpur", ["Badarpur", "Badarpur Border", "Molarband", "Jaitpur", "Meethapur", "Tughlakabad side"], "Badarpur Border station (Violet Line) connects directly towards the city — ride to Lajpat Nagar and change to the Pink Line for <strong>South Extension station</strong>. By road, Mathura Road runs straight via Ashram to the Ring Road and South Extension.", "For larger quantities, call ahead for the day's rate — testing and valuation at the counter are free, so the trip is worth making even if you only want the number first.", [
+  ["Do you have a branch in Badarpur?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Badarpur travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Badarpur?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const KhanpurPage = make("Khanpur", ["Khanpur", "Khanpur Village", "Madangir", "Ambedkar Nagar", "Dakshinpuri", "Devli side"], "Khanpur has no metro station of its own — the nearest are <strong>Malviya Nagar and Saket</strong> (Yellow Line), a short auto or bus ride via MB Road; from INA, the Pink Line runs one stop to <strong>South Extension station</strong>. By road, MB Road via Saket and Malviya Nagar leads to Hauz Khas and South Extension.", "Bring your ID and your items — testing, valuation and payment are all completed in a single visit, so one trip is all it takes.", [
+  ["Do you have a branch in Khanpur?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Khanpur travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Khanpur?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const SangamViharPage = make("Sangam Vihar", ["Sangam Vihar", "Tigri", "Deoli", "Khanpur", "MB Road corridor"], "From Sangam Vihar, MB Road via Khanpur and Saket is the direct road route to Malviya Nagar, Hauz Khas and South Extension. The nearest metro stations are <strong>Saket and Malviya Nagar</strong> (Yellow Line) on one side and Tughlakabad (Violet Line) on the other — from INA or Lajpat Nagar, the Pink Line brings you to <strong>South Extension station</strong>.", "We are open all 7 days until 8 PM — plan the visit after the day's work, and complete testing, valuation and payment in one trip.", [
+  ["Do you have a branch in Sangam Vihar?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Sangam Vihar travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Sangam Vihar?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const ChiragDelhiPage = make("Chirag Delhi", ["Chirag Delhi", "Chirag Enclave", "Greater Kailash II", "Sheikh Sarai", "Panchsheel Park side"], "Chirag Delhi has its own station on the <strong>Magenta Line</strong> — change at Kalkaji Mandir to the Violet Line for Lajpat Nagar, then the Pink Line one stop to <strong>South Extension station</strong>. By road, the Outer Ring Road via Lajpat Nagar is the straightforward drive.", "Chirag Delhi customers are closer than they think — the free valuation takes minutes, and there is never any charge or obligation if you decide not to sell.", [
+  ["Do you have a branch in Chirag Delhi?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Chirag Delhi travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Chirag Delhi?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const SheikhSaraiPage = make("Sheikh Sarai", ["Sheikh Sarai Phase I", "Sheikh Sarai Phase II", "Triveni Complex area", "Malviya Nagar", "Khirki Extension", "Chirag Delhi side"], "From Sheikh Sarai, drive via Press Enclave Road and Hauz Khas towards South Extension, or via Chirag Delhi to the Outer Ring Road. The nearest metro stations are <strong>Malviya Nagar</strong> (Yellow Line) and <strong>Chirag Delhi</strong> (Magenta Line) — both connect onward to <strong>South Extension station</strong> (Pink Line).", "For a full family set, call ahead and we will keep time aside — testing and valuation are free, and payment follows in the same visit if you accept.", [
+  ["Do you have a branch in Sheikh Sarai?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Sheikh Sarai travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Sheikh Sarai?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const PanchsheelParkPage = make("Panchsheel Park", ["Panchsheel Park", "Panchsheel Enclave", "Shahpur Jat", "Siri Fort area", "Soami Nagar", "Hauz Khas side"], "Panchsheel Park is a <strong>short drive</strong> from our branch via Siri Fort Road and Aurobindo Marg to AIIMS and the Ring Road. By metro, Green Park and Hauz Khas stations (Yellow Line) connect at INA to the Pink Line for <strong>South Extension station</strong>.", "Being this close, many Panchsheel Park customers get a free valuation first and decide at leisure — there is never any charge or obligation.", [
+  ["Do you have a branch in Panchsheel Park?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Panchsheel Park travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Panchsheel Park?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
+const VasantKunjPage = make("Vasant Kunj", ["Vasant Kunj Sectors A–D", "Vasant Kunj Enclave", "Masoodpur", "Kishangarh", "Mahipalpur side", "Rajokri side"], "From Vasant Kunj, drive via Nelson Mandela Marg and Vasant Vihar to the Ring Road, which runs past Munirka and Bhikaji Cama Place to South Extension. By metro, <strong>Chhatarpur station</strong> (Yellow Line) to INA, then the Pink Line one stop to <strong>South Extension station</strong>.", "The drive across the Ring Road is worth it for the machine-tested valuation: purity on screen, the day's rate stated, and payment in the same visit.", [
+  ["Do you have a branch in Vasant Kunj?", "No — our only branch is at 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Customers from Vasant Kunj travel to us there, and this page exists to help you reach that branch. We never claim a branch we don't have."],
+  ["Can I get an estimate on call before travelling from Vasant Kunj?", `Yes. Call us on ${PHONE_D} with your item's approximate weight and karat (from a hallmark or bill, if you have one) and we'll give you an indicative value at the day's rate. The final figure is confirmed after the free German Karat Meter test at the branch.`],
+  CORE_FAQS[1],
+  CORE_FAQS[4]
+]);
 function blogPostSchemas(b) {
   return [
     breadcrumbLd([["Home", ""], ["Blog", "blog"], [b.h1, b.slug]]),
@@ -2230,6 +2493,11 @@ const SITEMAP_LINKS = [
   ["gold-valuation", "Gold Valuation"],
   ["gold-exchange", "Gold Exchange Service"],
   ["instant-cash-for-gold", "Instant Cash for Gold"],
+  ["gold-coin-buyer-in-delhi", "Gold Coin Buyer in Delhi"],
+  ["silver-buyer-in-delhi", "Silver Buyer in Delhi"],
+  ["diamond-buyer-in-delhi", "Diamond Buyer in Delhi"],
+  ["sell-gold-near-me", "Sell Gold Near Me"],
+  ["sell-inherited-gold", "Sell Inherited Gold"],
   ["gold-buyer-near-me", "Gold Buyer Near Me"],
   ["best-gold-buyer-in-delhi", "Best Gold Buyer in Delhi"],
   ["old-gold-buyer-in-delhi", "Old Gold Buyer in Delhi"],
@@ -2296,7 +2564,7 @@ function GoldBuyerNearMePage() {
         CORE_FAQS[9]
       ],
       faqPrefix: "gbnm",
-      related: [rel.sell, rel.rate, rel.safe],
+      related: [["/sell-gold-near-me", "Sell Gold Near Me", "Selling gold locally in South Delhi, done properly."], rel.sell, rel.rate, rel.safe],
       showAreas: true
     }
   );
@@ -2341,7 +2609,7 @@ function OldGoldBuyerDelhiPage() {
         CORE_FAQS[4]
       ],
       faqPrefix: "ogd",
-      related: [["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], rel.rate, rel.safe],
+      related: [["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], ["/sell-inherited-gold", "Sell Inherited Gold", "Documents and family-consent points for inherited jewellery."], rel.rate, rel.safe],
       showServices: true
     }
   );
@@ -2678,6 +2946,46 @@ const ROUTES = [
     svcSchemas("Instant Cash for Gold", "instant-cash-for-gold", [F[0], F[4]]),
     { priority: "0.8" }
   ),
+  R(
+    "/gold-coin-buyer-in-delhi",
+    "Gold Coin Buyer in Delhi | Sell Gold Coins — Bharat Gold Buyer, South Extension",
+    "Gold coin buyer in Delhi — bank, investment, temple & commemorative gold coins valued by weight, tested purity & the day's rate. Instant payment. Call +91 9990780499.",
+    /* @__PURE__ */ jsx(GoldCoinBuyerDelhiPage, {}),
+    svcSchemas("Gold Coin Buyer in Delhi", "gold-coin-buyer-in-delhi", [F[4], F[9]]),
+    { priority: "0.8" }
+  ),
+  R(
+    "/silver-buyer-in-delhi",
+    "Silver Buyer in Delhi | Sell Silver Jewellery, Utensils & Coins — Bharat Gold Buyer",
+    "Silver buyer in Delhi — silver jewellery, utensils, pooja articles & coins weighed in front of you, valued by content at the day's silver rate. Instant payment.",
+    /* @__PURE__ */ jsx(SilverBuyerDelhiPage, {}),
+    svcSchemas("Silver Buyer in Delhi", "silver-buyer-in-delhi", [F[4], F[9]]),
+    { priority: "0.8" }
+  ),
+  R(
+    "/diamond-buyer-in-delhi",
+    "Diamond Buyer in Delhi | Sell Diamond Jewellery — Bharat Gold Buyer, South Extension",
+    "Diamond buyer in Delhi — solitaires, rings & set diamond jewellery evaluated on the 4Cs, gold setting valued separately & added. Instant payment. Call +91 9990780499.",
+    /* @__PURE__ */ jsx(DiamondBuyerDelhiPage, {}),
+    svcSchemas("Diamond Buyer in Delhi", "diamond-buyer-in-delhi", [F[0], F[4]]),
+    { priority: "0.8" }
+  ),
+  R(
+    "/sell-gold-near-me",
+    "Sell Gold Near Me in South Delhi | Local Gold Buyer — Bharat Gold Buyer, South Extension",
+    "Sell gold near you in South Delhi — one established branch in South Extension with German Karat Meter testing, the day's rate & instant payment. Open 7 days.",
+    /* @__PURE__ */ jsx(SellGoldNearMePage, {}),
+    svcSchemas("Sell Gold Near Me", "sell-gold-near-me", [F[9], F[4]]),
+    { priority: "0.9" }
+  ),
+  R(
+    "/sell-inherited-gold",
+    "Sell Inherited Gold Jewellery in Delhi | Estate Gold Buyer — Bharat Gold Buyer",
+    "Sell inherited gold jewellery in Delhi — estate & family gold valued piece by piece by tested purity & weight. No bill needed; documents & family consent explained.",
+    /* @__PURE__ */ jsx(SellInheritedGoldPage, {}),
+    svcSchemas("Sell Inherited Gold", "sell-inherited-gold", [F[4]]),
+    { priority: "0.8" }
+  ),
   // ----- keyword / local intent -----
   R(
     "/gold-buyer-near-me",
@@ -2854,6 +3162,102 @@ const ROUTES = [
     "Sell gold near Malviya Nagar at Bharat Gold Buyer, South Extension — via Hauz Khas by road or metro to South Extension station. Tested valuation & instant payment.",
     /* @__PURE__ */ jsx(MalviyaNagarPage, {}),
     areaSchemas("Malviya Nagar", "gold-buyer-in-malviya-nagar", areaFaqs("Malviya Nagar")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-cr-park",
+    "Gold Buyer in CR Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near CR Park (Chittaranjan Park) at Bharat Gold Buyer, South Extension — a short drive via GK-II or metro via Nehru Enclave. Karat Meter testing & instant payment.",
+    /* @__PURE__ */ jsx(CrParkPage, {}),
+    areaSchemas("CR Park", "gold-buyer-in-cr-park", areaFaqs("CR Park")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-green-park",
+    "Gold Buyer in Green Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Green Park at Bharat Gold Buyer, South Extension — a short drive via AIIMS or metro via Green Park & INA stations. Tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(GreenParkPage, {}),
+    areaSchemas("Green Park", "gold-buyer-in-green-park", areaFaqs("Green Park")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-sarita-vihar",
+    "Gold Buyer in Sarita Vihar | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sarita Vihar at Bharat Gold Buyer, South Extension — via Mathura Road & Ashram, or Violet Line metro to Lajpat Nagar. Free purity testing & instant payment.",
+    /* @__PURE__ */ jsx(SaritaViharPage, {}),
+    areaSchemas("Sarita Vihar", "gold-buyer-in-sarita-vihar", areaFaqs("Sarita Vihar")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-okhla",
+    "Gold Buyer in Okhla | Sell Gold — Bharat Gold Buyer (South Extension Branch)",
+    "Sell gold near Okhla at Bharat Gold Buyer, South Extension — via Mathura Road & Ashram, or Magenta Line metro via Kalkaji Mandir. Machine-tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(OkhlaPage, {}),
+    areaSchemas("Okhla", "gold-buyer-in-okhla", areaFaqs("Okhla")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-jasola",
+    "Gold Buyer in Jasola | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Jasola at Bharat Gold Buyer, South Extension — Jasola Apollo metro (Violet Line) to Lajpat Nagar, then one Pink Line stop. Free testing & instant payment.",
+    /* @__PURE__ */ jsx(JasolaPage, {}),
+    areaSchemas("Jasola", "gold-buyer-in-jasola", areaFaqs("Jasola")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-badarpur",
+    "Gold Buyer in Badarpur | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Badarpur at Bharat Gold Buyer, South Extension — Badarpur Border metro (Violet Line) to Lajpat Nagar, or Mathura Road via Ashram. Tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(BadarpurPage, {}),
+    areaSchemas("Badarpur", "gold-buyer-in-badarpur", areaFaqs("Badarpur")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-khanpur",
+    "Gold Buyer in Khanpur | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Khanpur at Bharat Gold Buyer, South Extension — via MB Road, Saket & Malviya Nagar, or metro from Malviya Nagar station. Free purity testing & instant payment.",
+    /* @__PURE__ */ jsx(KhanpurPage, {}),
+    areaSchemas("Khanpur", "gold-buyer-in-khanpur", areaFaqs("Khanpur")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-sangam-vihar",
+    "Gold Buyer in Sangam Vihar | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sangam Vihar at Bharat Gold Buyer, South Extension — via MB Road, Khanpur & Saket, or metro from Saket/Malviya Nagar. Karat Meter testing & instant payment.",
+    /* @__PURE__ */ jsx(SangamViharPage, {}),
+    areaSchemas("Sangam Vihar", "gold-buyer-in-sangam-vihar", areaFaqs("Sangam Vihar")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-chirag-delhi",
+    "Gold Buyer in Chirag Delhi | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Chirag Delhi at Bharat Gold Buyer, South Extension — Chirag Delhi metro (Magenta Line) via Kalkaji Mandir, or Outer Ring Road via Lajpat Nagar. Tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(ChiragDelhiPage, {}),
+    areaSchemas("Chirag Delhi", "gold-buyer-in-chirag-delhi", areaFaqs("Chirag Delhi")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-sheikh-sarai",
+    "Gold Buyer in Sheikh Sarai | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sheikh Sarai at Bharat Gold Buyer, South Extension — via Press Enclave Road & Hauz Khas, or metro from Malviya Nagar/Chirag Delhi. Free testing & instant payment.",
+    /* @__PURE__ */ jsx(SheikhSaraiPage, {}),
+    areaSchemas("Sheikh Sarai", "gold-buyer-in-sheikh-sarai", areaFaqs("Sheikh Sarai")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-panchsheel-park",
+    "Gold Buyer in Panchsheel Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Panchsheel Park at Bharat Gold Buyer, South Extension — a short drive via Siri Fort Road & Aurobindo Marg, or metro via Green Park & INA. Tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(PanchsheelParkPage, {}),
+    areaSchemas("Panchsheel Park", "gold-buyer-in-panchsheel-park", areaFaqs("Panchsheel Park")),
+    { priority: "0.8" }
+  ),
+  R(
+    "/gold-buyer-in-vasant-kunj",
+    "Gold Buyer in Vasant Kunj | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Vasant Kunj at Bharat Gold Buyer, South Extension — via Nelson Mandela Marg & Ring Road, or Chhatarpur metro to INA. Machine-tested valuation & instant payment.",
+    /* @__PURE__ */ jsx(VasantKunjPage, {}),
+    areaSchemas("Vasant Kunj", "gold-buyer-in-vasant-kunj", areaFaqs("Vasant Kunj")),
     { priority: "0.8" }
   ),
   // ----- blog -----

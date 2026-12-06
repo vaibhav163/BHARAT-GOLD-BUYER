@@ -11,11 +11,16 @@ import {
   SellGoldPage, CashForGoldPage, SellOldGoldPage, SellSilverPage, SellDiamondsPage,
   SellCoinsPage, ReleasePledgedGoldPage, GoldRatePage, ScrapGoldBuyerPage,
   SellBrokenGoldPage, GoldExchangePage, InstantCashPage,
+  GoldCoinBuyerDelhiPage, SilverBuyerDelhiPage, DiamondBuyerDelhiPage,
+  SellGoldNearMePage, SellInheritedGoldPage,
 } from "./pages/Services.jsx";
 import {
   DelhiPage, SouthDelhiPage, SouthExtensionPage, SouthExtensionPartIPage,
   LajpatNagarPage, GreaterKailashPage, DefenceColonyPage, SaketPage,
   KotlaMubarakpurPage, HauzKhasPage, NehruPlacePage, KalkajiPage, MalviyaNagarPage,
+  CrParkPage, GreenParkPage, SaritaViharPage, OkhlaPage, JasolaPage, BadarpurPage,
+  KhanpurPage, SangamViharPage, ChiragDelhiPage, SheikhSaraiPage, PanchsheelParkPage,
+  VasantKunjPage,
 } from "./pages/Areas.jsx";
 import { BlogIndexPage, BlogPostPage, blogPostSchemas } from "./pages/Blogs.jsx";
 import { PrivacyPage, TermsPage, SitemapPage, NotFoundPage } from "./pages/Legal.jsx";
@@ -137,6 +142,26 @@ export const ROUTES = [
     "Instant cash for gold in Delhi — on-spot cash, cheque or instant bank transfer in the same visit, once you accept our offer, with a receipt.",
     <InstantCashPage />, svcSchemas("Instant Cash for Gold", "instant-cash-for-gold", [F[0], F[4]]), { priority: "0.8" }),
 
+  R("/gold-coin-buyer-in-delhi", "Gold Coin Buyer in Delhi | Sell Gold Coins — Bharat Gold Buyer, South Extension",
+    "Gold coin buyer in Delhi — bank, investment, temple & commemorative gold coins valued by weight, tested purity & the day's rate. Instant payment. Call +91 9990780499.",
+    <GoldCoinBuyerDelhiPage />, svcSchemas("Gold Coin Buyer in Delhi", "gold-coin-buyer-in-delhi", [F[4], F[9]]), { priority: "0.8" }),
+
+  R("/silver-buyer-in-delhi", "Silver Buyer in Delhi | Sell Silver Jewellery, Utensils & Coins — Bharat Gold Buyer",
+    "Silver buyer in Delhi — silver jewellery, utensils, pooja articles & coins weighed in front of you, valued by content at the day's silver rate. Instant payment.",
+    <SilverBuyerDelhiPage />, svcSchemas("Silver Buyer in Delhi", "silver-buyer-in-delhi", [F[4], F[9]]), { priority: "0.8" }),
+
+  R("/diamond-buyer-in-delhi", "Diamond Buyer in Delhi | Sell Diamond Jewellery — Bharat Gold Buyer, South Extension",
+    "Diamond buyer in Delhi — solitaires, rings & set diamond jewellery evaluated on the 4Cs, gold setting valued separately & added. Instant payment. Call +91 9990780499.",
+    <DiamondBuyerDelhiPage />, svcSchemas("Diamond Buyer in Delhi", "diamond-buyer-in-delhi", [F[0], F[4]]), { priority: "0.8" }),
+
+  R("/sell-gold-near-me", "Sell Gold Near Me in South Delhi | Local Gold Buyer — Bharat Gold Buyer, South Extension",
+    "Sell gold near you in South Delhi — one established branch in South Extension with German Karat Meter testing, the day's rate & instant payment. Open 7 days.",
+    <SellGoldNearMePage />, svcSchemas("Sell Gold Near Me", "sell-gold-near-me", [F[9], F[4]]), { priority: "0.9" }),
+
+  R("/sell-inherited-gold", "Sell Inherited Gold Jewellery in Delhi | Estate Gold Buyer — Bharat Gold Buyer",
+    "Sell inherited gold jewellery in Delhi — estate & family gold valued piece by piece by tested purity & weight. No bill needed; documents & family consent explained.",
+    <SellInheritedGoldPage />, svcSchemas("Sell Inherited Gold", "sell-inherited-gold", [F[4]]), { priority: "0.8" }),
+
   // ----- keyword / local intent -----
   R("/gold-buyer-near-me", "Best Gold Buyer Near Me in Delhi | Instant Cash for Gold Near Me — Bharat Gold Buyer",
     "Looking for the best gold buyer near you in South Delhi? How to choose a nearby buyer — machine testing, the day's rate, instant cash & red flags. South Extension branch.",
@@ -228,6 +253,54 @@ export const ROUTES = [
   R("/gold-buyer-in-malviya-nagar", "Gold Buyer in Malviya Nagar | Sell Gold — Bharat Gold Buyer (South Extension)",
     "Sell gold near Malviya Nagar at Bharat Gold Buyer, South Extension — via Hauz Khas by road or metro to South Extension station. Tested valuation & instant payment.",
     <MalviyaNagarPage />, areaSchemas("Malviya Nagar", "gold-buyer-in-malviya-nagar", areaFaqs("Malviya Nagar")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-cr-park", "Gold Buyer in CR Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near CR Park (Chittaranjan Park) at Bharat Gold Buyer, South Extension — a short drive via GK-II or metro via Nehru Enclave. Karat Meter testing & instant payment.",
+    <CrParkPage />, areaSchemas("CR Park", "gold-buyer-in-cr-park", areaFaqs("CR Park")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-green-park", "Gold Buyer in Green Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Green Park at Bharat Gold Buyer, South Extension — a short drive via AIIMS or metro via Green Park & INA stations. Tested valuation & instant payment.",
+    <GreenParkPage />, areaSchemas("Green Park", "gold-buyer-in-green-park", areaFaqs("Green Park")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-sarita-vihar", "Gold Buyer in Sarita Vihar | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sarita Vihar at Bharat Gold Buyer, South Extension — via Mathura Road & Ashram, or Violet Line metro to Lajpat Nagar. Free purity testing & instant payment.",
+    <SaritaViharPage />, areaSchemas("Sarita Vihar", "gold-buyer-in-sarita-vihar", areaFaqs("Sarita Vihar")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-okhla", "Gold Buyer in Okhla | Sell Gold — Bharat Gold Buyer (South Extension Branch)",
+    "Sell gold near Okhla at Bharat Gold Buyer, South Extension — via Mathura Road & Ashram, or Magenta Line metro via Kalkaji Mandir. Machine-tested valuation & instant payment.",
+    <OkhlaPage />, areaSchemas("Okhla", "gold-buyer-in-okhla", areaFaqs("Okhla")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-jasola", "Gold Buyer in Jasola | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Jasola at Bharat Gold Buyer, South Extension — Jasola Apollo metro (Violet Line) to Lajpat Nagar, then one Pink Line stop. Free testing & instant payment.",
+    <JasolaPage />, areaSchemas("Jasola", "gold-buyer-in-jasola", areaFaqs("Jasola")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-badarpur", "Gold Buyer in Badarpur | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Badarpur at Bharat Gold Buyer, South Extension — Badarpur Border metro (Violet Line) to Lajpat Nagar, or Mathura Road via Ashram. Tested valuation & instant payment.",
+    <BadarpurPage />, areaSchemas("Badarpur", "gold-buyer-in-badarpur", areaFaqs("Badarpur")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-khanpur", "Gold Buyer in Khanpur | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Khanpur at Bharat Gold Buyer, South Extension — via MB Road, Saket & Malviya Nagar, or metro from Malviya Nagar station. Free purity testing & instant payment.",
+    <KhanpurPage />, areaSchemas("Khanpur", "gold-buyer-in-khanpur", areaFaqs("Khanpur")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-sangam-vihar", "Gold Buyer in Sangam Vihar | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sangam Vihar at Bharat Gold Buyer, South Extension — via MB Road, Khanpur & Saket, or metro from Saket/Malviya Nagar. Karat Meter testing & instant payment.",
+    <SangamViharPage />, areaSchemas("Sangam Vihar", "gold-buyer-in-sangam-vihar", areaFaqs("Sangam Vihar")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-chirag-delhi", "Gold Buyer in Chirag Delhi | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Chirag Delhi at Bharat Gold Buyer, South Extension — Chirag Delhi metro (Magenta Line) via Kalkaji Mandir, or Outer Ring Road via Lajpat Nagar. Tested valuation & instant payment.",
+    <ChiragDelhiPage />, areaSchemas("Chirag Delhi", "gold-buyer-in-chirag-delhi", areaFaqs("Chirag Delhi")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-sheikh-sarai", "Gold Buyer in Sheikh Sarai | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Sheikh Sarai at Bharat Gold Buyer, South Extension — via Press Enclave Road & Hauz Khas, or metro from Malviya Nagar/Chirag Delhi. Free testing & instant payment.",
+    <SheikhSaraiPage />, areaSchemas("Sheikh Sarai", "gold-buyer-in-sheikh-sarai", areaFaqs("Sheikh Sarai")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-panchsheel-park", "Gold Buyer in Panchsheel Park | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Panchsheel Park at Bharat Gold Buyer, South Extension — a short drive via Siri Fort Road & Aurobindo Marg, or metro via Green Park & INA. Tested valuation & instant payment.",
+    <PanchsheelParkPage />, areaSchemas("Panchsheel Park", "gold-buyer-in-panchsheel-park", areaFaqs("Panchsheel Park")), { priority: "0.8" }),
+
+  R("/gold-buyer-in-vasant-kunj", "Gold Buyer in Vasant Kunj | Sell Gold — Bharat Gold Buyer (South Extension)",
+    "Sell gold near Vasant Kunj at Bharat Gold Buyer, South Extension — via Nelson Mandela Marg & Ring Road, or Chhatarpur metro to INA. Machine-tested valuation & instant payment.",
+    <VasantKunjPage />, areaSchemas("Vasant Kunj", "gold-buyer-in-vasant-kunj", areaFaqs("Vasant Kunj")), { priority: "0.8" }),
 
   // ----- blog -----
   R("/blog", "Blog | Gold Selling Tips & Guides, Delhi — Bharat Gold Buyer",
