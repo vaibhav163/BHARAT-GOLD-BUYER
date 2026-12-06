@@ -1,12 +1,13 @@
 import React, { useState, useEffect } from "react";
 import {
   PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, ADDRESS_LINE,
-  SERVICES, AREAS, POPULAR,
+  SERVICES, AREAS, POPULAR, IMG,
 } from "../config.js";
+import { BLOGS } from "../data/core.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
 import CookieConsent from "./CookieConsent.jsx";
 
-// Topbar + header per the owner's design guide: thin dark-brown topbar,
+// Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
 // white header, round gold BGB logo, services dropdown, gold quote button.
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -44,12 +45,8 @@ export function Header() {
             <li className="dropdown">
               <a href="/our-locations">Our Locations ▾</a>
               <div className="dropdown-menu">
-                <a href="/our-locations">South Extension Branch</a>
-                <a href="/gold-buyer-in-south-extension">Gold Buyer in South Extension</a>
-                <a href="/gold-buyer-in-lajpat-nagar">Gold Buyer in Lajpat Nagar</a>
-                <a href="/gold-buyer-in-greater-kailash">Gold Buyer in Greater Kailash</a>
-                <a href="/gold-buyer-in-defence-colony">Gold Buyer in Defence Colony</a>
-                <a href="/gold-buyer-in-saket">Gold Buyer in Saket</a>
+                {AREAS.map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
+                <a className="dd-all" href="/our-locations">All Locations &amp; Branch</a>
               </div>
             </li>
             <li><a href="/why-choose-us">Why Choose Us</a></li>
@@ -73,6 +70,8 @@ export function Header() {
           <a href="/gold-rate-today">Gold Rate Today</a>
           <a href="/process">How It Works</a>
           <a href="/our-locations">Our Locations</a>
+          <span className="mm-label">Areas We Serve</span>
+          {AREAS.map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
           <a href="/why-choose-us">Why Choose Us</a>
           <a href="/gallery">Gallery</a>
           <a href="/faq">FAQs</a>
@@ -103,30 +102,46 @@ export function LeadPopup() {
   }, []);
   const close = () => setOpen(false);
   const onSubmit = makeSubmitHandler(
-    (form) => {
-      const bits = ["Free Gold Valuation Request — wants to sell: " + ((form.item && form.item.value) || "Gold Jewellery")];
-      if (form.email && form.email.value.trim()) bits.push("Email: " + form.email.value.trim());
-      if (form.message && form.message.value.trim()) bits.push("Message: " + form.message.value.trim());
-      if (form.consent && form.consent.checked) bits.push("Consent: Yes — call/SMS/email/WhatsApp.");
-      return bits.join(" · ");
-    },
+    (form) => "Free Gold Valuation Request — wants to sell: " + ((form.item && form.item.value) || "Gold Jewellery"),
     setStatus,
     () => setTimeout(close, 1500)
   );
+  const scrollToForm = () => {
+    close();
+    setTimeout(() => {
+      const el = document.getElementById("enquire");
+      if (el) el.scrollIntoView({ behavior: "smooth" });
+    }, 60);
+  };
   return (
     <div className={"popup-overlay" + (open ? " open" : "")} id="lead-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title"
       onClick={(e) => { if (e.target === e.currentTarget) close(); }}>
-      <div className="popup-modal popup-v2">
+      <div className="popup-modal">
         <button className="popup-close" aria-label="Close popup" onClick={close}>×</button>
-        <div className="popup-media" aria-hidden="true">
-          <img src="/images/about-gold.webp" alt="" />
+        <div className="popup-media">
+          <img src={IMG.popup} alt="Gold jewellery and cash — sell your old gold, silver and diamonds at Bharat Gold Buyer, South Extension, Delhi" loading="lazy" />
         </div>
-        <div className="popup-body">
-          <h3 id="popup-title">Bharat Gold Buyer</h3>
-          <p className="popup-sub">Get the best value for your gold today with our expert assistance.</p>
-          <form id="lead-popup-form" onSubmit={onSubmit}>
-            <label>
-              What do you want to sell?
+        <div className="popup-panel">
+          <div className="popup-eyebrow">Bharat Gold Buyer · South Extension</div>
+          <h3 id="popup-title">Sell Your Old Gold, Silver &amp; Diamonds</h3>
+          <p className="pop-sub">Free German Karat Meter purity testing, transparent valuation and instant payment at our South Extension branch. No obligation to sell.</p>
+          <div className="popup-chips">
+            <span>🏆 5+ Years</span>
+            <span>👥 2000+ Customers</span>
+            <span>📅 Open All 7 Days</span>
+          </div>
+          <div className="popup-actions">
+            <button type="button" className="btn-gold" onClick={scrollToForm}>Get Free Valuation</button>
+            <div className="popup-2btns">
+              <a className="btn-outline" href={`tel:${PHONE}`}>📞 Call Now</a>
+              <a className="btn-wa" href={WA} target="_blank" rel="noreferrer">💬 WhatsApp</a>
+            </div>
+          </div>
+          <div className="popup-body">
+            <div className="pop-form-title">Or Request a Callback</div>
+            <form id="lead-popup-form" onSubmit={onSubmit}>
+              <input type="text" name="name" placeholder="Your Full Name" required />
+              <input type="tel" name="phone" placeholder="Mobile Number" required pattern="[0-9]{10}" maxLength="10" />
               <select name="item" defaultValue="Gold Jewellery" aria-label="What do you want to sell?">
                 <option>Gold Jewellery</option>
                 <option>Silver Items</option>
@@ -134,38 +149,10 @@ export function LeadPopup() {
                 <option>Gold / Silver Coins</option>
                 <option>Other</option>
               </select>
-            </label>
-            <div className="leadpop-grid">
-              <label>
-                Your Name
-                <input type="text" name="name" placeholder="Your Full Name" required autoComplete="name" />
-              </label>
-              <label>
-                Your Mobile Number
-                <span className="leadpop-phone">
-                  <span className="leadpop-cc">+91</span>
-                  <input type="tel" name="phone" placeholder="10-digit mobile number" required pattern="[0-9]{10}" maxLength="10" autoComplete="tel" />
-                </span>
-              </label>
-              <label>
-                Your Email Address
-                <input type="email" name="email" placeholder="you@example.com" autoComplete="email" />
-              </label>
-              <label>
-                Message
-                <input type="text" name="message" placeholder="I want to sell…" />
-              </label>
-            </div>
-            <label className="leadpop-consent">
-              <input type="checkbox" name="consent" defaultChecked required />
-              <span>
-                I authorize company representatives to Call, SMS, Email or WhatsApp me about its products and offers.
-                This consent overrides any registration for DNC/NDNC.
-              </span>
-            </label>
-            <button type="submit" className="leadpop-submit">Submit</button>
-          </form>
-          <p className="popup-note" id="popup-status"><EnquiryStatus status={status} defaultText="We'll call you back — no spam, ever." /></p>
+              <button type="submit" className="btn-gold">Request a Callback</button>
+            </form>
+            <p className="popup-note" id="popup-status"><EnquiryStatus status={status} defaultText="We'll call you back — no spam, ever." /></p>
+          </div>
         </div>
       </div>
     </div>
@@ -177,7 +164,7 @@ export function Footer() {
     <>
       <section className="cta-band" id="contact-cta">
         <div className="eyebrow center">Get In Touch</div>
-        <h2 className="sec-title center" style={{ maxWidth: "640px" }}>Ready to Sell Your Gold?</h2>
+        <h2 className="sec-title center" style={{ maxWidth: "640px" }}>Ready to Sell Your Old Gold?</h2>
         <p style={{ fontSize: "16px", color: "var(--gray)", marginBottom: "28px", maxWidth: "520px", marginLeft: "auto", marginRight: "auto" }}>
           Walk in to our South Extension branch or call now. Free German Karat Meter valuation, no obligation, instant payment when you accept.
         </p>
@@ -217,7 +204,19 @@ export function Footer() {
             <a href="/process">How It Works</a>
           </div>
           <div className="f-col">
-            <h4>Contact &amp; Visit Us</h4>
+            <h4>Areas We Serve</h4>
+            {AREAS.slice(0, 8).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
+            <a href="/our-locations">All Areas &amp; Branch →</a>
+          </div>
+          <div className="f-col">
+            <h4>Latest Blogs</h4>
+            {[...BLOGS].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((b) => (
+              <a key={b.slug} href={"/" + b.slug}>{b.h1}</a>
+            ))}
+            <a href="/blog">All Articles →</a>
+          </div>
+          <div className="f-col">
+            <h4>Contact &amp; Hours</h4>
             <p className="footer-desc">📍 Our Branch (South Extension)<br />{ADDRESS_LINE}</p>
             <p className="footer-desc">
               📞 <a href={`tel:${PHONE}`}>{PHONE_D}</a><br />
@@ -226,12 +225,6 @@ export function Footer() {
               🕐 Open Daily: {HOURS_D}
             </p>
           </div>
-        </div>
-        <div className="footer-areas">
-          <strong>Areas We Serve:</strong>{" "}
-          {AREAS.map(([u, n], i) => (
-            <React.Fragment key={u}>{i > 0 ? " | " : ""}<a href={"/" + u}>{n}</a></React.Fragment>
-          ))}
         </div>
         <div className="footer-bottom">
           <span>© 2026 Bharat Gold Buyer. All Rights Reserved. | {ADDRESS_LINE}</span>

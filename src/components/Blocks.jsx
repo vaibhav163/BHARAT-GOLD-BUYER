@@ -162,13 +162,13 @@ export function ProcessSteps() {
   );
 }
 
-export function AreasSection({ title = "Areas We Serve — One Branch in South Extension" } = {}) {
+export function AreasSection({ title = "Areas We Serve — One Branch in South Extension", desc = null } = {}) {
   return (
     <section className="sec">
       <div className="ctr">
         <div className="eyebrow">Areas We Serve</div>
         <h2 className="sec-title">{title}</h2>
-        <p className="sec-desc">We have <strong>one branch</strong> — in South Extension. Customers travel to us from these areas for German Karat Meter testing, a transparent valuation and instant payment.</p>
+        <p className="sec-desc">{desc || (<>We have <strong>one branch</strong> — in South Extension. Customers travel to us from these areas for German Karat Meter testing, a transparent valuation and instant payment.</>)}</p>
         {AREAS.length === 0 ? (
           <EmptyState icon="📍" title="Areas coming soon" text="Call us to check how to reach our South Extension branch." />
         ) : (
@@ -233,6 +233,141 @@ export function ServiceHero({ h1, intro, bullets, formOptions }) {
       </section>
       <TrustStrip />
     </>
+  );
+}
+
+// Gold value calculator — client-side estimate only. No rate is prefilled:
+// the visitor types the day's pure-gold buying rate (or calls us for it).
+const PURITIES = [["14K", 58.3], ["18K", 75], ["20K", 83.3], ["22K", 91.6], ["24K", 99.9]];
+const inr = (n) => "₹" + n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+export function GoldCalculator() {
+  const [gross, setGross] = useState("");
+  const [nonGold, setNonGold] = useState("");
+  const [karat, setKarat] = useState("22K");
+  const [custom, setCustom] = useState("");
+  const [rate, setRate] = useState("");
+  const [deduct, setDeduct] = useState("");
+  const [, setTried] = useState(false);
+
+  const g = parseFloat(gross) || 0;
+  const ng = parseFloat(nonGold) || 0;
+  const r = parseFloat(rate) || 0;
+  const d = parseFloat(deduct) || 0;
+  const purity = custom !== "" && !isNaN(parseFloat(custom))
+    ? Math.min(100, Math.max(0, parseFloat(custom)))
+    : (PURITIES.find(([k]) => k === karat) || PURITIES[3])[1];
+  const net = Math.max(0, g - ng);
+  const valid = g > 0 && r > 0;
+  const metalValue = net * (purity / 100) * r;
+  const netValue = Math.max(0, metalValue - d);
+  const dash = "—";
+
+  return (
+    <div className="calc-wrap">
+      <div className="calc-card">
+        <h3>Enter Your Jewellery Details</h3>
+        <div className="calc-field">
+          <label htmlFor="calc-gross">Gross jewellery weight (grams)</label>
+          <input id="calc-gross" type="number" min="0" step="0.01" inputMode="decimal" placeholder="e.g. 20"
+            value={gross} onChange={(e) => setGross(e.target.value)} />
+        </div>
+        <div className="calc-field">
+          <label htmlFor="calc-nongold">Non-gold component weight (grams)</label>
+          <input id="calc-nongold" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Stones, enamel etc. — e.g. 1.5"
+            value={nonGold} onChange={(e) => setNonGold(e.target.value)} />
+          <div className="hint">Stones, enamel and other non-gold parts are not paid as gold; set diamonds are valued separately at the counter.</div>
+        </div>
+        <div className="calc-field">
+          <label>Gold purity</label>
+          <div className="purity-btns" role="group" aria-label="Gold purity">
+            {PURITIES.map(([k]) => (
+              <button type="button" key={k} className={karat === k && custom === "" ? "active" : ""}
+                onClick={() => { setKarat(k); setCustom(""); }}>{k}</button>
+            ))}
+          </div>
+        </div>
+        <div className="calc-field">
+          <label htmlFor="calc-custom">Custom purity % (optional override)</label>
+          <input id="calc-custom" type="number" min="0" max="100" step="0.1" inputMode="decimal" placeholder="e.g. 91.6"
+            value={custom} onChange={(e) => setCustom(e.target.value)} />
+        </div>
+        <div className="calc-field">
+          <label htmlFor="calc-rate">Pure-gold (24K) buying rate per gram (₹)</label>
+          <input id="calc-rate" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Ask us for today's buying rate"
+            value={rate} onChange={(e) => setRate(e.target.value)} />
+          <div className="hint">Rates change daily — call or WhatsApp us for today's buying rate, then type it here.</div>
+        </div>
+        <div className="calc-field">
+          <label htmlFor="calc-deduct">Disclosed deductions (₹, optional)</label>
+          <input id="calc-deduct" type="number" min="0" step="0.01" inputMode="decimal" placeholder="0"
+            value={deduct} onChange={(e) => setDeduct(e.target.value)} />
+        </div>
+        <button type="button" className="btn-gold" style={{ width: "100%" }} onClick={() => setTried(true)}>Calculate Estimate</button>
+      </div>
+      <div className="calc-card" aria-live="polite">
+        <h3>Your Estimate Breakdown</h3>
+        <div className="bd-row"><span>Net metal weight</span><span>{valid ? net.toFixed(2) + " g" : dash}</span></div>
+        <div className="bd-row"><span>Purity applied</span><span>{valid ? purity.toFixed(1) + "%" : dash}</span></div>
+        <div className="bd-row"><span>Estimated metal value</span><span>{valid ? inr(metalValue) : dash}</span></div>
+        <div className="bd-row"><span>Less: disclosed deductions</span><span>{valid ? inr(d) : dash}</span></div>
+        <div className="bd-total"><span>Estimated Net Value</span><span>{valid ? inr(netValue) : dash}</span></div>
+        <p className="calc-disclaimer">This is an indicative estimate only. The final offer depends on professional purity testing, actual weight, applicable buying rate and disclosed deductions.</p>
+        <a className="btn-maroon" href="#enquire">Get an Accurate Gold Valuation</a>
+      </div>
+    </div>
+  );
+}
+
+// Extended homepage enquiry form — item type, approx. weight, preferred
+// contact method and message all travel inside the item string, so the send
+// still goes through the SAME single EmailJS path (makeSubmitHandler).
+export function ValuationForm() {
+  const [status, setStatus] = useState(null);
+  const onSubmit = makeSubmitHandler((f) => {
+    const parts = [f.item.value];
+    if (f.weight && f.weight.value) parts.push("Approx weight: " + f.weight.value + " g");
+    if (f.contactMethod) parts.push("Preferred contact: " + f.contactMethod.value);
+    if (f.message && f.message.value.trim()) parts.push("Message: " + f.message.value.trim());
+    return parts.join(" | ");
+  }, setStatus);
+  return (
+    <div className="hero-form-card" id="valuation-form-card">
+      <div className="hf-head">
+        <h2>Request a Free Valuation</h2>
+        <p>Tell us what you're selling — we'll call you back with today's rate.</p>
+      </div>
+      <form className="hero-form" id="valuation-form" onSubmit={onSubmit}>
+        <div className="form-2col">
+          <input type="text" name="name" placeholder="Full Name" required />
+          <input type="tel" name="phone" placeholder="Mobile Number (10-digit)" required pattern="[0-9]{10}" maxLength="10" />
+        </div>
+        <div className="form-2col">
+          <select name="item" required defaultValue="">
+            <option value="" disabled>Item type</option>
+            <option>Gold Jewellery</option>
+            <option>Silver Items</option>
+            <option>Diamond Jewellery</option>
+            <option>Gold / Silver Coins</option>
+            <option>Pledged Gold Release</option>
+            <option>Other</option>
+          </select>
+          <input type="number" name="weight" min="0" step="0.01" inputMode="decimal" placeholder="Approximate weight (grams, optional)" />
+        </div>
+        <select name="contactMethod" defaultValue="Phone Call" aria-label="Preferred contact method">
+          <option>Phone Call</option>
+          <option>WhatsApp</option>
+          <option>Email</option>
+        </select>
+        <textarea name="message" placeholder="Message (optional)" rows="3"></textarea>
+        <label className="consent-row">
+          <input type="checkbox" name="consent" required />
+          <span>I agree to be contacted by Bharat Gold Buyer about my enquiry by phone, WhatsApp or email.</span>
+        </label>
+        <button type="submit" className="btn-gold" style={{ width: "100%" }}>Request Free Valuation</button>
+        <p className="form-note" id="valuation-form-status"><EnquiryStatus status={status} defaultText="No spam — we'll only contact you about your enquiry." /></p>
+      </form>
+    </div>
   );
 }
 

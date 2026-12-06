@@ -1,9 +1,25 @@
 # Bharat Gold Buyer — React (SSG) Build
 
-Vite 5 + React 18, prerendered to real static HTML, **clean URLs** (no `.html`),
-design per the owner's guide: cream #FFFBF3, dark brown #3E2413 headings,
-gold #D9A404 / #E9B949 accents, brown buttons #8A5A00, dark brown footer #2E1A0C.
+Vite 5 + React 18, prerendered to real static HTML, **clean URLs** (no `.html`).
 **52 pages + 404** — core, services, keyword/local-intent, 13 Delhi area pages, 5 blogs.
+
+## Dark redesign — 2026-12-06
+
+Full dark theme matching the owner's reference design: deep dark-brown background
+#160C05, alt sections #241608, cards #2B1A0D with thin gold borders, cream headings
+#FFF7E8, warm muted body text, gold accent #E3B341 (buttons carry dark text).
+Homepage rebuilt in the reference order: arch-image hero + trust checklist, 6-feature
+strip, 6-stat strip, 6 What-We-Buy photo cards, Watch section (real promo video at
+`public/videos/sona-lao-paise-pao.mp4` + process film card), About, Gold Value
+Calculator (client-side, no prefilled rate), 3 steps, Karat Meter vs Touchstone
+comparison table, 8 Why-Choose-Us cards, today's-rate call band (no published rate),
+Google-reviews link band, gallery, areas, branch + map, latest articles, FAQs, and an
+extended enquiry form (item, approx. weight, preferred contact, message, consent —
+still the same single EmailJS send to Bharat's own account). Header gained a full
+Our Locations dropdown (13 areas + All Locations); the lead popup is now a split
+image + dark-panel card with chips and Call/WhatsApp buttons above the callback form.
+Footer: 6 columns incl. Areas We Serve + Latest Blogs (old areas strip removed).
+No routes, titles, meta, schema or business facts changed.
 
 ## Local par chalana ho to (development)
 ```
