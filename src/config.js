@@ -23,13 +23,13 @@ export const GVERIFY = ""; // not set for Bharat yet
 export const LASTMOD = "2026-11-18";
 export const ADDRESS_LINE = `${STREET}, ${CITY}, ${REGION} ${PIN}, India`;
 export const IMG = {
-  hero: "/images/hero-cash.webp",
-  popup: "/images/popup-gold.webp",
+  hero: "/images/photo-gold.webp",
+  popup: "/images/photo-gold2.webp",
   about: "/images/about-gold.webp",
-  gold: "/images/service-gold.webp",
-  silver: "/images/service-silver.webp",
-  diamond: "/images/service-diamond.webp",
-  coins: "/images/service-coins.webp",
+  gold: "/images/photo-gold2.webp",
+  silver: "/images/photo-silver.webp",
+  diamond: "/images/photo-diamond.webp",
+  coins: "/images/photo-coins.webp",
   testing: "/images/feat-testing.webp",
   staff: "/images/feat-staff.webp",
   transparent: "/images/feat-transparent.webp",

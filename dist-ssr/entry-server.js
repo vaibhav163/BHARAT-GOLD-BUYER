@@ -20,13 +20,13 @@ const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Bharat+Gold+Bu
 const MAP_EMBED = "https://www.google.com/maps?q=Bharat%20Gold%20Buyer%2C%20Wazir%20Nagar%2C%20South%20Extension%2C%20New%20Delhi&output=embed";
 const ADDRESS_LINE = `${STREET}, ${CITY}, ${REGION} ${PIN}, India`;
 const IMG = {
-  hero: "/images/hero-cash.webp",
-  popup: "/images/popup-gold.webp",
+  hero: "/images/photo-gold.webp",
+  popup: "/images/photo-gold2.webp",
   about: "/images/about-gold.webp",
-  gold: "/images/service-gold.webp",
-  silver: "/images/service-silver.webp",
-  diamond: "/images/service-diamond.webp",
-  coins: "/images/service-coins.webp",
+  gold: "/images/photo-gold2.webp",
+  silver: "/images/photo-silver.webp",
+  diamond: "/images/photo-diamond.webp",
+  coins: "/images/photo-coins.webp",
   testing: "/images/feat-testing.webp",
   chart: "/images/gold-rate-chart.webp",
   store: "/images/store-front.webp"
