@@ -6,6 +6,7 @@ import {
 import { BLOGS } from "../data/core.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
 import CookieConsent from "./CookieConsent.jsx";
+import AiAssistant from "./AiAssistant.jsx";
 
 // Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
 // white header, round gold BGB logo, services dropdown, gold quote button.
@@ -15,18 +16,18 @@ export function Header() {
     <>
       <div className="topbar">
         <div className="topbar-inner">
-          <span className="topbar-addr">📍 South Extension, New Delhi – 110003</span>
-          <span>🕐 Open All 7 Days | {HOURS_D}</span>
-          <a href={WA} target="_blank" rel="noreferrer">💬 {PHONE_D}</a>
-          <a href={`tel:${PHONE}`}>📞 {PHONE2_D}</a>
-          <a href={`mailto:${EMAIL}`}>✉️ {EMAIL}</a>
+          <span className="topbar-addr">South Extension, New Delhi</span>
+          <span>Open All 7 Days · {HOURS_D}</span>
+          <a href={`tel:${PHONE}`}>{PHONE_D}</a>
+          <a href="tel:+919821598950">{PHONE2_D}</a>
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
         </div>
       </div>
       <nav className="site-nav">
         <div className="nav-inner">
           <a className="logo" href="/" aria-label="Bharat Gold Buyer — home">
             <img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="44" height="44" style={{ borderRadius: "50%" }} />
-            <span className="logo-text">Bharat <span>Gold Buyer</span></span>
+            <span className="logo-text">Bharat Gold Buyer<small>Sona Lao, Paise Pao</small></span>
           </a>
           <ul className="nav-links">
             <li><a href="/">Home</a></li>
@@ -34,19 +35,31 @@ export function Header() {
             <li className="dropdown">
               <a href="/what-we-buy">Our Services ▾</a>
               <div className="dropdown-menu">
-                <a href="/sell-gold">🥇 Cash Against Gold</a>
-                <a href="/sell-silver">🥈 Cash For Silver</a>
-                <a href="/sell-diamonds">💎 Cash For Diamond</a>
-                <a href="/sell-coins">🪙 Sell Gold &amp; Silver Coins</a>
+                <a href="/sell-gold">Cash Against Gold</a>
+                <a href="/cash-for-gold">Cash for Gold</a>
+                <a href="/sell-old-gold">Sell Old Gold</a>
+                <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
+                <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
+                <a href="/gold-purity-testing">Gold Purity Testing</a>
+                <a href="/gold-valuation">Gold Valuation</a>
+                <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
                 <a href="/release-pledged-gold">Release Pledged Gold</a>
+                <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
                 <a href="/gold-rate-today">Gold Rate Today</a>
+                <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
+                <a href="/safe-place-to-sell-gold">Safe Place to Sell Gold</a>
+                <a href="/old-gold-buyer-in-delhi">Old Gold Buyer in Delhi</a>
+                <a href="/cash-for-gold-in-south-delhi">Cash for Gold in South Delhi</a>
+                <a href="/sell-gold-jewellery-in-south-delhi">Sell Gold Jewellery in South Delhi</a>
+                <a href="/sell-silver">Cash for Silver</a>
+                <a href="/sell-diamonds">Cash for Diamond</a>
               </div>
             </li>
             <li className="dropdown">
               <a href="/our-locations">Our Locations ▾</a>
               <div className="dropdown-menu">
-                {AREAS.map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
                 <a className="dd-all" href="/our-locations">All Locations &amp; Branch</a>
+                {AREAS.slice(0, 13).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
               </div>
             </li>
             <li><a href="/why-choose-us">Why Choose Us</a></li>
@@ -163,49 +176,64 @@ export function Footer() {
   return (
     <>
       <section className="cta-band" id="contact-cta">
-        <div className="eyebrow center">Get In Touch</div>
         <h2 className="sec-title center" style={{ maxWidth: "640px" }}>Ready to Sell Your Old Gold?</h2>
-        <p style={{ fontSize: "16px", color: "var(--gray)", marginBottom: "28px", maxWidth: "520px", marginLeft: "auto", marginRight: "auto" }}>
-          Walk in to our South Extension branch or call now. Free German Karat Meter valuation, no obligation, instant payment when you accept.
+        <p className="cta-sub">
+          Walk in to our South Extension branch or call now. Free German Karat Meter valuation, no obligation, convenient payment when you accept. Open all 7 days, {HOURS_D}.
         </p>
-        <div className="cta-phone">📞 {PHONE_D}</div>
-        <div className="cta-phone-label">Call or WhatsApp — open all 7 days, {HOURS_D}</div>
         <div className="cta-btns">
-          <a className="btn-gold" href={`tel:${PHONE}`} style={{ fontSize: "16px", padding: "15px 40px" }}>Call Now</a>
-          <a className="btn-outline" href={WA} target="_blank" rel="noreferrer" style={{ fontSize: "16px", padding: "14px 40px" }}>💬 WhatsApp Us</a>
-          <a className="btn-outline" href={MAPS_URL} target="_blank" rel="noreferrer" style={{ fontSize: "16px", padding: "14px 40px" }}>📍 Get Directions</a>
+          <a className="btn-gold" href="/#enquire">Get Free Valuation</a>
+          <a className="btn-outline-light" href={`tel:${PHONE}`}>Call Now</a>
+          <a className="btn-outline-light" href={WA} target="_blank" rel="noreferrer">WhatsApp Us</a>
+          <a className="btn-outline-light" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a>
         </div>
       </section>
       <footer>
         <div className="footer-grid">
           <div>
-            <div className="footer-brand">BHARAT <span>GOLD BUYER</span></div>
+            <div className="footer-logo-row">
+              <img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="46" height="46" style={{ borderRadius: "50%" }} />
+              <div className="footer-brand">Bharat Gold Buyer<small>Sona Lao, Paise Pao</small></div>
+            </div>
             <p className="footer-desc">
-              Sell gold, silver, diamonds and coins with transparent German Karat Meter valuation and instant payment at our South Extension, Delhi branch. Sona Lao, Paise Pao.
-            </p>
-            <p className="footer-desc">
-              🛡️ Transparent Process &nbsp;·&nbsp; 🔬 Purity Testing<br />
-              ⚡ Instant Payment &nbsp;·&nbsp; 👨‍💼 Trusted Buyers
+              Sona Lao, Paise Pao. We buy gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and convenient payment at our South Extension branch in New Delhi.
             </p>
           </div>
           <div className="f-col">
             <h4>Quick Links</h4>
             <a href="/">Home</a>
             <a href="/about">About Us</a>
-            <a href="/blog">Our Blog</a>
-            <a href="/contact">Contact Us</a>
+            <a href="/what-we-buy">What We Buy</a>
+            <a href="/process">How It Works</a>
+            <a href="/why-choose-us">Why Choose Us</a>
+            <a href="/gallery">Gallery</a>
+            <a href="/blog">Blog</a>
             <a href="/faq">FAQs</a>
+            <a href="/contact">Contact Us</a>
             <a href="/sitemap">Sitemap</a>
           </div>
           <div className="f-col">
             <h4>Our Services</h4>
-            {SERVICES.slice(0, 4).map(([u, n]) => (<a key={u} href={"/" + u}>{n}</a>))}
-            <a href="/what-we-buy">What We Buy</a>
-            <a href="/process">How It Works</a>
+            <a href="/sell-gold">Cash Against Gold</a>
+            <a href="/cash-for-gold">Cash for Gold</a>
+            <a href="/sell-old-gold">Sell Old Gold</a>
+            <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
+            <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
+            <a href="/gold-purity-testing">Gold Purity Testing</a>
+            <a href="/gold-valuation">Gold Valuation</a>
+            <a href="/gold-exchange">Gold Exchange Service</a>
+            <a href="/instant-cash-for-gold">Instant Cash for Gold</a>
+            <a href="/gold-buyer-near-me">Gold Buyer Near Me</a>
+            <a href="/sell-silver">Cash for Silver</a>
+            <a href="/sell-diamonds">Cash for Diamond</a>
+            <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
+            <a href="/release-pledged-gold">Release Pledged Gold</a>
+            <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
+            <a href="/gold-rate-today">Gold Rate Today</a>
+            <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
           </div>
           <div className="f-col">
             <h4>Areas We Serve</h4>
-            {AREAS.slice(0, 8).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
+            {AREAS.slice(0, 13).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
             <a href="/our-locations">All Areas &amp; Branch →</a>
           </div>
           <div className="f-col">
@@ -217,12 +245,13 @@ export function Footer() {
           </div>
           <div className="f-col">
             <h4>Contact &amp; Hours</h4>
-            <p className="footer-desc">📍 Our Branch (South Extension)<br />{ADDRESS_LINE}</p>
+            <p className="footer-desc">{ADDRESS_LINE}</p>
             <p className="footer-desc">
-              📞 <a href={`tel:${PHONE}`}>{PHONE_D}</a><br />
-              📞 <a href="tel:+919821598950">{PHONE2_D}</a><br />
-              ✉️ <a href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
-              🕐 Open Daily: {HOURS_D}
+              <a href={`tel:${PHONE}`}>{PHONE_D}</a><br />
+              <a href="tel:+919821598950">{PHONE2_D}</a><br />
+              <a href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
+              Open All 7 Days: {HOURS_D}<br />
+              Nearest Metro: South Extension (Pink Line)
             </p>
           </div>
         </div>
@@ -234,10 +263,7 @@ export function Footer() {
           </button>
         </div>
       </footer>
-      <div className="floating">
-        <a className="fab fab-wa" href={WA} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">💬</a>
-        <a className="fab fab-ph" href={`tel:${PHONE}`} aria-label="Call us">📞</a>
-      </div>
+      <AiAssistant />
       <div className="sticky-call">
         <a href={`tel:${PHONE}`} className="sc-call">📞 Call {PHONE_D}</a>
         <a href={WA} target="_blank" rel="noreferrer" className="sc-wa">💬 WhatsApp</a>

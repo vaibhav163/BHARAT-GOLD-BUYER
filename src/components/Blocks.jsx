@@ -273,8 +273,8 @@ export function GoldCalculator() {
             value={gross} onChange={(e) => setGross(e.target.value)} />
         </div>
         <div className="calc-field">
-          <label htmlFor="calc-nongold">Non-gold component weight (grams)</label>
-          <input id="calc-nongold" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Stones, enamel etc. — e.g. 1.5"
+          <label htmlFor="calc-nongold">Non-gold component weight — stones, enamel etc. (grams)</label>
+          <input id="calc-nongold" type="number" min="0" step="0.01" inputMode="decimal" placeholder="e.g. 1.5"
             value={nonGold} onChange={(e) => setNonGold(e.target.value)} />
           <div className="hint">Stones, enamel and other non-gold parts are not paid as gold; set diamonds are valued separately at the counter.</div>
         </div>
@@ -288,18 +288,18 @@ export function GoldCalculator() {
           </div>
         </div>
         <div className="calc-field">
-          <label htmlFor="calc-custom">Custom purity % (optional override)</label>
-          <input id="calc-custom" type="number" min="0" max="100" step="0.1" inputMode="decimal" placeholder="e.g. 91.6"
+          <label htmlFor="calc-custom">Custom purity % (optional — overrides buttons above)</label>
+          <input id="calc-custom" type="number" min="0" max="100" step="0.1" inputMode="decimal" placeholder="e.g. 87.5"
             value={custom} onChange={(e) => setCustom(e.target.value)} />
         </div>
         <div className="calc-field">
-          <label htmlFor="calc-rate">Pure-gold (24K) buying rate per gram (₹)</label>
+          <label htmlFor="calc-rate">Pure-gold (24K) buying rate per gram (₹) — enter today's rate</label>
           <input id="calc-rate" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Ask us for today's buying rate"
             value={rate} onChange={(e) => setRate(e.target.value)} />
           <div className="hint">Rates change daily — call or WhatsApp us for today's buying rate, then type it here.</div>
         </div>
         <div className="calc-field">
-          <label htmlFor="calc-deduct">Disclosed deductions (₹, optional)</label>
+          <label htmlFor="calc-deduct">Disclosed deductions, if any (₹, optional)</label>
           <input id="calc-deduct" type="number" min="0" step="0.01" inputMode="decimal" placeholder="0"
             value={deduct} onChange={(e) => setDeduct(e.target.value)} />
         </div>
@@ -310,8 +310,8 @@ export function GoldCalculator() {
         <div className="bd-row"><span>Net metal weight</span><span>{valid ? net.toFixed(2) + " g" : dash}</span></div>
         <div className="bd-row"><span>Purity applied</span><span>{valid ? purity.toFixed(1) + "%" : dash}</span></div>
         <div className="bd-row"><span>Estimated metal value</span><span>{valid ? inr(metalValue) : dash}</span></div>
-        <div className="bd-row"><span>Less: disclosed deductions</span><span>{valid ? inr(d) : dash}</span></div>
-        <div className="bd-total"><span>Estimated Net Value</span><span>{valid ? inr(netValue) : dash}</span></div>
+        <div className="bd-row"><span>Less: deductions</span><span>{valid ? inr(d) : dash}</span></div>
+        <div className="bd-total"><span>Estimated net value</span><span>{valid ? inr(netValue) : dash}</span></div>
         <p className="calc-disclaimer">This is an indicative estimate only. The final offer depends on professional purity testing, actual weight, applicable buying rate and disclosed deductions.</p>
         <a className="btn-maroon" href="#enquire">Get an Accurate Gold Valuation</a>
       </div>
@@ -339,12 +339,17 @@ export function ValuationForm() {
       </div>
       <form className="hero-form" id="valuation-form" onSubmit={onSubmit}>
         <div className="form-2col">
-          <input type="text" name="name" placeholder="Full Name" required />
-          <input type="tel" name="phone" placeholder="Mobile Number (10-digit)" required pattern="[0-9]{10}" maxLength="10" />
+          <label className="vf-label">Full name *
+            <input type="text" name="name" placeholder="Your full name" required />
+          </label>
+          <label className="vf-label">Mobile number (10-digit) *
+            <input type="tel" name="phone" placeholder="10-digit mobile number" required pattern="[0-9]{10}" maxLength="10" />
+          </label>
         </div>
         <div className="form-2col">
+          <label className="vf-label">Item type *
           <select name="item" required defaultValue="">
-            <option value="" disabled>Item type</option>
+            <option value="" disabled>Select item type</option>
             <option>Gold Jewellery</option>
             <option>Silver Items</option>
             <option>Diamond Jewellery</option>
@@ -352,17 +357,24 @@ export function ValuationForm() {
             <option>Pledged Gold Release</option>
             <option>Other</option>
           </select>
-          <input type="number" name="weight" min="0" step="0.01" inputMode="decimal" placeholder="Approximate weight (grams, optional)" />
+          </label>
+          <label className="vf-label">Approx weight (grams, optional)
+            <input type="number" name="weight" min="0" step="0.01" inputMode="decimal" placeholder="e.g. 20" />
+          </label>
         </div>
-        <select name="contactMethod" defaultValue="Phone Call" aria-label="Preferred contact method">
-          <option>Phone Call</option>
-          <option>WhatsApp</option>
-          <option>Email</option>
-        </select>
-        <textarea name="message" placeholder="Message (optional)" rows="3"></textarea>
+        <label className="vf-label">Preferred contact method *
+          <select name="contactMethod" defaultValue="Phone Call" required>
+            <option>Phone Call</option>
+            <option>WhatsApp</option>
+            <option>Email</option>
+          </select>
+        </label>
+        <label className="vf-label">Message (optional)
+          <textarea name="message" placeholder="Anything we should know?" rows="3"></textarea>
+        </label>
         <label className="consent-row">
           <input type="checkbox" name="consent" required />
-          <span>I agree to be contacted by Bharat Gold Buyer about my enquiry by phone, WhatsApp or email.</span>
+          <span>I agree to be contacted by Bharat Gold Buyer about my enquiry by phone, WhatsApp or email. *</span>
         </label>
         <button type="submit" className="btn-gold" style={{ width: "100%" }}>Request Free Valuation</button>
         <p className="form-note" id="valuation-form-status"><EnquiryStatus status={status} defaultText="No spam — we'll only contact you about your enquiry." /></p>
