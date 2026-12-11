@@ -39,10 +39,10 @@ const urls = smRoutes
     return `  <url><loc>${loc}</loc><lastmod>${LASTMOD}</lastmod><changefreq>${freq}</changefreq><priority>${r.priority || "0.7"}</priority></url>`;
   })
   .join("\n");
-writeFileSync(
-  join(dist, "sitemap.xml"),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`,
-  "utf-8"
-);
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+writeFileSync(join(dist, "sitemap.xml"), sitemapXml, "utf-8");
+// Keep a committed copy in public/ too, so sitemap.xml is served even if a
+// deploy ever runs a client-only build (public/ is copied verbatim to dist/).
+writeFileSync(join(root, "public", "sitemap.xml"), sitemapXml, "utf-8");
 console.log(`sitemap.xml: ${smRoutes.length} URLs`);
 console.log(`done: ${routes.length} pages`);
