@@ -5,7 +5,7 @@ import {
 } from "../config.js";
 import { BLOGS } from "../data/core.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
-import CookieConsent from "./CookieConsent.jsx";
+// import CookieConsent from "./CookieConsent.jsx";
 import AiAssistant from "./AiAssistant.jsx";
 
 // Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
@@ -281,7 +281,7 @@ export default function Layout({ children, popup = false }) {
         {children}
       </main>
       <Footer />
-      <CookieConsent />
+      {/* <CookieConsent /> */}
     </>
   );
 }
