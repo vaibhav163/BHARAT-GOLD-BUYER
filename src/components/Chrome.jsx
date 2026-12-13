@@ -5,7 +5,6 @@ import {
 } from "../config.js";
 import { BLOGS } from "../data/core.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
-// import CookieConsent from "./CookieConsent.jsx";
 import AiAssistant from "./AiAssistant.jsx";
 
 // Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
@@ -257,10 +256,6 @@ export function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 Bharat Gold Buyer. All Rights Reserved. | {ADDRESS_LINE}</span>
-          <button type="button" className="cookie-settings-link"
-            onClick={() => window.dispatchEvent(new CustomEvent("bgb-cookie-settings"))}>
-            🍪 Cookie Settings
-          </button>
         </div>
       </footer>
       <AiAssistant />
@@ -281,7 +276,6 @@ export default function Layout({ children, popup = false }) {
         {children}
       </main>
       <Footer />
-      {/* <CookieConsent /> */}
     </>
   );
 }

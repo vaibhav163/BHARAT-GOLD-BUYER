@@ -1,5 +1,5 @@
 // Toast notifications — imperative utility, safe to call from anywhere
-// (enquiry flow, cookie consent). Creates its own container in the DOM,
+// (enquiry flow). Creates its own container in the DOM,
 // auto-dismisses, click to dismiss early. Animation is disabled under
 // prefers-reduced-motion via the .toast rules in style.css.
 export function showToast(message, type = "success", ms = 4200) {
