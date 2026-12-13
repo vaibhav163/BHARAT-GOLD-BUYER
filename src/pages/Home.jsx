@@ -158,8 +158,7 @@ export default function HomePage() {
           <h2 className="sec-title">About Bharat Gold Buyer</h2>
           <div className="sell-now-wrap" style={{ marginTop: "28px" }}>
             <div className="img-box">
-              <SkeletonImg className="skel-fill" src="/images/about-bharat-gold-buyer.webp" alt="Silver bars, articles and cash — Bharat Gold Buyer, South Extension, Delhi" width="500" height="375" />
-            </div>
+<SkeletonImg className="skel-fill" src="/images/571bb39c-0cdd-46ac-823b-3008a68c049d.webp" alt="Gold valuation using German Karat Meter at Bharat Gold Buyer in South Extension Delhi" width="500" height="375" />            </div>
             <div>
               <p style={{ fontSize: "15px", color: "var(--body)", lineHeight: "1.8" }}>
                 <strong>Sona Lao, Paise Pao.</strong> Bharat Gold Buyer is a trusted gold, silver and diamond buyer at Wazir Nagar, South Extension, Delhi. We help you turn unused jewellery, coins and articles into money — with professional purity testing, a transparent valuation explained in front of you, and convenient payment in the same visit.
