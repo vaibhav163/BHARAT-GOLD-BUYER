@@ -22,11 +22,11 @@ const STATS6 = [
 ];
 
 const BUY6 = [
-  ["/images/buy-gold-jewellery.webp", "Gold Jewellery", "Necklaces, bangles, rings, chains, earrings and sets — in any condition, old or new.", "/cash-for-gold", "Cash for Gold →"],
-  ["/images/buy-silver-jewellery.webp", "Silver Jewellery & Articles", "Silver jewellery, utensils, pooja articles and other silver items, valued by weight and purity.", "/sell-silver", "Cash for Silver →"],
-  ["/images/buy-diamond-jewellery.webp", "Diamond Jewellery", "Diamond rings, solitaires, pendants and sets. Diamonds are assessed alongside the gold or platinum setting.", "/sell-diamonds", "Cash for Diamond →"],
+  ["/images/297d15a0-0e19-4801-b4f1-60b2850275d6.png", "Gold Jewellery", "Necklaces, bangles, rings, chains, earrings and sets — in any condition, old or new.", "/cash-for-gold", "Cash for Gold →"],
+  ["/images/909d9e17-4541-4350-aee6-dadd28c52af8.png", "Silver Jewellery & Articles", "Silver jewellery, utensils, pooja articles and other silver items, valued by weight and purity.", "/sell-silver", "Cash for Silver →"],
+  ["/images/3c857576-b671-4619-ad4b-8f4a76ae80d1.png", "Diamond Jewellery", "Diamond rings, solitaires, pendants and sets. Diamonds are assessed alongside the gold or platinum setting.", "/sell-diamonds", "Cash for Diamond →"],
   ["/images/buy-gold-silver-coins.webp", "Gold & Silver Coins", "Bank, investment, temple and commemorative coins and bars, valued by weight and purity.", "/sell-coins", "Sell Gold & Silver Coins →"],
-  ["/images/buy-broken-gold.webp", "Broken or Damaged Gold", "Broken chains, single earrings, dented bangles — condition does not matter, the metal does.", "/sell-broken-gold", "Sell Broken Gold Jewellery →"],
+  ["/images/1baf1028-c8b2-4e8b-b233-7f26f2de6eb4.png", "Broken or Damaged Gold", "Broken chains, single earrings, dented bangles — condition does not matter, the metal does.", "/sell-broken-gold", "Sell Broken Gold Jewellery →"],
   ["/images/pledged-gold-release.webp" , "Pledged Gold Release Assistance", "Gold pledged against a loan? We help you settle, release it and keep the difference.", "/release-pledged-gold", "Release Pledged Gold →"],
 ];
 
