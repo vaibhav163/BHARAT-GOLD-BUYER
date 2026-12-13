@@ -244,18 +244,20 @@ export default function HomePage() {
               </div>
             </div>
             <div>
-              <a className="map-card map-stylised" href={MAPS_URL} target="_blank" rel="noreferrer" aria-label="Open Bharat Gold Buyer location in Google Maps">
-                <span className="map-road r1"></span><span className="map-road r2"></span>
-                <span className="map-road r3"></span><span className="map-road r4"></span>
-                <span className="map-label l1">South Extension</span>
-                <span className="map-label l2">Kotla Mubarakpur</span>
-                <span className="map-label l3">Ring Road</span>
-                <span className="map-pin">📍</span>
-                <span className="map-bar">
-                  <span>📍 1515, Wazir Nagar, South Ex Part I</span>
-                  <span className="map-dir-btn">Directions ↗</span>
-                </span>
-              </a>
+             <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.020840923847!2d77.22321157570745!3d28.569136886956194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce35a1d470653%3A0x24fca5337846f7e8!2sBharat%20Gold%20Buyer!5e0!3m2!1sen!2sin!4v1797166926032!5m2!1sen!2sin"
+  width="100%"
+  height="390"
+  style={{
+    border: "1px solid #dfc69d",
+    borderRadius: "15px",
+    display: "block"
+  }}
+  allowFullScreen
+  loading="lazy"
+  referrerPolicy="strict-origin-when-cross-origin"
+  title="Bharat Gold Buyer - South Extension Delhi Google Maps"
+/>
               <p className="film-note" style={{ textAlign: "left" }}>Tap the map or "Get Directions" to open our location in Google Maps and navigate to the branch.</p>
             </div>
           </div>
