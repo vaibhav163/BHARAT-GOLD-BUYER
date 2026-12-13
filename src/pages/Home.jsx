@@ -213,8 +213,7 @@ export default function HomePage() {
           <div className="gallery-grid cols-4">
             {GALLERY4.map(([src, cap], i) => (
               <figure className="gallery-item" key={i}>
-                <div className="g-img"><SkeletonImg src={src} alt={cap + " — Bharat Gold Buyer, South Extension, Delhi"} className="skel-fill" /></div>
-                <figcaption>{cap}</figcaption>
+<div className="g-img"><img src={src} alt={cap + " – Bharat Gold Buyer, South Extension, Delhi"} style={{width:"100%", height:"100%", objectFit:"cover", display:"block"}} /></div>                <figcaption>{cap}</figcaption>
               </figure>
             ))}
           </div>
