@@ -31,10 +31,12 @@ const BUY6 = [
 ];
 
 const GALLERY4 = [
-  ["/images/photo-gold2.webp", "Gold jewellery — illustrative"],
-  [IMG.silver, "Silver articles — illustrative"],
-  [IMG.diamond, "Diamond jewellery — illustrative"],
-  [IMG.coins, "Coins we buy — illustrative"],
+  const GALLERY4 = [
+  ["/images/297d15a0-0e19-4801-b4f1-60b2850275d6.png", "Gold Jewellery — Illustrative"],
+  ["/images/909d9e17-4541-4350-aee6-dadd28c52af8.png", "Silver Articles — Illustrative"],
+  ["/images/3c857576-b671-4619-ad4b-8f4a76ae80d1.png", "Diamond Jewellery — Illustrative"],
+  ["/images/c1d59df7-f6af-40d8-9f41-4b0c2c1ef104.png", "Coins We Buy — Illustrative"],
+];
 ];
 
 const fmtDate = (d) => {
