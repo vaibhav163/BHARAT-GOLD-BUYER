@@ -104,8 +104,7 @@ export default function HomePage() {
           <div className="buy-cards cols-3">
             {BUY6.map(([img, t, d, u, link], i) => (
               <div className="buy-card stack" key={i}>
-                <div className="bc-media"><SkeletonImg src={img} alt={t + " — Bharat Gold Buyer, Delhi"} className="skel-fill" /></div>
-                <div className="bc-body"><h3>{t}</h3><p>{d}</p><a href={u}>{link}</a></div>
+<div className="bc-media"><img src={img} alt={t + " – Bharat Gold Buyer, Delhi"} style={{width:"100%", height:"100%", objectFit:"cover", display:"block"}} /></div>                <div className="bc-body"><h3>{t}</h3><p>{d}</p><a href={u}>{link}</a></div>
               </div>
             ))}
           </div>
