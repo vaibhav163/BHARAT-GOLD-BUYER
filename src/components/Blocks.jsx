@@ -213,24 +213,482 @@ export function ServicesSection() {
   );
 }
 
-export function ServiceHero({ h1, intro, bullets, formOptions }) {
+export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false }) {
+
+  if (sellGold) {
+    return (
+      <>
+        <style>{`
+          .bgb-sg-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: #390709;
+            color: #fff9ef;
+          }
+
+          .bgb-sg-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background-image:
+              linear-gradient(90deg,
+                #390709 0%,
+                rgba(57,7,9,.97) 24%,
+                rgba(57,7,9,.65) 40%,
+                rgba(57,7,9,.06) 64%,
+                rgba(57,7,9,.35) 100%),
+              url("/images/sell-gold-hero.webp");
+            background-size: cover, auto 115%;
+            background-position: center, right center;
+            background-repeat: no-repeat;
+          }
+
+          .bgb-sg-inner {
+            max-width: 1600px;
+            margin: auto;
+            padding: 65px 4%;
+            min-height: 650px;
+            display: grid;
+            grid-template-columns: minmax(0,1.3fr) minmax(0,.85fr);
+            gap: clamp(35px,19vw,290px);
+            align-items: center;
+            box-sizing: border-box;
+          }
+
+          .bgb-sg-location {
+            color: #fff1dd;
+            font-size: 15px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #b78337;
+            margin-bottom: 25px;
+          }
+
+          .bgb-sg-tag {
+            color: #ffd36a;
+            font-size: clamp(15px,1.5vw,23px);
+            font-weight: 700;
+            margin-bottom: 16px;
+          }
+
+          .bgb-sg-hero h1 {
+            color: #fffaf1;
+            font-family: Georgia, serif;
+            font-size: clamp(40px,4.5vw,74px);
+            line-height: 1.05;
+            font-weight: 700;
+            margin: 0 0 20px;
+          }
+
+          .bgb-sg-gold {
+            color: #ffca53;
+          }
+
+          .bgb-sg-slogan {
+            font-size: clamp(22px,2.5vw,38px);
+            font-weight: 700;
+            font-style: italic;
+            color: #ffce61;
+            margin-bottom: 18px;
+          }
+
+          .bgb-sg-description {
+            color: #fff8ee;
+            font-size: clamp(16px,1.3vw,20px);
+            line-height: 1.6;
+            margin: 0 0 28px;
+          }
+
+          .bgb-sg-features {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            margin: 25px 0 34px;
+          }
+
+          .bgb-sg-feature {
+            text-align: center;
+            padding: 5px 12px;
+            border-right: 1px solid #94622f;
+            color: #fff;
+            font-size: 15px;
+            line-height: 1.4;
+            font-weight: 600;
+          }
+
+          .bgb-sg-feature:last-child {
+            border-right: 0;
+          }
+
+          .bgb-sg-feature svg {
+            display: block;
+            margin: 0 auto 10px;
+            color: #ffd05a;
+          }
+
+          .bgb-sg-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+          }
+
+          .bgb-sg-buttons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 22px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform .2s ease;
+          }
+
+          .bgb-sg-buttons a:hover {
+            transform: translateY(-2px);
+          }
+
+          .bgb-sg-call {
+            background: linear-gradient(135deg,#ffd36c,#dfa01a);
+            color: #260b05;
+            border: 1px solid #ffcf60;
+          }
+
+          .bgb-sg-whatsapp {
+            background: #123918;
+            color: #ffffff;
+            border: 2px solid #76d84c;
+          }
+
+          .bgb-sg-form {
+            width: 100%;
+            max-width: none;
+            min-width: 0;
+            display: block;
+            box-sizing: border-box;
+            background: #fff3df;
+            border: 3px solid #eeb435;
+            border-radius: 22px;
+            padding: 4px;
+            color: #36100b;
+            box-shadow: 0 15px 45px rgba(0,0,0,.3);
+          }
+
+          .bgb-sg-form > * {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            box-sizing: border-box;
+          }
+
+          .bgb-sg-trust {
+            background: #fbefdc;
+            padding: 30px 4%;
+          }
+
+          .bgb-sg-trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            max-width: 1550px;
+            margin: auto;
+          }
+
+          .bgb-sg-trust-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px 20px;
+            border-right: 1px solid #ddc6a0;
+            color: #37160c;
+          }
+
+          .bgb-sg-trust-item:last-child {
+            border-right: 0;
+          }
+
+          .bgb-sg-trust-item svg {
+            color: #b87c0e;
+            flex-shrink: 0;
+          }
+
+          .bgb-sg-trust-item strong {
+            display: block;
+            font-size: 17px;
+            margin-bottom: 4px;
+          }
+
+          .bgb-sg-trust-item small {
+            font-size: 13px;
+            line-height: 1.5;
+          }
+
+          @media(max-width:1100px) {
+            .bgb-sg-inner {
+              gap: 45px;
+            }
+
+            .bgb-sg-trust-grid {
+              grid-template-columns: repeat(2,1fr);
+              gap: 15px 0;
+            }
+
+            .bgb-sg-trust-item:nth-child(2) {
+              border-right: 0;
+            }
+          }
+
+          @media(max-width:767px) {
+            .bgb-sg-inner {
+              grid-template-columns: 1fr;
+              padding: 35px 20px;
+              gap: 30px;
+              min-height: auto;
+            }
+
+            .bgb-sg-hero::before {
+              background-image:
+                linear-gradient(rgba(57,7,9,.87),rgba(57,7,9,.72)),
+                url("/images/sell-gold-hero.webp");
+              background-size: cover;
+              background-position: center;
+            }
+
+            .bgb-sg-location {
+              font-size: 11px;
+              letter-spacing: 1.5px;
+            }
+
+            .bgb-sg-hero h1 {
+              font-size: clamp(34px,9vw,48px);
+            }
+
+            .bgb-sg-feature {
+              font-size: 12px;
+              padding: 5px;
+            }
+
+            .bgb-sg-buttons a {
+              flex: 1 1 auto;
+              font-size: 13px;
+              padding: 13px 12px;
+            }
+
+            .bgb-sg-trust {
+              padding: 20px 12px;
+            }
+
+            .bgb-sg-trust-item {
+              padding: 10px;
+              gap: 8px;
+              align-items: flex-start;
+            }
+
+            .bgb-sg-trust-item svg {
+              width: 28px;
+              height: 28px;
+            }
+
+            .bgb-sg-trust-item strong {
+              font-size: 12px;
+            }
+
+            .bgb-sg-trust-item small {
+              font-size: 11px;
+            }
+          }
+        `}</style>
+
+        <section className="bgb-sg-hero" id="hero">
+          <div className="bgb-sg-inner">
+
+            <div className="bgb-sg-content">
+
+              <div className="bgb-sg-location">
+                📍 South Extension, New Delhi
+              </div>
+
+              <div className="bgb-sg-tag">
+                SELL YOUR GOLD WITH CONFIDENCE
+              </div>
+
+              <h1>
+                Cash Against <span className="bgb-sg-gold">Gold</span>
+                <br />
+                in Delhi
+              </h1>
+
+              <div className="bgb-sg-slogan">
+                Your Gold. Its True Value.
+              </div>
+
+              <p className="bgb-sg-description">
+                Turn your old, unused or broken gold jewellery into money
+                with free purity testing, transparent valuation and instant
+                payment options at our South Extension branch.
+              </p>
+
+              <div className="bgb-sg-features">
+                {[
+                  ["M8 3H5a2 2 0 0 0-2 2v3 M16 3h3a2 2 0 0 1 2 2v3 M21 16v3a2 2 0 0 1-2 2h-3 M8 21H5a2 2 0 0 1-2-2v-3 M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0", "German Karat Meter Testing"],
+                  ["M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z", "Transparent Valuation"],
+                  ["M13 2L3 14h8l-1 8 11-13h-8z", "Instant Payment"]
+                ].map(([path, label], i) => (
+                  <div className="bgb-sg-feature" key={i}>
+                    <svg
+                      width="42"
+                      height="42"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d={path} />
+                    </svg>
+                    {label}
+                  </div>
+                ))}
+              </div>
+
+              <div className="bgb-sg-buttons">
+
+                <a
+                  className="bgb-sg-call"
+                  href={`tel:${PHONE}`}
+                >
+                  ☎ &nbsp; Call Now: {PHONE_D}
+                </a>
+
+                <a
+                  className="bgb-sg-whatsapp"
+                  href={WA}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp Us
+                </a>
+
+              </div>
+
+            </div>
+
+            <div className="hero-right bgb-sg-form">
+              <HeroForm options={formOptions} />
+            </div>
+
+          </div>
+        </section>
+
+        <section className="bgb-sg-trust">
+          <div className="bgb-sg-trust-grid">
+
+            {[
+              [
+                "M12 2l9 4v6c0 5-5 9-9 10-4-1-9-5-9-10V6z M8 12l3 3 5-6",
+                "Free Purity Testing",
+                "On German Karat Meter"
+              ],
+              [
+                "M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z",
+                "Fair & Transparent Pricing",
+                "Based on today's market rate"
+              ],
+              [
+                "M3 6h16a2 2 0 0 1 2 2v12H3a2 2 0 0 1-2-2V6l15-4v4 M21 10h-6v6h6 M17 13h1",
+                "Instant Payment",
+                "Cash, Cheque or Bank Transfer"
+              ],
+              [
+                "M2 10l5-5 5 3 5-3 5 5-5 7-5 3-5-3z M8 12l4-4 M12 14l4 4",
+                "No Obligation to Sell",
+                "Get a free valuation first"
+              ]
+            ].map(([path, title, sub], i) => (
+              <div className="bgb-sg-trust-item" key={i}>
+
+                <svg
+                  width="43"
+                  height="43"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d={path} />
+                </svg>
+
+                <div>
+                  <strong>{title}</strong>
+                  <small>{sub}</small>
+                </div>
+
+              </div>
+            ))}
+
+          </div>
+        </section>
+      </>
+    );
+  }
+
   return (
     <>
       <section className="hero" id="hero">
         <div className="hero-inner">
+
           <div className="hero-left">
-            <div className="hero-tag">📍 South Extension, New Delhi</div>
-            <h1 className="hero-title" style={{ fontSize: "42px", lineHeight: "1.15" }}>{h1}</h1>
+
+            <div className="hero-tag">
+              📍 South Extension, New Delhi
+            </div>
+
+            <h1
+              className="hero-title"
+              style={{ fontSize: "42px", lineHeight: "1.15" }}
+            >
+              {h1}
+            </h1>
+
             <p className="hero-subtitle">{intro}</p>
-            <ul className="hero-bullets">{bullets.slice(0, 3).map((b, i) => <li key={i}>{b}</li>)}</ul>
+
+            <ul className="hero-bullets">
+              {bullets.slice(0, 3).map((b, i) => (
+                <li key={i}>{b}</li>
+              ))}
+            </ul>
+
             <div className="hero-btns">
-              <a className="btn-gold" href={`tel:${PHONE}`}>📞 Call {PHONE_D}</a>
-              <a className="btn-outline" href={WA} target="_blank" rel="noreferrer">💬 WhatsApp Us</a>
+
+              <a className="btn-gold" href={`tel:${PHONE}`}>
+                📞 Call {PHONE_D}
+              </a>
+
+              <a
+                className="btn-outline"
+                href={WA}
+                target="_blank"
+                rel="noreferrer"
+              >
+                💬 WhatsApp Us
+              </a>
+
             </div>
           </div>
-          <div className="hero-right"><HeroForm options={formOptions} /></div>
+
+          <div className="hero-right">
+            <HeroForm options={formOptions} />
+          </div>
+
         </div>
       </section>
+
       <TrustStrip />
     </>
   );
