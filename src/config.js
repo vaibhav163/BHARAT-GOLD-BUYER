@@ -20,7 +20,7 @@ export const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=Bharat+
 export const MAP_EMBED = "https://www.google.com/maps?q=Bharat%20Gold%20Buyer%2C%20Wazir%20Nagar%2C%20South%20Extension%2C%20New%20Delhi&output=embed";
 export const GTM = ""; // not set for Bharat yet \u2014 tracking is dataLayer-only until the owner provides an ID
 export const GVERIFY = ""; // not set for Bharat yet
-export const LASTMOD = "2026-12-06";
+export const LASTMOD = "2026-12-14";
 export const ADDRESS_LINE = `${STREET}, ${CITY}, ${REGION} ${PIN}, India`;
 export const IMG = {
   hero: "/images/photo-gold.webp",

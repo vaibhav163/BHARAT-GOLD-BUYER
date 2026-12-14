@@ -62,6 +62,7 @@ Base: https://www.bharatgoldbuyer.com
 | 56 | How to check gold purity at home | `/blog-how-to-check-gold-purity-at-home` |
 | 57 | Best time to sell old gold | `/blog-best-time-to-sell-old-gold` |
 | 58 | Sell inherited gold jewellery (guide) | `/blog-sell-inherited-gold-jewellery` |
+| 59 | Gold purity tested without damaging jewellery / German Karat Meter testing | `/gold-purity-tested-without-damaging-jewellery` |
 
 ## Notes
 - Every area page states plainly that Bharat Gold Buyer has **one branch only**
