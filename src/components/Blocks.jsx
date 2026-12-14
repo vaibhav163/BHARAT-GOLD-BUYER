@@ -672,14 +672,29 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
                   ☎ &nbsp; Call Now: {PHONE_D}
                 </a>
 
-                <a
-                  className="bgb-sg-whatsapp"
-                  href={WA}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  WhatsApp Us
-                </a>
+               <a
+  className="bgb-sg-whatsapp"
+  href={WA}
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{ gap: "10px", fontSize: "18px" }}
+>
+  <svg
+    width="28"
+    height="28"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="#86e568"
+    strokeWidth="1.9"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M21 11.5a9 9 0 0 1-13.4 7.9L3 21l1.6-4.6A9 9 0 1 1 21 11.5Z" />
+    <path d="M8 7c-1 0-2 1-1.5 3 1 4 4.5 6.5 7 6.5 1.5 0 2.5-1 2.5-2l-3-1.5-1 1c-2-1-3-2-4-4l1-1Z" />
+  </svg>
+  WhatsApp Us
+</a>
 
               </div>
 
