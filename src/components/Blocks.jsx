@@ -32,26 +32,362 @@ export function EmptyState({ icon = "🔍", title = "Nothing here yet", text = "
 
 export function HeroForm({ options } = {}) {
   const opts = options || [
-    "Gold Jewellery", "Silver Items", "Diamond Jewellery",
-    "Gold / Silver Coins", "Pledged Gold Release", "Other",
+    "Gold Jewellery",
+    "Silver Items",
+    "Diamond Jewellery",
+    "Gold / Silver Coins",
+    "Pledged Gold Release",
+    "Other",
   ];
+
   const [status, setStatus] = useState(null);
   const onSubmit = makeSubmitHandler((f) => f.item.value, setStatus);
+
   return (
-    <div className="hero-form-card" id="hero-form-card">
+    <div
+      className="hero-form-card bgb-premium-quote"
+      id="hero-form-card"
+    >
+      <style>{`
+        .hero-form-card.bgb-premium-quote {
+          background: linear-gradient(145deg,#fff5e5,#f8ebd6);
+          border: 3px solid #e8aa23;
+          border-radius: 24px;
+          padding: 28px 26px;
+          width: 100%;
+          max-width: 460px;
+          box-sizing: border-box;
+          overflow: hidden;
+          box-shadow: 0 15px 40px rgba(45,12,5,.18);
+          color: #35100d;
+        }
+
+        .bgb-sg-form {
+          background: transparent !important;
+          border: 0 !important;
+          padding: 0 !important;
+          box-shadow: none !important;
+        }
+
+        .bgb-premium-quote .hf-head {
+          background: transparent;
+          padding: 0;
+          border: 0;
+          margin-bottom: 24px;
+          text-align: center;
+        }
+
+        .bgb-premium-quote .hf-head h2 {
+          font-family: Georgia,serif;
+          font-size: clamp(28px,2.5vw,37px);
+          line-height: 1.2;
+          font-weight: 700;
+          letter-spacing: -.8px;
+          color: #390709;
+          margin: 0 0 14px;
+        }
+
+        .bgb-premium-quote .hf-head p {
+          font-size: 15px;
+          line-height: 1.6;
+          color: #49382e;
+          margin: 0;
+        }
+
+        .bgb-premium-quote .hero-form {
+          display: flex;
+          flex-direction: column;
+          gap: 14px;
+          padding: 0;
+          margin: 0;
+          background: transparent;
+        }
+
+        .bgb-quote-field {
+          position: relative;
+          display: block;
+          width: 100%;
+          margin: 0;
+        }
+
+        .bgb-quote-field > svg {
+          position: absolute;
+          left: 15px;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 24px;
+          height: 24px;
+          color: #451316;
+          pointer-events: none;
+          z-index: 1;
+        }
+
+        .bgb-premium-quote .bgb-quote-field input,
+        .bgb-premium-quote .bgb-quote-field select {
+          display: block;
+          width: 100%;
+          min-width: 0;
+          height: 57px;
+          padding: 0 15px 0 53px;
+          border: 1px solid #d5c4aa;
+          background: rgba(255,255,255,.42);
+          border-radius: 10px;
+          font-family: inherit;
+          font-size: 15px;
+          font-weight: 400;
+          color: #392b24;
+          outline: none;
+          box-sizing: border-box;
+          margin: 0;
+          transition: border-color .2s,box-shadow .2s;
+        }
+
+        .bgb-premium-quote input::placeholder {
+          color: #594c42;
+          opacity: 1;
+        }
+
+        .bgb-premium-quote .bgb-quote-field input:focus,
+        .bgb-premium-quote .bgb-quote-field select:focus {
+          border-color: #cc900d;
+          box-shadow: 0 0 0 3px rgba(204,144,13,.12);
+        }
+
+        .bgb-premium-quote .bgb-quote-field select {
+          appearance: none;
+          -webkit-appearance: none;
+          padding-right: 36px;
+          cursor: pointer;
+        }
+
+        .bgb-quote-field .bgb-select-arrow {
+          left: auto;
+          right: 14px;
+          width: 19px;
+          height: 19px;
+        }
+
+        .bgb-premium-quote .hero-form button[type="submit"] {
+          width: 100%;
+          min-height: 60px;
+          margin: 8px 0 0;
+          padding: 14px 12px;
+          border: 1px solid #e4a018;
+          border-radius: 16px;
+          background: linear-gradient(180deg,#f5b626,#d38d08);
+          color: #241004;
+          font-size: 21px;
+          font-weight: 700;
+          line-height: 1.3;
+          cursor: pointer;
+          box-shadow: none;
+          transition: background .2s;
+        }
+
+        .bgb-premium-quote .hero-form button[type="submit"]:hover {
+          background: linear-gradient(180deg,#ffc94c,#c78305);
+        }
+
+        .bgb-premium-quote .form-note {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 8px;
+          margin: 8px 0 0;
+          padding: 0;
+          color: #59483b;
+          font-size: 13px;
+          line-height: 1.5;
+          text-align: center;
+        }
+
+        .bgb-premium-quote .form-note svg {
+          color: #a67223;
+          flex-shrink: 0;
+        }
+
+        @media(max-width:767px) {
+          .hero-form-card.bgb-premium-quote {
+            max-width: 100%;
+            padding: 24px 18px;
+            border-radius: 20px;
+          }
+
+          .bgb-premium-quote .hf-head h2 {
+            font-size: 30px;
+          }
+
+          .bgb-premium-quote .hf-head p {
+            font-size: 14px;
+          }
+
+          .bgb-premium-quote .bgb-quote-field input,
+          .bgb-premium-quote .bgb-quote-field select {
+            font-size: 16px;
+            height: 54px;
+          }
+
+          .bgb-premium-quote .hero-form button[type="submit"] {
+            font-size: 19px;
+            min-height: 54px;
+          }
+        }
+      `}</style>
+
       <div className="hf-head">
         <h2>Get a Free Quote</h2>
-        <p>Tell us what you're selling — we'll call you back with today's rate.</p>
+
+        <p>
+          Tell us what you're selling — we'll call you
+          back with today's rate.
+        </p>
       </div>
-      <form className="hero-form" id="hero-form" onSubmit={onSubmit}>
-        <input type="text" name="name" placeholder="Your Full Name" required />
-        <input type="tel" name="phone" placeholder="Mobile Number" required pattern="[0-9]{10}" maxLength="10" />
-        <select name="item" required defaultValue="">
-          <option value="" disabled>What do you want to sell?</option>
-          {opts.map((o) => (<option key={o} value={o}>{o}</option>))}
-        </select>
-        <button type="submit" className="btn-gold" style={{ width: "100%" }}>Get Free Quote</button>
-        <p className="form-note" id="hero-form-status"><EnquiryStatus status={status} defaultText="No spam — we'll only call about your enquiry." /></p>
+
+      <form
+        className="hero-form"
+        id="hero-form"
+        onSubmit={onSubmit}
+      >
+
+        {/* FULL NAME */}
+        <label className="bgb-quote-field">
+
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="7" r="4" />
+            <path d="M3 22v-2a9 9 0 0 1 18 0v2" />
+          </svg>
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Your Full Name"
+            aria-label="Your Full Name"
+            autoComplete="name"
+            required
+          />
+
+        </label>
+
+        {/* MOBILE NUMBER */}
+        <label className="bgb-quote-field">
+
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.08 5.18 2 2 0 0 1 5.07 3h3a2 2 0 0 1 2 1.72l.5 3a2 2 0 0 1-.57 1.76L8.7 10.8a16 16 0 0 0 5.5 5.5l1.32-1.3a2 2 0 0 1 1.76-.57l3 .5A2 2 0 0 1 22 16.92Z" />
+          </svg>
+
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Mobile Number"
+            aria-label="Mobile Number"
+            autoComplete="tel-national"
+            inputMode="numeric"
+            required
+            pattern="[0-9]{10}"
+            maxLength="10"
+          />
+
+        </label>
+
+        {/* ITEM SELECTION */}
+        <label className="bgb-quote-field">
+
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 8l4-5h10l4 5-9 13z" />
+            <path d="M3 8h18M7 3l5 18 5-18" />
+          </svg>
+
+          <select
+            name="item"
+            aria-label="What do you want to sell?"
+            required
+            defaultValue=""
+          >
+            <option value="" disabled>
+              What do you want to sell?
+            </option>
+
+            {opts.map((o) => (
+              <option key={o} value={o}>
+                {o}
+              </option>
+            ))}
+          </select>
+
+          <svg
+            className="bgb-select-arrow"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+
+        </label>
+
+        {/* SUBMIT BUTTON */}
+        <button
+          type="submit"
+          className="btn-gold"
+        >
+          Get Free Quote
+        </button>
+
+        {/* ENQUIRY STATUS */}
+        <p className="form-note" id="hero-form-status">
+
+          {!status && (
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="5" y="10" width="14" height="11" rx="2" />
+              <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+            </svg>
+          )}
+
+          <EnquiryStatus
+            status={status}
+            defaultText="No spam — we'll only call about your enquiry."
+          />
+
+        </p>
+
       </form>
     </div>
   );
