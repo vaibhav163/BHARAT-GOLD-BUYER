@@ -499,7 +499,116 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
             }
           }
         `}</style>
+<style>{`
+.bgb-sg-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #390709;
+}
 
+.bgb-sg-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(57,7,9,.96) 0%,
+      rgba(57,7,9,.85) 25%,
+      rgba(57,7,9,.42) 40%,
+      rgba(57,7,9,0) 58%,
+      rgba(57,7,9,.08) 100%
+    ),
+    url("/images/sell-gold-jewellery-bg.webp");
+
+  background-size: cover, cover;
+  background-position: center, center 52%;
+  background-repeat: no-repeat;
+}
+
+.bgb-sg-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: none;
+  min-height: 700px;
+  padding: 60px 4%;
+  display: grid;
+  grid-template-columns: minmax(0,42%) minmax(0,28%);
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  box-sizing: border-box;
+}
+
+.bgb-sg-hero h1 {
+  font-size: clamp(38px,4.6vw,72px);
+  line-height: 1.05;
+}
+
+.bgb-sg-form {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: #fff3df;
+  border: 3px solid #eeb435;
+  border-radius: 24px;
+}
+
+.bgb-sg-buttons {
+  position: relative;
+  z-index: 2;
+}
+
+.bgb-sg-buttons a {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.bgb-sg-trust {
+  background: #fbefdc;
+}
+
+@media(max-width:1100px) {
+  .bgb-sg-inner {
+    grid-template-columns: minmax(0,52%) minmax(0,36%);
+    min-height: 620px;
+  }
+}
+
+@media(max-width:767px) {
+  .bgb-sg-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 35px 20px;
+    gap: 30px;
+  }
+
+  .bgb-sg-hero::before {
+    background-image:
+      linear-gradient(
+        rgba(57,7,9,.78),
+        rgba(57,7,9,.65)
+      ),
+      url("/images/sell-gold-jewellery-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bgb-sg-hero h1 {
+    font-size: 38px;
+  }
+
+  .bgb-sg-form {
+    max-width: 100%;
+  }
+}
+`}</style>
         <section className="bgb-sg-hero" id="hero">
           <div className="bgb-sg-inner">
 
