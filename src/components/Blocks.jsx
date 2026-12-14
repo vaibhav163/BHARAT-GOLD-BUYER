@@ -239,7 +239,7 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
                 rgba(57,7,9,.65) 40%,
                 rgba(57,7,9,.06) 64%,
                 rgba(57,7,9,.35) 100%),
-              url("/images/Sell%20gold%20against%20.png");
+              none;
             background-size: cover, auto 115%;
             background-position: center, right center;
             background-repeat: no-repeat;
@@ -450,7 +450,7 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
             .bgb-sg-hero::before {
               background-image:
                 linear-gradient(rgba(57,7,9,.87),rgba(57,7,9,.72)),
-                url("/images/Sell%20gold%20against%20.png");
+                none;
               background-size: cover;
               background-position: center;
             }
