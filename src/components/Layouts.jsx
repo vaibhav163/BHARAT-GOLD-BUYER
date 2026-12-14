@@ -9,8 +9,7 @@ export function ServicePage({
 }) {
   return (
     <>
-      <ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} />
-      <section className="sec">
+<ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} sellGold={faqPrefix === "sg"} />      <section className="sec">
         <div className="ctr">
           <Crumbs items={crumbItems} />
           <div className="content-page">
