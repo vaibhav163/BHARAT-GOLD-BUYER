@@ -33,12 +33,11 @@ export const CORE_FAQS = [
 const B = (slug, img, cat, date, read, title, h1, desc, paras) => ({ slug, img, cat, date, read, title, h1, desc, paras });
 
 export const BLOGS = [
-  B("gold-purity-tested-without-damaging-jewellery", "/images/feat-testing.webp", "Gold Testing Guide", "2026-12-14", "6 min read",
+  B("gold-purity-tested-without-damaging-jewellery", "/images/blog-9.webp", "Gold Testing Guide", "2026-12-14", "6 min read",
     "How Is Gold Purity Tested Without Damaging Your Jewellery?",
     "How Is Gold Purity Tested Without Damaging Your Jewellery?",
     "Learn how German Karat Meter (XRF) testing checks gold purity without scratching or cutting, plus touchstone testing, hallmarks, resale value factors and FAQs.",
     [
-      "<strong>Illustration: German Karat Meter (XRF) gold purity testing.</strong>",
       "Have you ever wanted to sell your old gold jewellery but worried that the testing process might damage it? Many people have this concern, especially when selling jewellery for the first time.",
       "The good news is that modern technology, such as the <a href=\"/gold-purity-testing\">German Karat Meter (XRF machine)</a>, can check gold purity without scratching, cutting or melting your jewellery.",
       "If you are searching for gold buyers near me or wondering where can I sell gold, understanding the testing process can help you get a fair valuation.",
@@ -82,6 +81,7 @@ export const BLOGS = [
       "What you can expect:",
       "<ul><li><strong>Free Gold Purity Testing:</strong> No testing charges.</li><li><strong>Modern Technology:</strong> XRF testing without scratching or cutting.</li><li><strong>Transparent Valuation:</strong> Understand how your jewellery's value is calculated.</li><li><strong>No Pressure to Sell:</strong> Decide whether you want to accept the offer.</li><li><strong>Convenient Payment:</strong> Cash, cheque or bank transfer, subject to applicable rules and transaction requirements.</li></ul>",
       "If you are looking for trusted gold buyers near me in Delhi, visit Bharat Gold Buyer.",
+      '<img src="/images/blog-9-2.webp" alt="German Karat Meter (XRF) gold purity testing without damaging jewellery at Bharat Gold Buyer, South Extension, Delhi" style="width:100%;border-radius:14px;margin:14px 0" loading="lazy" />',
       "<strong>Address:</strong> 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi – 110003",
       "<strong>Nearest Metro:</strong> South Extension, Pink Line",
       "<strong>Call / WhatsApp:</strong> +91 99907 80499, +91 98215 98950",
