@@ -498,28 +498,93 @@ export function ProcessSteps() {
   );
 }
 
-export function AreasSection({ title = "Areas We Serve — One Branch in South Extension", desc = null } = {}) {
+// export function AreasSection({ title = "Areas We Serve — One Branch in South Extension", desc = null } = {}) {
+//   return (
+//     <section className="sec">
+//       <div className="ctr">
+//         <div className="eyebrow">Areas We Serve</div>
+//         <h2 className="sec-title">{title}</h2>
+//         <p className="sec-desc">{desc || (<>We have <strong>one branch</strong> — in South Extension. Customers travel to us from these areas for German Karat Meter testing, a transparent valuation and instant payment.</>)}</p>
+//         {AREAS.length === 0 ? (
+//           <EmptyState icon="📍" title="Areas coming soon" text="Call us to check how to reach our South Extension branch." />
+//         ) : (
+//         <div className="buy-cards">
+//           {AREAS.map(([u, n]) => (
+//             <div className="buy-card" key={u}>
+//               <div className="buy-card-icon">📍</div>
+//               <div><h3>Gold Buyer for {n}</h3><p>Customers from {n} visit our single South Extension branch — free purity testing and instant payment.</p><a href={"/" + u}>View details →</a></div>
+//             </div>
+//           ))}
+//         </div>)}
+//       </div>
+//     </section>
+//   );
+// }
+
+export function AreasSection({
+  title = "Serving Customers Across South Delhi",
+  desc = "Visit our South Extension Part I branch for free gold purity testing, transparent valuation and convenient payment options.",
+} = {}) {
+  const [showAll, setShowAll] = React.useState(false);
+
+  const visibleAreas = showAll ? AREAS : AREAS.slice(0, 12);
+
   return (
-    <section className="sec">
+    <section className="areas-showcase">
       <div className="ctr">
-        <div className="eyebrow">Areas We Serve</div>
-        <h2 className="sec-title">{title}</h2>
-        <p className="sec-desc">{desc || (<>We have <strong>one branch</strong> — in South Extension. Customers travel to us from these areas for German Karat Meter testing, a transparent valuation and instant payment.</>)}</p>
-        {AREAS.length === 0 ? (
-          <EmptyState icon="📍" title="Areas coming soon" text="Call us to check how to reach our South Extension branch." />
-        ) : (
-        <div className="buy-cards">
-          {AREAS.map(([u, n]) => (
-            <div className="buy-card" key={u}>
-              <div className="buy-card-icon">📍</div>
-              <div><h3>Gold Buyer for {n}</h3><p>Customers from {n} visit our single South Extension branch — free purity testing and instant payment.</p><a href={"/" + u}>View details →</a></div>
-            </div>
+
+        <div className="areas-heading">
+          <h2>{title}</h2>
+          <p>{desc}</p>
+        </div>
+
+        <div className="areas-grid">
+          {visibleAreas.map(([u, n]) => (
+            <a className="area-location" href={"/" + u} key={u}>
+              <span className="area-pin">📍</span>
+              <span className="area-name">{n}</span>
+              <span className="area-arrow">›</span>
+            </a>
           ))}
-        </div>)}
+        </div>
+
+        {AREAS.length > 12 && (
+          <div className="areas-toggle-wrap">
+            <button
+              className="areas-toggle"
+              onClick={() => setShowAll(!showAll)}
+            >
+              {showAll ? "Show Less Areas" : "View All Areas We Serve"}
+              <span className={showAll ? "rotate-arrow" : ""}>⌄</span>
+            </button>
+          </div>
+        )}
+
+        <div className="areas-branch">
+          <div className="branch-info">
+            <span className="branch-pin">📍</span>
+            <strong>Visit Our Only Branch</strong>
+            <span className="branch-divider"></span>
+            <span className="branch-address">
+              South Extension Part I, New Delhi
+            </span>
+          </div>
+
+          <a
+            href={MAPS_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="branch-directions"
+          >
+            Get Directions
+          </a>
+        </div>
+
       </div>
     </section>
   );
 }
+
 
 const SERVICE_CARDS = [
   ["sell-gold", "🥇", "Cash Against Gold", "Sell gold jewellery — with or without hallmark or bill, old, new or broken — valued at the day's market rate."],

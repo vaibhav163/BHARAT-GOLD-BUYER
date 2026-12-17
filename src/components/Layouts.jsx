@@ -143,13 +143,13 @@ export function ServicePage({
       </section> */}
 
       {/* FAQs */}
-      <section className="sec">
+      {/* <section className="sec">
         <div className="ctr">
           <div className="eyebrow">FAQs</div>
           <h2 className="sec-title">Common Questions</h2>
           <FaqBlock faqs={faqs} prefix={faqPrefix || "svc"} />
         </div>
-      </section>
+      </section> */}
 
       <AreasSection />
     </>

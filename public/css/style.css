@@ -891,3 +891,312 @@ footer{background:var(--maroon2);border-top:none;}
   .coded-hero-strip-grid{grid-template-columns:1fr 1fr;gap:14px 6px}
   .coded-hero-strip-grid>div{justify-content:flex-start;font-size:14.5px;border-left:0!important}
 }
+
+/* AREAS WE SERVE SHOWCASE */
+
+.areas-showcase {
+  background: #fff9ed;
+  padding: 65px 0 45px;
+  overflow: hidden;
+}
+
+.areas-showcase .ctr {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* Heading */
+
+.areas-heading {
+  text-align: center;
+  margin-bottom: 52px;
+}
+
+.areas-heading h2 {
+  color: #590b19;
+  font-size: clamp(28px, 4vw, 58px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+.areas-heading p {
+  color: #54252b;
+  font-size: clamp(16px, 2vw, 30px);
+  line-height: 1.4;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* Location Grid */
+
+.areas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 16px;
+}
+
+.area-location {
+  min-height: 86px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fffdf8;
+  border: 2px solid #c5a044;
+  border-radius: 15px;
+  color: #590b19;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.area-location:hover {
+  background: #fff0d2;
+  border-color: #a77c20;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(89, 11, 25, 0.08);
+}
+
+.area-pin {
+  font-size: 26px;
+  color: #bd912c;
+  flex-shrink: 0;
+}
+
+.area-name {
+  font-size: clamp(15px, 1.5vw, 25px);
+  font-weight: 750;
+  flex: 1;
+  line-height: 1.25;
+}
+
+.area-arrow {
+  font-size: 38px;
+  font-weight: 500;
+  color: #a67a20;
+  line-height: 1;
+}
+
+/* View All Button */
+
+.areas-toggle-wrap {
+  text-align: center;
+  margin: 48px 0 38px;
+}
+
+.areas-toggle {
+  background: #650b1a;
+  color: #fff;
+  border: none;
+  border-radius: 17px;
+  padding: 19px 42px;
+  font-size: 23px;
+  font-weight: 750;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  transition: background 0.25s ease;
+}
+
+.areas-toggle:hover {
+  background: #480713;
+}
+
+.areas-toggle span {
+  font-size: 29px;
+  transition: transform 0.25s ease;
+}
+
+.areas-toggle .rotate-arrow {
+  transform: rotate(180deg);
+}
+
+/* Branch Information */
+
+.areas-branch {
+  border-top: 3px solid #c5a044;
+  margin-top: 38px;
+  padding: 32px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+}
+
+.branch-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #590b19;
+}
+
+.branch-pin {
+  font-size: 34px;
+}
+
+.branch-info strong {
+  font-size: 25px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.branch-divider {
+  height: 45px;
+  width: 2px;
+  background: #c5a044;
+}
+
+.branch-address {
+  font-size: 23px;
+  color: #54252b;
+}
+
+.branch-directions {
+  border: 2px solid #c5a044;
+  border-radius: 12px;
+  padding: 13px 30px;
+  color: #87611b;
+  font-size: 21px;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.branch-directions:hover {
+  background: #650b1a;
+  border-color: #650b1a;
+  color: white;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .areas-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .area-location {
+    min-height: 72px;
+  }
+
+  .areas-branch {
+    gap: 20px;
+  }
+
+  .branch-info {
+    gap: 12px;
+  }
+
+  .branch-info strong {
+    font-size: 19px;
+  }
+
+  .branch-address {
+    font-size: 17px;
+  }
+
+  .branch-directions {
+    font-size: 17px;
+    padding: 12px 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .areas-showcase {
+    padding: 42px 0 30px;
+  }
+
+  .areas-showcase .ctr {
+    padding: 0 16px;
+  }
+
+  .areas-heading {
+    margin-bottom: 28px;
+  }
+
+  .areas-heading h2 {
+    font-size: 28px;
+  }
+
+  .areas-heading p {
+    font-size: 15px;
+  }
+
+  .areas-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .area-location {
+    min-height: 64px;
+    padding: 12px 15px;
+    border-radius: 11px;
+  }
+
+  .area-pin {
+    font-size: 23px;
+  }
+
+  .area-name {
+    font-size: 17px;
+  }
+
+  .area-arrow {
+    font-size: 30px;
+  }
+
+  .areas-toggle-wrap {
+    margin: 28px 0;
+  }
+
+  .areas-toggle {
+    width: 100%;
+    padding: 15px 18px;
+    font-size: 17px;
+    border-radius: 12px;
+  }
+
+  .areas-branch {
+    margin-top: 28px;
+    padding-top: 24px;
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .branch-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .branch-pin {
+    font-size: 27px;
+  }
+
+  .branch-info strong {
+    font-size: 18px;
+  }
+
+  .branch-divider {
+    display: none;
+  }
+
+  .branch-address {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .branch-directions {
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+  }
+}
