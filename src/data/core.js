@@ -43,7 +43,7 @@ export const BLOGS = [
       "The simple answer is <strong>No. Gold does not lose its intrinsic value simply because it is old.</strong> Unlike many other products, gold does not expire or become worthless with time. Its resale value mainly depends on its purity, weight and the prevailing gold market rate.",
       "However, certain factors, such as jewellery damage, missing components, stones and changes in purity, can influence the final amount you receive when selling it.",
       "Let&#x27;s understand how the value of old gold jewellery is calculated and what you should know before selling it.",
-      "##Does Gold Lose Its Value Over Time?\n",
+      "<h2>Does Gold Lose Its Value Over Time?\n<h2>",
       "Gold is a precious metal that maintains its physical properties over a very long period. A 22-karat gold necklace purchased 25 years ago does not automatically become less valuable because of its age.",
       "For example, if you own a 22-karat gold bangle purchased in 1996, its gold content does not become less pure simply because it has been stored for 30 years.",
       "In fact, the market value of your jewellery may be considerably higher today than when it was originally purchased, depending on changes in gold prices.",
