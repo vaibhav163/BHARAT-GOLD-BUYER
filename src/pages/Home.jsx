@@ -1,6 +1,7 @@
 import React from "react";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { FaqBlock, SkeletonImg, GoldCalculator, ValuationForm } from "../components/Blocks.jsx";
+import { HomeBanner } from "../components/BannerSections.jsx";
 import { HOME_FAQS, BLOGS } from "../data/core.js";
 
 const FEATURES6 = [
@@ -45,44 +46,8 @@ export default function HomePage() {
   const latestBlogs = [...BLOGS].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4);
   return (
     <>
-      {/* HERO */}
-      <section className="hero" id="hero">
-        <div className="hero-inner">
-          <div className="hero-left">
-            <div className="hero-tag">Trusted Gold Buyer in Delhi</div>
-            <h1 className="hero-title">Cash Against <span className="gold">Gold</span>, <span className="gold">Silver</span> &amp; <span className="gold">Diamonds</span> in Delhi</h1>
-            <p className="hero-subtitle">
-              Turn your unused gold, silver, diamonds and coins into money with professional purity testing, transparent valuation and convenient payment options at our South Extension branch.
-            </p>
-            <div className="hero-btns">
-              <a className="btn-gold" href="#enquire">Get Free Gold Valuation</a>
-              <a className="btn-outline" href={MAPS_URL} target="_blank" rel="noreferrer">Locate Our Branch</a>
-              <a className="btn-maroon-solid" href={`tel:${PHONE}`}>Call Now</a>
-            </div>
-            <div className="hero-checks">
-              <span><i>✓</i> Free Purity Testing</span>
-              <span><i>✓</i> Transparent Valuation</span>
-              <span><i>✓</i> Convenient Payment</span>
-              <span><i>✓</i> No Obligation to Sell</span>
-            </div>
-          </div>
-          <div className="hero-right">
-            <div className="hero-arch">
-              <img src="/images/photo-gold2.webp" alt="Gold bars, necklace and bangles with cash — sell gold, silver and diamonds at Bharat Gold Buyer, South Extension, Delhi" width="600" height="700" fetchpriority="high" />
-            </div>
-            <p className="hero-caption">Illustrative jewellery photograph from the existing website.</p>
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURE STRIP — dark maroon band */}
-      <section className="feat-band">
-        <div className="ctr feat-band-grid">
-          {FEATURES6.map(([icon, t], i) => (
-            <div className="feat-band-item" key={i}><div className="feat-band-icon">{icon}</div><div className="feat-band-title">{t}</div></div>
-          ))}
-        </div>
-      </section>
+      {/* TOP BANNER — user image, working quote form overlay; feature strip is baked into banner, old feat-band removed to avoid duplication */}
+      <HomeBanner />
 
       {/* STATS */}
       <section className="sec" style={{ paddingTop: "44px", paddingBottom: "54px" }}>

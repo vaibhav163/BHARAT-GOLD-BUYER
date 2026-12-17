@@ -757,3 +757,67 @@ footer{background:var(--maroon2);border-top:none;}
   .popup-note{margin-top:7px;}
   .popup-close{width:30px;height:30px;top:8px;right:8px;}
 }
+
+/* ===== Homepage banner + Cash Against Gold image sections (2026-12-17) ===== */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.home-banner{background:#3d060d}
+.home-banner-media,.cash-section-media{position:relative;line-height:0}
+.home-banner-media img,.cash-section-media img{width:100%;height:auto;display:block}
+.banner-hotlink{position:absolute;display:block;border-radius:10px;z-index:3}
+.banner-hotlink:focus-visible{outline:3px solid #f5b626;outline-offset:2px}
+.banner-hotlink-valuation{left:3.2%;top:62.5%;width:15%;height:7.5%}
+.banner-hotlink-whatsapp{left:18.6%;top:62.5%;width:12.4%;height:7.5%}
+.home-banner-form-desktop{position:absolute;right:1.5%;top:7.5%;width:25.2%;height:77%;z-index:4;line-height:normal}
+.home-banner-form-desktop .banner-quote-card{height:100%;display:flex;flex-direction:column;box-sizing:border-box}
+.home-banner-form-desktop .banner-quote-card form{flex:1;justify-content:space-between}
+.home-banner-form-mobile{display:none}
+.banner-quote-card{background:linear-gradient(160deg,#fff8ec,#f7ead2);border-radius:18px;padding:clamp(12px,1.4vw,24px);box-shadow:0 14px 36px rgba(30,4,4,.35);color:#3a0d10;box-sizing:border-box}
+.banner-quote-card h2{margin:0 0 clamp(8px,1vw,16px);font-size:clamp(17px,1.9vw,30px);line-height:1.15;color:#3d060d}
+.banner-quote-card form{display:flex;flex-direction:column;gap:clamp(7px,.8vw,13px)}
+.banner-quote-card label{display:flex;flex-direction:column;gap:4px;font-size:clamp(11px,.95vw,15px);font-weight:600}
+.banner-quote-card input,.banner-quote-card select{height:clamp(32px,3vw,48px);padding:0 12px;border:1px solid #d8c6a8;border-radius:9px;background:rgba(255,255,255,.65);font:inherit;font-size:clamp(12px,1vw,15px);color:#392b24;box-sizing:border-box;width:100%}
+.banner-quote-card button{height:clamp(38px,3.4vw,54px);border:0;border-radius:11px;background:linear-gradient(180deg,#f0b93a,#d99a16);color:#2b1402;font:inherit;font-size:clamp(14px,1.25vw,20px);font-weight:800;cursor:pointer}
+.banner-quote-card button:hover{background:linear-gradient(180deg,#ffc94c,#c78305)}
+.banner-quote-note{margin:0;font-size:clamp(10px,.8vw,12.5px);color:#6b5540;text-align:center;line-height:1.4}
+.cash-section{background:#faf3e6}
+.cash-section:nth-of-type(odd){background:#3d060d}
+.cash-hotlink-valuation{left:47%;top:80.2%;width:27.8%;height:7.8%}
+.cash-hotlink-process{left:77.2%;top:81.5%;width:17.5%;height:5%}
+.cash-calc-desktop{position:absolute;right:1.8%;top:4.8%;width:41.8%;height:90.5%;z-index:4;line-height:normal}
+.cash-calc-desktop .banner-calc-card{height:100%;display:flex;flex-direction:column;box-sizing:border-box}
+.cash-calc-desktop .banner-calc-card form{flex:1;justify-content:space-between}
+.cash-calc-mobile{display:none}
+.banner-calc-card{background:linear-gradient(160deg,#fff8ec,#f7ead2);border-radius:20px;padding:clamp(14px,1.6vw,28px);box-shadow:0 14px 36px rgba(30,4,4,.3);color:#3a0d10;box-sizing:border-box}
+.banner-calc-card h3{margin:0;font-size:clamp(19px,2.2vw,34px);line-height:1.15;color:#3d060d}
+.banner-calc-sub{margin:4px 0 clamp(10px,1.2vw,18px);font-size:clamp(12px,1.05vw,16px);color:#5a4636}
+.banner-calc-card form{display:flex;flex-direction:column;gap:clamp(8px,1vw,15px)}
+.banner-calc-card label{display:flex;flex-direction:column;gap:5px;font-size:clamp(12px,1.05vw,16px);font-weight:700}
+.banner-calc-card input,.banner-calc-card select{height:clamp(36px,3.2vw,52px);padding:0 14px;border:1px solid #d8c6a8;border-radius:10px;background:rgba(255,255,255,.7);font:inherit;font-size:clamp(13px,1.05vw,16px);color:#392b24;box-sizing:border-box;width:100%}
+.banner-calc-card button{height:clamp(42px,3.6vw,58px);border:0;border-radius:11px;background:linear-gradient(180deg,#eab02e,#d1940f);color:#2b1402;font:inherit;font-size:clamp(14px,1.3vw,20px);font-weight:800;cursor:pointer}
+.banner-calc-result{margin-top:clamp(10px,1.2vw,18px);background:#f3e3c2;border-radius:12px;padding:clamp(10px,1.1vw,16px)}
+.banner-calc-result span{display:block;font-size:clamp(12px,1.05vw,16px);font-weight:700}
+.banner-calc-result strong{display:block;margin-top:4px;font-size:clamp(20px,2vw,32px);color:#3d060d}
+.banner-calc-note{margin:clamp(8px,1vw,14px) 0 0;font-size:clamp(10.5px,.85vw,13px);color:#6b5540;line-height:1.45}
+@media(max-width:860px){
+  .home-banner-form-desktop{display:none}
+  .home-banner-form-mobile{display:block;padding:16px;background:#3d060d;line-height:normal}
+  .banner-hotlink-valuation{left:5.2%;top:74%;width:23%;height:8.4%}
+  .banner-hotlink-whatsapp{left:28.7%;top:74%;width:19%;height:8.4%}
+  .banner-quote-card{padding:20px 18px}
+  .banner-quote-card h2{font-size:26px}
+  .banner-quote-card label{font-size:14px}
+  .banner-quote-card input,.banner-quote-card select{height:50px;font-size:16px}
+  .banner-quote-card button{height:54px;font-size:18px}
+  .banner-quote-note{font-size:12px}
+  .cash-hotlink-valuation{left:8%;top:86.5%;width:48%;height:8.5%}
+  .cash-hotlink-process{left:60.5%;top:88%;width:30%;height:5.5%}
+  .cash-calc-desktop{display:none}
+  .cash-calc-mobile{display:block;padding:16px;background:#3d060d;line-height:normal}
+  .banner-calc-card{padding:22px 18px}
+  .banner-calc-card h3{font-size:27px}
+  .banner-calc-sub{font-size:14px}
+  .banner-calc-card label{font-size:14px}
+  .banner-calc-card input,.banner-calc-card select{height:50px;font-size:16px}
+  .banner-calc-card button{height:54px;font-size:17px}
+  .banner-calc-result strong{font-size:28px}
+}

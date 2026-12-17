@@ -5,11 +5,13 @@ import {
 } from "./Blocks.jsx";
 
 export function ServicePage({
-  crumbItems, h1, intro, bullets, detailH2, paras, faqs, faqPrefix, extraAfterParas = null, formOptions,
+  crumbItems, h1, intro, bullets, detailH2, paras, faqs, faqPrefix, extraAfterParas = null, formOptions, extraAfterHero = null,
 }) {
   return (
     <>
-<ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} sellGold={faqPrefix === "sg"} />      <section className="sec">
+<ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} sellGold={faqPrefix === "sg"} />
+      {extraAfterHero}
+      <section className="sec">
         <div className="ctr">
           <Crumbs items={crumbItems} />
           <div className="content-page">
