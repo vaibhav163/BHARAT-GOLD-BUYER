@@ -132,7 +132,7 @@ export function ServicePage({
       </section>
 
       {/* How It Works */}
-      <section className="sec sec-gold-bg">
+      {/* <section className="sec sec-gold-bg">
         <div className="ctr">
           <div className="eyebrow">How It Works</div>
           <h2 className="sec-title">
@@ -140,7 +140,7 @@ export function ServicePage({
           </h2>
           <ProcessSteps />
         </div>
-      </section>
+      </section> */}
 
       {/* FAQs */}
       <section className="sec">
