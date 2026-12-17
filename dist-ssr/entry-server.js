@@ -1,5 +1,5 @@
 import { jsx, Fragment, jsxs } from "react/jsx-runtime";
-import React, { useState, useRef, useEffect, useCallback } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { renderToString } from "react-dom/server";
 import emailjs from "@emailjs/browser";
 const DOMAIN = "https://www.bharatgoldbuyer.com";
@@ -22,14 +22,11 @@ const ADDRESS_LINE = `${STREET}, ${CITY}, ${REGION} ${PIN}, India`;
 const IMG = {
   hero: "/images/photo-gold.webp",
   popup: "/images/photo-gold2.webp",
-  about: "/images/about-gold.webp",
   gold: "/images/photo-gold2.webp",
   silver: "/images/photo-silver.webp",
   diamond: "/images/photo-diamond.webp",
   coins: "/images/photo-coins.webp",
-  testing: "/images/feat-testing.webp",
-  chart: "/images/gold-rate-chart.webp",
-  store: "/images/store-front.webp"
+  chart: "/images/gold-rate-chart.webp"
 };
 const AREAS = [
   ["sell-gold-in-delhi", "Delhi"],
@@ -197,6 +194,300 @@ const CORE_FAQS = [
 const B = (slug, img, cat, date, read, title, h1, desc, paras) => ({ slug, img, cat, date, read, title, h1, desc, paras });
 const BLOGS = [
   B(
+    "does-old-gold-jewellery-lose-value-after-20-30-years",
+    "/images/blog-10.webp",
+    "Selling Guide",
+    "2026-12-17",
+    "8 min read",
+    "Does Old Gold Jewellery Lose Value After 20–30 Years?",
+    "Does Old Gold Jewellery Lose Value After 20–30 Years?",
+    "Old gold jewellery does not lose value just because of age. Learn how purity, weight, market rate, condition and making charges affect resale value, with an example calculation and FAQs.",
+    [
+      "Gold jewellery is often passed down through generations. You may have a necklace purchased by your parents 25 years ago, bangles inherited from your grandparents, or an old gold chain that has remained unused in your locker for decades.",
+      "One common question that comes to mind is: Does old gold jewellery lose value after 20–30 years?",
+      "The simple answer is <strong>No. Gold does not lose its intrinsic value simply because it is old.</strong> Unlike many other products, gold does not expire or become worthless with time. Its resale value mainly depends on its purity, weight and the prevailing gold market rate.",
+      "However, certain factors, such as jewellery damage, missing components, stones and changes in purity, can influence the final amount you receive when selling it.",
+      "Let&#x27;s understand how the value of old gold jewellery is calculated and what you should know before selling it.",
+      "<h2>Does Gold Lose Its Value Over Time?\n<h2>",
+      "Gold is a precious metal that maintains its physical properties over a very long period. A 22-karat gold necklace purchased 25 years ago does not automatically become less valuable because of its age.",
+      "For example, if you own a 22-karat gold bangle purchased in 1996, its gold content does not become less pure simply because it has been stored for 30 years.",
+      "In fact, the market value of your jewellery may be considerably higher today than when it was originally purchased, depending on changes in gold prices.",
+      "The important thing to understand is that gold jewellery resale value is not determined by its purchase year. Buyers generally consider:",
+      "<ul><li>The actual weight of the gold.</li><li>The tested purity or karat value.</li><li>The current market price of gold.</li><li>The weight of non-gold components, such as stones and other materials.</li></ul>",
+      "Therefore, even jewellery that is 20, 30 or 40 years old can have good resale value.",
+      "##5 Factors That Affect the Resale Value of Old Gold Jewellery",
+      '<img src="/images/blog-10-2.webp" alt="5 key factors that affect the resale value of old gold jewellery — purity, market price, weight, condition and making charges" style="width:100%;border-radius:14px;margin:14px 0" loading="lazy" />',
+      "Although age alone does not reduce gold&#x27;s value, several other factors influence how much you receive when selling old jewellery.",
+      "<h3><strong>1. Gold Purity\n</strong></h3>",
+      "Gold purity is one of the most important factors in determining resale value.",
+      "Gold jewellery is available in different purity levels, including:",
+      "<ul><li>24 Karat: Approximately 99.9% pure gold.</li><li>22 Karat: Approximately 91.6% pure gold.</li><li>18 Karat: 75% pure gold.</li><li>14 Karat: Approximately 58.5% pure gold.</li></ul>",
+      "For example, a 10-gram 22-karat gold chain contains approximately 9.16 grams of pure gold.",
+      'If you are selling <a href="/sell-old-gold">old gold jewellery</a>, its actual purity should be tested rather than assumed based only on its appearance or age.',
+      "<h3><strong>2. Current Gold Market Price\n</strong></h3>",
+      "Gold prices fluctuate depending on international market movements, currency exchange rates, demand and other economic factors.",
+      "This means the same gold jewellery can have different resale values at different times.",
+      "For example, a gold necklace purchased when gold prices were relatively low may be worth considerably more today if the market price has increased.",
+      "However, if gold prices fall, the resale value may also decrease.",
+      "<h3><strong>3. Actual Gold Weight\n</strong></h3>",
+      "The total weight of jewellery is not always equal to its gold weight.",
+      "Some jewellery contains:",
+      "<ul><li>Precious or semi-precious stones.</li><li>Decorative beads.</li><li>Enamel work.</li><li>Non-gold clasps and components.</li></ul>",
+      "These materials need to be considered separately during valuation.",
+      "The buyer should clearly explain the net gold weight used for calculating your payment.",
+      "<h3><strong>4. Jewellery Condition and Physical Damage\n</strong></h3>",
+      "Does damaged gold jewellery have less resale value?",
+      "Not necessarily.",
+      "Broken chains, bent bangles, damaged rings and old necklaces can still contain valuable gold.",
+      "Even if the jewellery is no longer suitable for wearing, the gold can be recovered and reused.",
+      "However, missing gold components or non-gold parts can affect the final valuation.",
+      "<h3><strong>5. Jewellery Design and Making Charges\n</strong></h3>",
+      "When you purchase new gold jewellery, the price generally includes making charges, design costs and other applicable charges.",
+      "However, when selling old gold jewellery, these original making charges are generally not recovered.",
+      "Gold buyers primarily calculate the value based on the tested gold content and prevailing market rate.",
+      "This is why the original purchase price of your jewellery may be different from its current resale value.",
+      "## How Is the Resale Value of Old Gold Jewellery Calculated?\n",
+      "If you are planning on selling old gold jewelry, understanding the valuation formula can help you make a more informed decision.",
+      "The basic calculation is:",
+      "<strong>Gold Value = Net Gold Weight × Purity × Current 24K Gold Rate\n</strong>",
+      "Let&#x27;s understand this with an example.",
+      "Suppose you have an old gold necklace with the following details:",
+      "<ul><li>Total gold jewellery weight: 20 grams.</li><li>Tested purity: 22 Karat (91.6%).</li><li>Illustrative 24K gold rate: ₹15,000 per gram.</li></ul>",
+      "Calculation:",
+      "20 × 0.916 × ₹15,000 = ₹2,74,800.",
+      "Therefore, the estimated intrinsic gold value is ₹2,74,800 before any applicable buyer-specific adjustments or separately evaluated components.",
+      "Actual payment will depend on the tested net gold weight, applicable market rate and transparent valuation terms.",
+      "Before accepting an offer, always ask the buyer to explain the weight, purity and rate used in the calculation.",
+      "## Should You Sell Gold Jewellery That Is 20–30 Years Old?\n",
+      "If you have unused gold jewellery that has been sitting in your locker for decades, you may consider getting its current value assessed.",
+      "However, selling your jewellery is a personal decision.",
+      "Here are some situations where getting a valuation can be useful:",
+      "<ul><li>You have jewellery that you no longer wear.</li><li>You have inherited gold that you do not intend to use.</li><li>Your old jewellery has a damaged or outdated design.</li><li>You want to understand its current market value.</li><li>You want to compare different gold-buying offers before making a decision.</li></ul>",
+      "Getting your gold evaluated does not mean you have to sell it immediately. You can understand its value first and make your decision later.",
+      "## How to Get the Best Value When Selling Old Gold Jewellery\n",
+      "If you are considering selling your old jewellery, keep these practical points in mind:",
+      "<strong>Get the purity tested:</strong> Choose a buyer who can demonstrate the purity testing process in front of you.",
+      "<strong>Check the weight:</strong> Make sure your jewellery is weighed in your presence and that non-gold components are accounted for.",
+      "<strong>Understand the calculation:</strong> Ask how the final amount is calculated using purity, weight and the day&#x27;s gold rate.",
+      "<strong>Compare offers:</strong> Get valuations from different buyers and compare the final payable amounts.",
+      "<strong>Ask for proper documentation:</strong> Make sure you receive a receipt and a clear record of the transaction.",
+      "These simple precautions can help you avoid confusion and make a more informed selling decision.",
+      "## Get Your Old Gold Jewellery Evaluated at Bharat Gold Buyer, Delhi\n",
+      "If you have old gold jewellery that has been sitting unused for 20–30 years, its age alone should not stop you from getting its value checked.",
+      "At Bharat Gold Buyer, South Extension, Delhi, we evaluate old, inherited, broken and out-of-fashion gold jewellery based on tested purity, weight and the prevailing market rate.",
+      "Our evaluation process includes:",
+      '<ul><li><a href="/gold-purity-testing">German Karat Meter testing</a> to assess gold purity.</li><li>Transparent weighing in front of customers.</li><li>Clear explanation of the <a href="/gold-valuation">gold valuation</a>.</li><li>Free testing and valuation with no obligation to sell.</li><li>Payment in the same visit when you accept the offer, with proper documentation.</li></ul>',
+      "Whether you have an old necklace, inherited bangles, broken chains or unused gold ornaments, you can visit our South Extension branch to understand their current value.",
+      "<strong>Visit Bharat Gold Buyer today and discover the value of your old gold jewellery.\n</strong>",
+      '<strong>Website:</strong> <a href="/">www.bharatgoldbuyer.com</a>',
+      "<strong>Call / WhatsApp:</strong> +91 99907 80499, +91 98215 98950",
+      "<strong>Address:</strong> 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi – 110003.",
+      "## Frequently Asked Questions\n",
+      "<h3><strong>1. Does gold lose value after 20–30 years?\n</strong></h3>",
+      "No. Gold does not lose its intrinsic value simply because of age. Its resale value depends primarily on its purity, net weight and the prevailing market price.",
+      "<h3><strong>2. Is 30-year-old gold jewellery worth selling?\n</strong></h3>",
+      "Yes. Thirty-year-old gold jewellery can still have good resale value. Even broken or outdated jewellery can be evaluated according to its actual gold content.",
+      "<h3><strong>3. If I sell my gold, how much will I get?\n</strong></h3>",
+      "The amount depends on the net gold weight, tested purity and current gold rate. Stones and other non-gold components are considered separately.",
+      "<h3><strong>4. Does old gold jewellery have the same value as new gold jewellery?\n</strong></h3>",
+      "If both items have the same net gold weight and purity, their intrinsic gold value is generally the same at the same market rate. Original making charges and design costs are generally not included in resale value.",
+      "<h3><strong>5. Can I sell old gold jewellery without its original bill?\n</strong></h3>",
+      "It may be possible to sell old or inherited gold without the original purchase bill, subject to the buyer&#x27;s identity verification and applicable requirements.",
+      "<h3><strong>6. Does damaged or broken gold jewellery have resale value?\n</strong></h3>",
+      "Yes. Broken chains, damaged bangles and bent rings can still contain valuable gold. Their value is determined by the actual gold content rather than whether they are wearable.",
+      "<h3><strong>7. Where can I sell old gold jewellery in Delhi?\n</strong></h3>",
+      "You can visit Bharat Gold Buyer in South Extension, Delhi, for a free gold purity test and valuation. The process allows you to understand your jewellery&#x27;s value before deciding whether to sell.",
+      '<strong>Read Also:</strong> <a href="/gold-purity-tested-without-damaging-jewellery">How Is Gold Purity Tested Without Damaging Your Jewellery?</a>'
+    ]
+  ),
+  B(
+    "gold-purity-tested-without-damaging-jewellery",
+    "/images/blog-9.webp",
+    "Gold Testing Guide",
+    "2026-12-14",
+    "6 min read",
+    "How Is Gold Purity Tested Without Damaging Your Jewellery?",
+    "How Is Gold Purity Tested Without Damaging Your Jewellery?",
+    "Learn how German Karat Meter (XRF) testing checks gold purity without scratching or cutting, plus touchstone testing, hallmarks, resale value factors and FAQs.",
+    [
+      "Have you ever wanted to sell your old gold jewellery but worried that the testing process might damage it? Many people have this concern, especially when selling jewellery for the first time.",
+      'The good news is that modern technology, such as the <a href="/gold-purity-testing">German Karat Meter (XRF machine)</a>, can check gold purity without scratching, cutting or melting your jewellery.',
+      "If you are searching for gold buyers near me or wondering where can I sell gold, understanding the testing process can help you get a fair valuation.",
+      "## What Does Gold Purity Mean?",
+      "Gold purity tells you how much pure gold is present in your jewellery. Common purity levels include:",
+      "<table><thead><tr><th>Gold Purity</th><th>Gold Content</th></tr></thead><tbody><tr><td>24K</td><td>99.9%</td></tr><tr><td>22K</td><td>91.6%</td></tr><tr><td>18K</td><td>75%</td></tr><tr><td>14K</td><td>58.5%</td></tr></tbody></table>",
+      "For example, 22K gold contains approximately 91.6% pure gold. This purity difference directly affects its resale value.",
+      "## How Is Gold Purity Tested Without Damaging Jewellery?",
+      "There are three common ways to check gold purity:",
+      "<h3>1. German Karat Meter (XRF) Testing</h3>",
+      "A German Karat Meter uses X-ray fluorescence (XRF) technology to check the metal composition of jewellery.",
+      "The process is simple:",
+      "<ul><li>Jewellery is placed in the testing area.</li><li>The machine analyses the tested surface.</li><li>A digital purity reading appears on the screen.</li></ul>",
+      "This method does not require scratching or cutting your jewellery. However, plating and differences in internal composition can affect the reading, so checking multiple areas may help.",
+      "<h3>2. Traditional Touchstone and Acid Testing</h3>",
+      "In this method, jewellery is rubbed against a special stone, and testing acid is used to estimate its purity.",
+      "Although useful, it may leave small marks and depends on the experience of the person performing the test.",
+      "<h3>3. Checking the Gold Hallmark</h3>",
+      "Hallmark markings help identify the declared gold purity.",
+      "<ul><li><strong>916</strong> – 22K gold</li><li><strong>750</strong> – 18K gold</li><li><strong>585</strong> – 14K gold</li><li><strong>999</strong> – 24K gold</li></ul>",
+      "In India, BIS hallmarking helps customers identify the declared purity of gold jewellery. Even unhallmarked jewellery can be tested professionally.",
+      '<strong>Read Also:</strong> <a href="/blog-how-to-check-gold-purity-at-home">How to Check Gold Purity at Home</a>',
+      "## What Factors Affect Gold Resale Value?",
+      "Three main factors determine the value of your old gold jewellery:",
+      "<ol><li><strong>Gold Purity:</strong> Higher purity generally means more gold content.</li><li><strong>Net Gold Weight:</strong> Stones, beads and other non-gold materials may be excluded from the gold weight.</li><li><strong>Current Gold Buying Rate:</strong> The applicable gold rate on the day of selling affects the final amount.</li></ol>",
+      'Understanding these factors helps you compare offers before selling. You can also read how a <a href="/gold-valuation">gold valuation</a> is worked out before you visit.',
+      "## Where Can I Sell Gold for a Fair Price?",
+      "If you are wondering where can I sell gold, choose a buyer who follows a transparent process.",
+      "Before selling, remember to:",
+      "<ul><li>Get your jewellery tested in front of you.</li><li>Check the weight properly.</li><li>Ask about the current gold buying rate.</li><li>Understand any deductions.</li><li>Compare offers from different gold buyers near me.</li></ul>",
+      "These simple steps can help you make a confident selling decision.",
+      "## How Can You Turn Old Gold into Cash?",
+      "Old, broken or outdated jewellery can still have value because of its gold content.",
+      "To turn your gold into cash, collect your jewellery, get its purity and weight checked, ask about the current buying rate and review the final valuation before accepting an offer.",
+      "You can also get broken chains, damaged rings and old earrings tested.",
+      "## Understanding Silver Resale Value",
+      "If you are searching for silver buyers near me, remember that the silver resale value depends mainly on purity, weight and the current silver buying rate.",
+      "Before selling silver jewellery, coins or utensils, check their purity, understand their weight and compare offers from different buyers.",
+      "## Get Your Gold Purity Tested at Bharat Gold Buyer, Delhi",
+      "At Bharat Gold Buyer, South Extension, Delhi, customers can get their gold jewellery checked using a German Karat Meter (XRF) machine.",
+      "What you can expect:",
+      "<ul><li><strong>Free Gold Purity Testing:</strong> No testing charges.</li><li><strong>Modern Technology:</strong> XRF testing without scratching or cutting.</li><li><strong>Transparent Valuation:</strong> Understand how your jewellery's value is calculated.</li><li><strong>No Pressure to Sell:</strong> Decide whether you want to accept the offer.</li><li><strong>Convenient Payment:</strong> Cash, cheque or bank transfer, subject to applicable rules and transaction requirements.</li></ul>",
+      "If you are looking for trusted gold buyers near me in Delhi, visit Bharat Gold Buyer.",
+      '<img src="/images/blog-9-2.webp" alt="German Karat Meter (XRF) gold purity testing without damaging jewellery at Bharat Gold Buyer, South Extension, Delhi" style="width:100%;border-radius:14px;margin:14px 0" loading="lazy" />',
+      "<strong>Address:</strong> 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi – 110003",
+      "<strong>Nearest Metro:</strong> South Extension, Pink Line",
+      "<strong>Call / WhatsApp:</strong> +91 99907 80499, +91 98215 98950",
+      "<strong>Opening Hours:</strong> Monday to Sunday, 10:00 AM to 8:00 PM",
+      '<strong>Read Also:</strong> <a href="/things-to-know-before-selling-old-gold-jewellery-delhi">7 Things to Know Before Selling Old Gold Jewellery in Delhi</a>',
+      "## Final Thoughts",
+      "Selling old gold becomes easier when you understand its purity and value. Modern XRF technology helps check gold without damaging your jewellery.",
+      "If you are searching for gold buyers near me or want to turn your unused jewellery into cash, visit Bharat Gold Buyer, South Extension, Delhi.",
+      "Get your gold purity tested for free and understand its value before selling!",
+      "## Frequently Asked Questions (FAQs)",
+      "<h3>1. Can gold purity be checked without damaging jewellery?</h3>",
+      "Yes. XRF technology checks the metal composition on the tested surface without scratching, cutting or melting jewellery.",
+      "<h3>2. Is German Karat Meter testing accurate?</h3>",
+      "It provides a digital reading of surface composition. Plating and internal differences can affect the result.",
+      "<h3>3. Where can I sell gold jewellery in Delhi?</h3>",
+      "You can visit Bharat Gold Buyer in South Extension, Delhi, for free gold purity testing and valuation.",
+      "<h3>4. Can I sell gold jewellery without a hallmark?</h3>",
+      "Yes. Unhallmarked jewellery can also be checked using professional testing equipment.",
+      "<h3>5. Does broken gold jewellery have resale value?</h3>",
+      "Yes. Its value depends on gold purity, net weight and the current buying rate.",
+      "<h3>6. How can I turn old gold into cash?</h3>",
+      "Get your jewellery tested, understand its weight and purity, and review the buyer's final offer.",
+      "<h3>7. What affects silver resale value?</h3>",
+      "Silver purity, weight and the current silver buying rate affect its resale value."
+    ]
+  ),
+  B(
+    "things-to-know-before-selling-old-gold-jewellery-delhi",
+    "/images/blog-8.webp",
+    "Selling Guide",
+    "2026-12-12",
+    "11 min read",
+    "7 Things to Know Before Selling Old Gold Jewellery in Delhi",
+    "7 Things to Know Before Selling Old Gold Jewellery in Delhi",
+    "Planning to sell old gold jewellery in Delhi? Learn 7 essential tips on gold rates, purity, weight, deductions, documents and safe payment options.",
+    [
+      "Have you ever wondered how much your old gold bangles, broken chains or unused jewellery are actually worth? You might have a few pieces sitting in your locker for years, but when it comes to selling them, knowing whether you are getting a fair price can be difficult.",
+      'If you are planning to <a href="/sell-old-gold">sell old gold jewellery in Delhi</a>, the amount you receive will depend on the current gold rate, the purity of your jewellery, its actual gold weight and the deductions applied by the buyer.',
+      "Two gold buyers may offer different prices for the same piece of jewellery. That is why spending a little time understanding the selling process can make a real difference to the amount you receive. Here are seven important things you should know before visiting a gold buyer.",
+      "## 1. Check Today’s Gold Rate Before You Visit a Gold Buyer",
+      "Gold prices change regularly due to international market movements, currency fluctuations and demand. A price you checked a few days ago may no longer be applicable when you decide to sell.",
+      'Before visiting a gold buyer, check the latest 22K and 24K benchmark rates per gram on <a href="https://www.ibjarates.com/" target="_blank" rel="noopener">IBJA gold rates</a>. Our <a href="/gold-rate-today">gold rate today in Delhi</a> page explains how the payout is calculated. Call the buyer for the current buying rate rather than assuming the benchmark is the amount you will receive.',
+      "<h3>Is the gold selling rate different from the buying rate?</h3>",
+      "Yes. The retail price of new gold jewellery and the price offered for old gold are not necessarily the same. Gold buyers may apply different buying rates depending on their pricing policy, costs and margins. Always ask which rate is being applied to your jewellery before agreeing to a sale.",
+      '<strong>Read Also:</strong> <a href="/blog-why-gold-prices-are-high">Why Gold Prices Are at an All-Time High</a>',
+      "## 2. Know the Purity of Your Gold Jewellery",
+      "Not all gold jewellery contains the same amount of pure gold. A traditional gold bangle may be made of 22K gold, while a diamond ring or designer necklace may contain 18K gold. Even if two pieces weigh exactly the same, their resale value can be different.",
+      "<table><thead><tr><th>Gold purity</th><th>Gold content</th><th>Common fineness mark</th></tr></thead><tbody><tr><td>24K (999 gold)</td><td>99.9%</td><td>999</td></tr><tr><td>22K</td><td>91.6%</td><td>916</td></tr><tr><td>18K</td><td>75%</td><td>750</td></tr><tr><td>14K</td><td>58.5%</td><td>585</td></tr></tbody></table>",
+      "<h3>How can you check the hallmark on gold jewellery?</h3>",
+      'Look for a small stamp inside your ring, near the clasp of a chain or on the back of a pendant. Under the newer hallmarking system, gold jewellery carries the BIS mark, purity marking and a six-character alphanumeric Hallmark Unique Identification (HUID) code. The <a href="https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq/?lang=en" target="_blank" rel="noopener">BIS gold hallmarking guidelines</a> explain how to verify it using the BIS Care app.',
+      "Older jewellery may not carry a hallmark or HUID. This does not automatically mean your gold is fake or cannot be sold. A professional purity test can help determine its gold content.",
+      '<strong>Read Also:</strong> <a href="/blog-how-to-check-gold-purity-at-home">How to Check Gold Purity at Home</a>',
+      "## 3. Understand the Difference Between Gross Weight and Net Gold Weight",
+      "One of the most common misunderstandings when selling old jewellery is expecting payment for its entire weight. Gold jewellery often contains diamonds, gemstones, beads, lac, enamel or other materials. These components are generally excluded when calculating the gold content.",
+      "For example, suppose you have a necklace weighing 20 grams:",
+      "<table><thead><tr><th>Jewellery weight details</th><th>Weight</th></tr></thead><tbody><tr><td>Total jewellery weight</td><td>20 grams</td></tr><tr><td>Stones and other non-gold materials</td><td>1.5 grams</td></tr><tr><td>Net gold alloy weight</td><td>18.5 grams</td></tr></tbody></table>",
+      "The valuation will be based on the remaining 18.5 grams and its tested purity, rather than the full 20 grams. If your jewellery contains valuable diamonds or gemstones, ask whether the buyer can provide a separate valuation for them.",
+      'When visiting an <a href="/old-gold-buyer-in-delhi">old gold buyer in Delhi</a>, make sure the jewellery is weighed on a digital scale in front of you. Ask the buyer to explain any weight deductions before calculating the final price.',
+      "## 4. Understand How Gold Buyers Calculate the Selling Price",
+      "You do not need to be a jewellery expert to understand how much your old gold is worth. Once you know its net weight, purity and the applicable gold rate, estimating its value becomes much easier.",
+      "<h3>Gold resale value calculation formula</h3>",
+      "**Estimated gold value = Net gold alloy weight × Gold purity (as a decimal) × Pure-gold reference rate per gram**",
+      "Any applicable, separately disclosed charges are then subtracted to calculate the final payable amount.",
+      "<h3>Example of old gold price calculation</h3>",
+      "Suppose you want to sell a 10-gram gold chain with a purity of 22K and no stones. For illustration, assume the pure-gold reference rate is ₹10,000 per gram.",
+      "<table><thead><tr><th>Calculation details</th><th>Value</th></tr></thead><tbody><tr><td>Net gold alloy weight</td><td>10 grams</td></tr><tr><td>Gold purity</td><td>91.6%</td></tr><tr><td>Pure gold equivalent</td><td>9.16 grams</td></tr><tr><td>Illustrative pure-gold rate</td><td>₹10,000 per gram</td></tr><tr><td>Estimated gold value</td><td>₹91,600</td></tr></tbody></table>",
+      "Your estimated gold value would be ₹91,600 before any applicable deductions. This example uses an assumed gold rate, not today’s market price. If the buyer uses a rate already adjusted for 22K purity, the purity percentage should not be applied again.",
+      "<h3>What deductions do gold buyers make?</h3>",
+      "Depending on the buyer and the jewellery, deductions may include disclosed refining or processing charges and buyer margins if these are not already included in the quoted rate. Non-gold components should be excluded at the weighing stage, not deducted twice.",
+      'Making charges and GST paid when purchasing jewellery are also generally not recovered when selling it. Ask for a clear breakdown of the calculation so you know exactly how much you will receive. If you are unsure, request a free <a href="/gold-valuation">gold valuation in Delhi</a>.',
+      '<strong>Read Also:</strong> <a href="/blog-how-gold-price-is-calculated">How Is the Price of Your Gold Calculated?</a>',
+      "## 5. Get Your Gold Purity Tested in Front of You",
+      "Imagine handing over a gold chain that you have owned for several years, only to be told that its purity is lower than expected. Without seeing the testing process, it can be difficult to understand how the buyer reached that conclusion.",
+      "This is why transparent gold purity testing matters. Modern gold buyers often use an XRF machine, also known as a karat meter, to measure the composition of gold jewellery. This allows an initial purity assessment without melting or scratching the jewellery.",
+      'XRF testing is useful for routine valuation, although plated jewellery or pieces containing different metal compositions may require additional checks. Research from the <a href="https://www.gia.edu/gems-gemology/summer-2025-lab-notes-gold-plated-gold" target="_blank" rel="noopener">Gemological Institute of America (GIA)</a> explains how gold plating can affect XRF readings.',
+      '<img src="/images/blog-8-2.webp" alt="Gold purity testing at Bharat Gold Buyer, South Extension, Delhi" style="width:100%;border-radius:14px;margin:14px 0" loading="lazy" />',
+      "<strong>Illustration: Gold purity testing before selling old gold jewellery.</strong>",
+      "<h3>What should you check during gold purity testing?</h3>",
+      "<ul><li>Make sure the testing takes place in front of you.</li><li>Ask the buyer to show the purity reading on the machine.</li><li>Request an explanation if the reading differs significantly from the hallmark.</li><li>Do not agree to destructive testing or melting without understanding the reason and giving your consent.</li></ul>",
+      'At Bharat Gold Buyer, we offer <a href="/gold-purity-testing">free gold purity testing</a> using German Karat Meter technology in South Extension, Delhi. You can understand the valuation before deciding whether you want to sell.',
+      '<strong>Read Also:</strong> <a href="/blog-german-karat-meter-vs-old-purity-test">German Karat Meter vs the Old Touchstone Test</a>',
+      "## 6. Keep the Required Documents Ready",
+      "Carrying the right documents can make the gold-selling process smoother and help avoid unnecessary delays.",
+      "<h3>What documents are required to sell gold in Delhi?</h3>",
+      "<ul><li>A valid government-issued photo ID, such as an Aadhaar card.</li><li>PAN card, where applicable.</li><li>Original jewellery purchase bill, if available.</li><li>Bank account details for electronic payment.</li></ul>",
+      'Under the Income-tax Rules, 2026, PAN requirements apply to specified transactions, including sales or purchases of goods exceeding ₹2 lakh per transaction. Eligible individuals without PAN may furnish Form 97 instead, subject to the applicable rules. See the official <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-forms?mobile-app=1" target="_blank" rel="noopener">Income Tax Department guidance on Form 97</a>. The buyer may have additional verification requirements.',
+      "<h3>Can you sell old gold jewellery without a purchase bill?</h3>",
+      "Yes, it may be possible to sell old or inherited gold without the original purchase bill. Many people no longer have receipts for jewellery purchased years ago. However, the buyer may request identification, ownership information or additional documents before completing the transaction. Confirm the document requirements before visiting.",
+      '<strong>Read Also:</strong> <a href="/blog-documents-needed-to-sell-gold">Documents Needed to Sell Gold in India</a>',
+      "## 7. Compare Gold Buyers and Choose a Safe Payment Method",
+      "Delhi has numerous jewellery shops and dedicated gold-buying businesses. However, choosing a buyer based only on the highest advertised gold rate may not always give you the best final value. A buyer offering a higher rate may apply larger deductions, while another may offer a better final amount with fewer charges.",
+      "<h3>What should you compare before selling gold?</h3>",
+      "<table><thead><tr><th>Comparison factor</th><th>What to check</th></tr></thead><tbody><tr><td>Gold buying rate</td><td>Applicable rate per gram</td></tr><tr><td>Purity testing</td><td>Whether testing is transparent</td></tr><tr><td>Weight calculation</td><td>Gross and net gold weight</td></tr><tr><td>Deductions</td><td>Clearly disclosed charges</td></tr><tr><td>Final payment</td><td>Actual amount you will receive</td></tr><tr><td>Customer reviews</td><td>Reputation and service experience</td></tr><tr><td>Transaction receipt</td><td>Proper documentation of the sale</td></tr></tbody></table>",
+      "Compare the final payable amount rather than relying only on the advertised rate.",
+      "<h3>Should you choose cash or bank transfer?</h3>",
+      "Cash may be convenient for smaller transactions, while bank transfers provide a clear payment record and are generally preferable for larger amounts.",
+      'Under <a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=248" target="_blank" rel="noopener">Section 186 of the Income-tax Act, 2025</a>, receiving ₹2 lakh or more in cash is generally prohibited in a single transaction, from the same person in a day, or for transactions relating to one event or occasion from a person. For larger gold sales, use a permitted banking or electronic payment method. Always request a proper transaction receipt.',
+      '<strong>Read Also:</strong> <a href="/blog-best-time-to-sell-old-gold">When Is the Best Time to Sell Old Gold?</a>',
+      "## Where Can You Sell Old Gold Jewellery in South Delhi?",
+      'If you live in South Delhi and are looking for a place to sell unused jewellery, broken gold, old bangles or gold coins, visit Bharat Gold Buyer for <a href="/cash-for-gold-in-south-delhi">cash for gold in South Delhi</a>. We are a dedicated <a href="/gold-buyer-in-south-extension">gold buyer in South Extension</a>, not a jewellery retailer. Our gold-buying process helps customers understand the value of their jewellery before making a decision.',
+      "<h3>Why choose Bharat Gold Buyer?</h3>",
+      "<ul><li>Free German Karat Meter purity testing</li><li>Gold valuation based on tested purity and applicable buying rates</li><li>Transparent weighing and price calculation</li><li>Clearly explained deductions</li><li>No obligation to sell after valuation</li><li>Same-visit payment, subject to verification and transaction requirements</li><li>Convenient location near South Extension Metro Station</li></ul>",
+      "<strong>Address:</strong> 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi – 110003",
+      "<strong>Nearest Metro:</strong> South Extension, Pink Line",
+      "<strong>Call / WhatsApp:</strong> +91 99907 80499, +91 98215 98950",
+      "<strong>Opening hours:</strong> Monday to Sunday, 10:00 AM to 8:00 PM",
+      '<strong>Read Also:</strong> <a href="/blog-questions-before-selling-gold">Top Questions to Ask Before Selling Your Gold Jewellery</a>',
+      "## Conclusion",
+      "Selling old gold jewellery is not something most people do every day. Taking a little time to check the gold rate, understand purity and compare offers can help you make a more informed decision.",
+      "Do not rush into accepting the first offer you receive. Ask questions, watch the testing process and make sure you understand the final calculation before handing over your jewellery.",
+      'If you are planning to sell old gold jewellery in Delhi, <a href="/contact">contact Bharat Gold Buyer</a> in South Extension for a free, no-obligation gold valuation. Call or WhatsApp us at <strong>+91 99907 80499</strong> to enquire about the current gold buying rate before visiting.',
+      "<strong>Bharat Gold Buyer – Sona Lao, Paise Pao.</strong>",
+      "## Frequently Asked Questions",
+      "<h3>How can I get the best price for old gold jewellery in Delhi?</h3>",
+      "Check the current gold rate, understand your jewellery’s purity and net gold weight, and compare final offers from multiple gold buyers. Choose a buyer who clearly explains the valuation and deductions.",
+      "<h3>Why do different gold buyers offer different prices for the same jewellery?</h3>",
+      "Gold buyers may use different buying rates, refining charges, margins and valuation methods. Comparing the final payable amount is more useful than comparing advertised gold rates alone.",
+      "<h3>How can I calculate my old gold resale value at home?</h3>",
+      "Multiply the net gold alloy weight by its purity as a decimal and the applicable pure-gold reference rate. This gives you an approximate value before deductions. A professional valuation can help determine the final selling price.",
+      "<h3>Can I sell gold jewellery without a hallmark?</h3>",
+      "Yes. Old jewellery without a hallmark can generally be considered for purchase after purity testing and ownership verification. The absence of a hallmark does not automatically make the jewellery worthless.",
+      "<h3>Can I sell gold without the original purchase bill?</h3>",
+      "Yes, it may be possible to sell old or inherited gold without a purchase bill. Carry valid identification and check whether the buyer requires any additional ownership documents.",
+      "<h3>Is it better to sell gold to a jeweller or a dedicated gold buyer?</h3>",
+      "A jeweller may offer an exchange against new jewellery, while a dedicated gold buyer typically offers direct payment. Compare the valuation, deductions and payment terms before choosing either option.",
+      "<h3>Where can I get cash for gold near me in South Delhi?</h3>",
+      "You can visit Bharat Gold Buyer in South Extension, near the South Extension Metro Station, for gold purity testing and valuation. Cash or electronic payment options are subject to applicable legal limits and transaction requirements.",
+      "<h3>How do I find a trustworthy gold buyer in Delhi?</h3>",
+      "Look for a buyer with transparent purity testing, accurate weighing, clearly explained pricing, positive customer reviews and proper transaction documentation.",
+      "<h3>Does Bharat Gold Buyer offer doorstep gold collection?</h3>",
+      "For customer safety and transparent valuation, we recommend visiting our South Extension shop, where you can observe the weighing, purity testing and price calculation in person."
+    ]
+  ),
+  B(
     "blog-how-gold-price-is-calculated",
     "/images/blog-4.webp",
     "Selling Guide",
@@ -353,7 +644,7 @@ const BLOGS = [
   ),
   B(
     "blog-best-time-to-sell-old-gold",
-    "/images/blog-1.webp",
+    "/images/blog-6.webp",
     "Gold Market Guide",
     "2026-12-04",
     "6 min read",
@@ -377,7 +668,7 @@ const BLOGS = [
   ),
   B(
     "blog-sell-inherited-gold-jewellery",
-    "/images/blog-2.webp",
+    "/images/blog-7.webp",
     "Selling Guide",
     "2026-12-06",
     "7 min read",
@@ -554,22 +845,352 @@ function HeroForm({ options } = {}) {
   ];
   const [status, setStatus] = useState(null);
   const onSubmit = makeSubmitHandler((f) => f.item.value, setStatus);
-  return /* @__PURE__ */ jsxs("div", { className: "hero-form-card", id: "hero-form-card", children: [
-    /* @__PURE__ */ jsxs("div", { className: "hf-head", children: [
-      /* @__PURE__ */ jsx("h2", { children: "Get a Free Quote" }),
-      /* @__PURE__ */ jsx("p", { children: "Tell us what you're selling — we'll call you back with today's rate." })
-    ] }),
-    /* @__PURE__ */ jsxs("form", { className: "hero-form", id: "hero-form", onSubmit, children: [
-      /* @__PURE__ */ jsx("input", { type: "text", name: "name", placeholder: "Your Full Name", required: true }),
-      /* @__PURE__ */ jsx("input", { type: "tel", name: "phone", placeholder: "Mobile Number", required: true, pattern: "[0-9]{10}", maxLength: "10" }),
-      /* @__PURE__ */ jsxs("select", { name: "item", required: true, defaultValue: "", children: [
-        /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "What do you want to sell?" }),
-        opts.map((o) => /* @__PURE__ */ jsx("option", { value: o, children: o }, o))
-      ] }),
-      /* @__PURE__ */ jsx("button", { type: "submit", className: "btn-gold", style: { width: "100%" }, children: "Get Free Quote" }),
-      /* @__PURE__ */ jsx("p", { className: "form-note", id: "hero-form-status", children: /* @__PURE__ */ jsx(EnquiryStatus, { status, defaultText: "No spam — we'll only call about your enquiry." }) })
-    ] })
-  ] });
+  return /* @__PURE__ */ jsxs(
+    "div",
+    {
+      className: "hero-form-card bgb-premium-quote",
+      id: "hero-form-card",
+      children: [
+        /* @__PURE__ */ jsx("style", { children: `
+        .hero-form-card.bgb-premium-quote {
+          background: linear-gradient(145deg,#fff5e5,#f8ebd6);
+          border: 3px solid #e8aa23;
+          border-radius: 24px;
+          padding: 28px 26px;
+          width: 100%;
+          max-width: 460px;
+          box-sizing: border-box;
+          overflow: hidden;
+          box-shadow: 0 15px 40px rgba(45,12,5,.18);
+          color: #35100d;
+        }
+
+        .bgb-sg-form {
+          background: transparent !important;
+          border: 0 !important;
+          padding: 0 !important;
+          box-shadow: none !important;
+        }
+
+        .bgb-premium-quote .hf-head {
+          background: transparent;
+          padding: 0;
+          border: 0;
+          margin-bottom: 24px;
+          text-align: center;
+        }
+
+        .bgb-premium-quote .hf-head h2 {
+          font-family: Georgia,serif;
+          font-size: clamp(28px,2.5vw,37px);
+          line-height: 1.2;
+          font-weight: 700;
+          letter-spacing: -.8px;
+          color: #390709;
+          margin: 0 0 14px;
+        }
+
+        .bgb-premium-quote .hf-head p {
+          font-size: 15px;
+          line-height: 1.6;
+          color: #49382e;
+          margin: 0;
+        }
+
+        .bgb-premium-quote .hero-form {
+          display: flex;
+          flex-direction: column;
+          gap: 14px;
+          padding: 0;
+          margin: 0;
+          background: transparent;
+        }
+
+        .bgb-quote-field {
+          position: relative;
+          display: block;
+          width: 100%;
+          margin: 0;
+        }
+
+        .bgb-quote-field > svg {
+          position: absolute;
+          left: 15px;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 24px;
+          height: 24px;
+          color: #451316;
+          pointer-events: none;
+          z-index: 1;
+        }
+
+        .bgb-premium-quote .bgb-quote-field input,
+        .bgb-premium-quote .bgb-quote-field select {
+          display: block;
+          width: 100%;
+          min-width: 0;
+          height: 57px;
+          padding: 0 15px 0 53px;
+          border: 1px solid #d5c4aa;
+          background: rgba(255,255,255,.42);
+          border-radius: 10px;
+          font-family: inherit;
+          font-size: 15px;
+          font-weight: 400;
+          color: #392b24;
+          outline: none;
+          box-sizing: border-box;
+          margin: 0;
+          transition: border-color .2s,box-shadow .2s;
+        }
+
+        .bgb-premium-quote input::placeholder {
+          color: #594c42;
+          opacity: 1;
+        }
+
+        .bgb-premium-quote .bgb-quote-field input:focus,
+        .bgb-premium-quote .bgb-quote-field select:focus {
+          border-color: #cc900d;
+          box-shadow: 0 0 0 3px rgba(204,144,13,.12);
+        }
+
+        .bgb-premium-quote .bgb-quote-field select {
+          appearance: none;
+          -webkit-appearance: none;
+          padding-right: 36px;
+          cursor: pointer;
+        }
+
+        .bgb-quote-field .bgb-select-arrow {
+          left: auto;
+          right: 14px;
+          width: 19px;
+          height: 19px;
+        }
+
+        .bgb-premium-quote .hero-form button[type="submit"] {
+          width: 100%;
+          min-height: 60px;
+          margin: 8px 0 0;
+          padding: 14px 12px;
+          border: 1px solid #e4a018;
+          border-radius: 16px;
+          background: linear-gradient(180deg,#f5b626,#d38d08);
+          color: #241004;
+          font-size: 21px;
+          font-weight: 700;
+          line-height: 1.3;
+          cursor: pointer;
+          box-shadow: none;
+          transition: background .2s;
+        }
+
+        .bgb-premium-quote .hero-form button[type="submit"]:hover {
+          background: linear-gradient(180deg,#ffc94c,#c78305);
+        }
+
+        .bgb-premium-quote .form-note {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          gap: 8px;
+          margin: 8px 0 0;
+          padding: 0;
+          color: #59483b;
+          font-size: 13px;
+          line-height: 1.5;
+          text-align: center;
+        }
+
+        .bgb-premium-quote .form-note svg {
+          color: #a67223;
+          flex-shrink: 0;
+        }
+
+        @media(max-width:767px) {
+          .hero-form-card.bgb-premium-quote {
+            max-width: 100%;
+            padding: 24px 18px;
+            border-radius: 20px;
+          }
+
+          .bgb-premium-quote .hf-head h2 {
+            font-size: 30px;
+          }
+
+          .bgb-premium-quote .hf-head p {
+            font-size: 14px;
+          }
+
+          .bgb-premium-quote .bgb-quote-field input,
+          .bgb-premium-quote .bgb-quote-field select {
+            font-size: 16px;
+            height: 54px;
+          }
+
+          .bgb-premium-quote .hero-form button[type="submit"] {
+            font-size: 19px;
+            min-height: 54px;
+          }
+        }
+      ` }),
+        /* @__PURE__ */ jsxs("div", { className: "hf-head", children: [
+          /* @__PURE__ */ jsx("h2", { children: "Get a Free Quote" }),
+          /* @__PURE__ */ jsx("p", { children: "Tell us what you're selling — we'll call you back with today's rate." })
+        ] }),
+        /* @__PURE__ */ jsxs(
+          "form",
+          {
+            className: "hero-form",
+            id: "hero-form",
+            onSubmit,
+            children: [
+              /* @__PURE__ */ jsxs("label", { className: "bgb-quote-field", children: [
+                /* @__PURE__ */ jsxs(
+                  "svg",
+                  {
+                    viewBox: "0 0 24 24",
+                    fill: "none",
+                    stroke: "currentColor",
+                    strokeWidth: "1.7",
+                    strokeLinecap: "round",
+                    strokeLinejoin: "round",
+                    "aria-hidden": "true",
+                    children: [
+                      /* @__PURE__ */ jsx("circle", { cx: "12", cy: "7", r: "4" }),
+                      /* @__PURE__ */ jsx("path", { d: "M3 22v-2a9 9 0 0 1 18 0v2" })
+                    ]
+                  }
+                ),
+                /* @__PURE__ */ jsx(
+                  "input",
+                  {
+                    type: "text",
+                    name: "name",
+                    placeholder: "Your Full Name",
+                    "aria-label": "Your Full Name",
+                    autoComplete: "name",
+                    required: true
+                  }
+                )
+              ] }),
+              /* @__PURE__ */ jsxs("label", { className: "bgb-quote-field", children: [
+                /* @__PURE__ */ jsx(
+                  "svg",
+                  {
+                    viewBox: "0 0 24 24",
+                    fill: "none",
+                    stroke: "currentColor",
+                    strokeWidth: "1.7",
+                    strokeLinecap: "round",
+                    strokeLinejoin: "round",
+                    "aria-hidden": "true",
+                    children: /* @__PURE__ */ jsx("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.08 5.18 2 2 0 0 1 5.07 3h3a2 2 0 0 1 2 1.72l.5 3a2 2 0 0 1-.57 1.76L8.7 10.8a16 16 0 0 0 5.5 5.5l1.32-1.3a2 2 0 0 1 1.76-.57l3 .5A2 2 0 0 1 22 16.92Z" })
+                  }
+                ),
+                /* @__PURE__ */ jsx(
+                  "input",
+                  {
+                    type: "tel",
+                    name: "phone",
+                    placeholder: "Mobile Number",
+                    "aria-label": "Mobile Number",
+                    autoComplete: "tel-national",
+                    inputMode: "numeric",
+                    required: true,
+                    pattern: "[0-9]{10}",
+                    maxLength: "10"
+                  }
+                )
+              ] }),
+              /* @__PURE__ */ jsxs("label", { className: "bgb-quote-field", children: [
+                /* @__PURE__ */ jsxs(
+                  "svg",
+                  {
+                    viewBox: "0 0 24 24",
+                    fill: "none",
+                    stroke: "currentColor",
+                    strokeWidth: "1.7",
+                    strokeLinecap: "round",
+                    strokeLinejoin: "round",
+                    "aria-hidden": "true",
+                    children: [
+                      /* @__PURE__ */ jsx("path", { d: "M3 8l4-5h10l4 5-9 13z" }),
+                      /* @__PURE__ */ jsx("path", { d: "M3 8h18M7 3l5 18 5-18" })
+                    ]
+                  }
+                ),
+                /* @__PURE__ */ jsxs(
+                  "select",
+                  {
+                    name: "item",
+                    "aria-label": "What do you want to sell?",
+                    required: true,
+                    defaultValue: "",
+                    children: [
+                      /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "What do you want to sell?" }),
+                      opts.map((o) => /* @__PURE__ */ jsx("option", { value: o, children: o }, o))
+                    ]
+                  }
+                ),
+                /* @__PURE__ */ jsx(
+                  "svg",
+                  {
+                    className: "bgb-select-arrow",
+                    viewBox: "0 0 24 24",
+                    fill: "none",
+                    stroke: "currentColor",
+                    strokeWidth: "2",
+                    strokeLinecap: "round",
+                    strokeLinejoin: "round",
+                    "aria-hidden": "true",
+                    children: /* @__PURE__ */ jsx("path", { d: "m6 9 6 6 6-6" })
+                  }
+                )
+              ] }),
+              /* @__PURE__ */ jsx(
+                "button",
+                {
+                  type: "submit",
+                  className: "btn-gold",
+                  children: "Get Free Quote"
+                }
+              ),
+              /* @__PURE__ */ jsxs("p", { className: "form-note", id: "hero-form-status", children: [
+                !status && /* @__PURE__ */ jsxs(
+                  "svg",
+                  {
+                    width: "16",
+                    height: "16",
+                    viewBox: "0 0 24 24",
+                    fill: "none",
+                    stroke: "currentColor",
+                    strokeWidth: "2",
+                    strokeLinecap: "round",
+                    strokeLinejoin: "round",
+                    "aria-hidden": "true",
+                    children: [
+                      /* @__PURE__ */ jsx("rect", { x: "5", y: "10", width: "14", height: "11", rx: "2" }),
+                      /* @__PURE__ */ jsx("path", { d: "M8 10V7a4 4 0 0 1 8 0v3" })
+                    ]
+                  }
+                ),
+                /* @__PURE__ */ jsx(
+                  EnquiryStatus,
+                  {
+                    status,
+                    defaultText: "No spam — we'll only call about your enquiry."
+                  }
+                )
+              ] })
+            ]
+          }
+        )
+      ]
+    }
+  );
 }
 function Crumbs({ items }) {
   return /* @__PURE__ */ jsx("nav", { className: "breadcrumb", "aria-label": "Breadcrumb", children: items.map(([n, u], i) => /* @__PURE__ */ jsxs(React.Fragment, { children: [
@@ -698,12 +1319,537 @@ function ServicesSection() {
     ] }, u)) })
   ] }) });
 }
-function ServiceHero({ h1, intro, bullets, formOptions }) {
+function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false }) {
+  if (sellGold) {
+    return /* @__PURE__ */ jsxs(Fragment, { children: [
+      /* @__PURE__ */ jsx("style", { children: `
+          .bgb-sg-hero {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: #390709;
+            color: #fff9ef;
+          }
+
+          .bgb-sg-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background-image:
+              linear-gradient(90deg,
+                #390709 0%,
+                rgba(57,7,9,.97) 24%,
+                rgba(57,7,9,.65) 40%,
+                rgba(57,7,9,.06) 64%,
+                rgba(57,7,9,.35) 100%),
+              none;
+            background-size: cover, auto 115%;
+            background-position: center, right center;
+            background-repeat: no-repeat;
+          }
+
+          .bgb-sg-inner {
+            max-width: 1600px;
+            margin: auto;
+            padding: 65px 4%;
+            min-height: 650px;
+            display: grid;
+            grid-template-columns: minmax(0,1.3fr) minmax(0,.85fr);
+            gap: clamp(35px,19vw,290px);
+            align-items: center;
+            box-sizing: border-box;
+          }
+
+          .bgb-sg-location {
+            color: #fff1dd;
+            font-size: 15px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #b78337;
+            margin-bottom: 25px;
+          }
+
+          .bgb-sg-tag {
+            color: #ffd36a;
+            font-size: clamp(15px,1.5vw,23px);
+            font-weight: 700;
+            margin-bottom: 16px;
+          }
+
+          .bgb-sg-hero h1 {
+            color: #fffaf1;
+            font-family: Georgia, serif;
+            font-size: clamp(40px,4.5vw,74px);
+            line-height: 1.05;
+            font-weight: 700;
+            margin: 0 0 20px;
+          }
+
+          .bgb-sg-gold {
+            color: #ffca53;
+          }
+
+          .bgb-sg-slogan {
+            font-size: clamp(22px,2.5vw,38px);
+            font-weight: 700;
+            font-style: italic;
+            color: #ffce61;
+            margin-bottom: 18px;
+          }
+
+          .bgb-sg-description {
+            color: #fff8ee;
+            font-size: clamp(16px,1.3vw,20px);
+            line-height: 1.6;
+            margin: 0 0 28px;
+          }
+
+          .bgb-sg-features {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            margin: 25px 0 34px;
+          }
+
+          .bgb-sg-feature {
+            text-align: center;
+            padding: 5px 12px;
+            border-right: 1px solid #94622f;
+            color: #fff;
+            font-size: 15px;
+            line-height: 1.4;
+            font-weight: 600;
+          }
+
+          .bgb-sg-feature:last-child {
+            border-right: 0;
+          }
+
+          .bgb-sg-feature svg {
+            display: block;
+            margin: 0 auto 10px;
+            color: #ffd05a;
+          }
+
+          .bgb-sg-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+          }
+
+          .bgb-sg-buttons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 22px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform .2s ease;
+          }
+
+          .bgb-sg-buttons a:hover {
+            transform: translateY(-2px);
+          }
+
+          .bgb-sg-call {
+            background: linear-gradient(135deg,#ffd36c,#dfa01a);
+            color: #260b05;
+            border: 1px solid #ffcf60;
+          }
+
+          .bgb-sg-whatsapp {
+            background: #123918;
+            color: #ffffff;
+            border: 2px solid #76d84c;
+          }
+
+          .bgb-sg-form {
+            width: 100%;
+            max-width: none;
+            min-width: 0;
+            display: block;
+            box-sizing: border-box;
+            background: #fff3df;
+            border: 3px solid #eeb435;
+            border-radius: 22px;
+            padding: 4px;
+            color: #36100b;
+            box-shadow: 0 15px 45px rgba(0,0,0,.3);
+          }
+
+          .bgb-sg-form > * {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            box-sizing: border-box;
+          }
+
+          .bgb-sg-trust {
+            background: #fbefdc;
+            padding: 30px 4%;
+          }
+
+          .bgb-sg-trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            max-width: 1550px;
+            margin: auto;
+          }
+
+          .bgb-sg-trust-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 10px 20px;
+            border-right: 1px solid #ddc6a0;
+            color: #37160c;
+          }
+
+          .bgb-sg-trust-item:last-child {
+            border-right: 0;
+          }
+
+          .bgb-sg-trust-item svg {
+            color: #b87c0e;
+            flex-shrink: 0;
+          }
+
+          .bgb-sg-trust-item strong {
+            display: block;
+            font-size: 17px;
+            margin-bottom: 4px;
+          }
+
+          .bgb-sg-trust-item small {
+            font-size: 13px;
+            line-height: 1.5;
+          }
+
+          @media(max-width:1100px) {
+            .bgb-sg-inner {
+              gap: 45px;
+            }
+
+            .bgb-sg-trust-grid {
+              grid-template-columns: repeat(2,1fr);
+              gap: 15px 0;
+            }
+
+            .bgb-sg-trust-item:nth-child(2) {
+              border-right: 0;
+            }
+          }
+
+          @media(max-width:767px) {
+            .bgb-sg-inner {
+              grid-template-columns: 1fr;
+              padding: 35px 20px;
+              gap: 30px;
+              min-height: auto;
+            }
+
+            .bgb-sg-hero::before {
+              background-image:
+                linear-gradient(rgba(57,7,9,.87),rgba(57,7,9,.72)),
+                none;
+              background-size: cover;
+              background-position: center;
+            }
+
+            .bgb-sg-location {
+              font-size: 11px;
+              letter-spacing: 1.5px;
+            }
+
+            .bgb-sg-hero h1 {
+              font-size: clamp(34px,9vw,48px);
+            }
+
+            .bgb-sg-feature {
+              font-size: 12px;
+              padding: 5px;
+            }
+
+            .bgb-sg-buttons a {
+              flex: 1 1 auto;
+              font-size: 13px;
+              padding: 13px 12px;
+            }
+
+            .bgb-sg-trust {
+              padding: 20px 12px;
+            }
+
+            .bgb-sg-trust-item {
+              padding: 10px;
+              gap: 8px;
+              align-items: flex-start;
+            }
+
+            .bgb-sg-trust-item svg {
+              width: 28px;
+              height: 28px;
+            }
+
+            .bgb-sg-trust-item strong {
+              font-size: 12px;
+            }
+
+            .bgb-sg-trust-item small {
+              font-size: 11px;
+            }
+          }
+        ` }),
+      /* @__PURE__ */ jsx("style", { children: `
+.bgb-sg-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #390709;
+}
+
+.bgb-sg-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(57,7,9,.96) 0%,
+      rgba(57,7,9,.85) 25%,
+      rgba(57,7,9,.42) 40%,
+      rgba(57,7,9,0) 58%,
+      rgba(57,7,9,.08) 100%
+    ),
+    url("/images/sell-gold-jewellery-bg.webp");
+
+  background-size: cover, cover;
+  background-position: center, center 52%;
+  background-repeat: no-repeat;
+}
+
+.bgb-sg-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: none;
+  min-height: 700px;
+  padding: 60px 4%;
+  display: grid;
+  grid-template-columns: minmax(0,42%) minmax(0,28%);
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  box-sizing: border-box;
+}
+
+.bgb-sg-hero h1 {
+  font-size: clamp(38px,4.6vw,72px);
+  line-height: 1.05;
+}
+
+.bgb-sg-form {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: #fff3df;
+  border: 3px solid #eeb435;
+  border-radius: 24px;
+}
+
+.bgb-sg-buttons {
+  position: relative;
+  z-index: 2;
+}
+
+.bgb-sg-buttons a {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.bgb-sg-trust {
+  background: #fbefdc;
+}
+
+@media(max-width:1100px) {
+  .bgb-sg-inner {
+    grid-template-columns: minmax(0,52%) minmax(0,36%);
+    min-height: 620px;
+  }
+}
+
+@media(max-width:767px) {
+  .bgb-sg-inner {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 35px 20px;
+    gap: 30px;
+  }
+
+  .bgb-sg-hero::before {
+    background-image:
+      linear-gradient(
+        rgba(57,7,9,.78),
+        rgba(57,7,9,.65)
+      ),
+      url("/images/sell-gold-jewellery-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+  }
+
+  .bgb-sg-hero h1 {
+    font-size: 38px;
+  }
+
+  .bgb-sg-form {
+    max-width: 100%;
+  }
+}
+` }),
+      /* @__PURE__ */ jsx("section", { className: "bgb-sg-hero", id: "hero", children: /* @__PURE__ */ jsxs("div", { className: "bgb-sg-inner", children: [
+        /* @__PURE__ */ jsxs("div", { className: "bgb-sg-content", children: [
+          /* @__PURE__ */ jsx("div", { className: "bgb-sg-location", children: "📍 South Extension, New Delhi" }),
+          /* @__PURE__ */ jsx("div", { className: "bgb-sg-tag", children: "SELL YOUR GOLD WITH CONFIDENCE" }),
+          /* @__PURE__ */ jsxs("h1", { children: [
+            "Cash Against ",
+            /* @__PURE__ */ jsx("span", { className: "bgb-sg-gold", children: "Gold" }),
+            /* @__PURE__ */ jsx("br", {}),
+            "in Delhi"
+          ] }),
+          /* @__PURE__ */ jsx("div", { className: "bgb-sg-slogan", children: "Your Gold. Its True Value." }),
+          /* @__PURE__ */ jsx("p", { className: "bgb-sg-description", children: "Turn your old, unused or broken gold jewellery into money with free purity testing, transparent valuation and instant payment options at our South Extension branch." }),
+          /* @__PURE__ */ jsx("div", { className: "bgb-sg-features", children: [
+            ["M8 3H5a2 2 0 0 0-2 2v3 M16 3h3a2 2 0 0 1 2 2v3 M21 16v3a2 2 0 0 1-2 2h-3 M8 21H5a2 2 0 0 1-2-2v-3 M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0", "German Karat Meter Testing"],
+            ["M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z", "Transparent Valuation"],
+            ["M13 2L3 14h8l-1 8 11-13h-8z", "Instant Payment"]
+          ].map(([path, label], i) => /* @__PURE__ */ jsxs("div", { className: "bgb-sg-feature", children: [
+            /* @__PURE__ */ jsx(
+              "svg",
+              {
+                width: "42",
+                height: "42",
+                viewBox: "0 0 24 24",
+                fill: "none",
+                stroke: "currentColor",
+                strokeWidth: "1.6",
+                strokeLinecap: "round",
+                strokeLinejoin: "round",
+                "aria-hidden": "true",
+                children: /* @__PURE__ */ jsx("path", { d: path })
+              }
+            ),
+            label
+          ] }, i)) }),
+          /* @__PURE__ */ jsxs("div", { className: "bgb-sg-buttons", children: [
+            /* @__PURE__ */ jsxs(
+              "a",
+              {
+                className: "bgb-sg-call",
+                href: `tel:${PHONE}`,
+                children: [
+                  "☎   Call Now: ",
+                  PHONE_D
+                ]
+              }
+            ),
+            /* @__PURE__ */ jsxs(
+              "a",
+              {
+                className: "bgb-sg-whatsapp",
+                href: WA,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                style: { gap: "10px", fontSize: "18px" },
+                children: [
+                  /* @__PURE__ */ jsxs(
+                    "svg",
+                    {
+                      width: "28",
+                      height: "28",
+                      viewBox: "0 0 24 24",
+                      fill: "none",
+                      stroke: "#86e568",
+                      strokeWidth: "1.9",
+                      strokeLinecap: "round",
+                      strokeLinejoin: "round",
+                      "aria-hidden": "true",
+                      children: [
+                        /* @__PURE__ */ jsx("path", { d: "M21 11.5a9 9 0 0 1-13.4 7.9L3 21l1.6-4.6A9 9 0 1 1 21 11.5Z" }),
+                        /* @__PURE__ */ jsx("path", { d: "M8 7c-1 0-2 1-1.5 3 1 4 4.5 6.5 7 6.5 1.5 0 2.5-1 2.5-2l-3-1.5-1 1c-2-1-3-2-4-4l1-1Z" })
+                      ]
+                    }
+                  ),
+                  "WhatsApp Us"
+                ]
+              }
+            )
+          ] })
+        ] }),
+        /* @__PURE__ */ jsx("div", { className: "hero-right bgb-sg-form", children: /* @__PURE__ */ jsx(HeroForm, { options: formOptions }) })
+      ] }) }),
+      /* @__PURE__ */ jsx("section", { className: "bgb-sg-trust", children: /* @__PURE__ */ jsx("div", { className: "bgb-sg-trust-grid", children: [
+        [
+          "M12 2l9 4v6c0 5-5 9-9 10-4-1-9-5-9-10V6z M8 12l3 3 5-6",
+          "Free Purity Testing",
+          "On German Karat Meter"
+        ],
+        [
+          "M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z",
+          "Fair & Transparent Pricing",
+          "Based on today's market rate"
+        ],
+        [
+          "M3 6h16a2 2 0 0 1 2 2v12H3a2 2 0 0 1-2-2V6l15-4v4 M21 10h-6v6h6 M17 13h1",
+          "Instant Payment",
+          "Cash, Cheque or Bank Transfer"
+        ],
+        [
+          "M2 10l5-5 5 3 5-3 5 5-5 7-5 3-5-3z M8 12l4-4 M12 14l4 4",
+          "No Obligation to Sell",
+          "Get a free valuation first"
+        ]
+      ].map(([path, title, sub], i) => /* @__PURE__ */ jsxs("div", { className: "bgb-sg-trust-item", children: [
+        /* @__PURE__ */ jsx(
+          "svg",
+          {
+            width: "43",
+            height: "43",
+            viewBox: "0 0 24 24",
+            fill: "none",
+            stroke: "currentColor",
+            strokeWidth: "1.5",
+            strokeLinecap: "round",
+            strokeLinejoin: "round",
+            "aria-hidden": "true",
+            children: /* @__PURE__ */ jsx("path", { d: path })
+          }
+        ),
+        /* @__PURE__ */ jsxs("div", { children: [
+          /* @__PURE__ */ jsx("strong", { children: title }),
+          /* @__PURE__ */ jsx("small", { children: sub })
+        ] })
+      ] }, i)) }) })
+    ] });
+  }
   return /* @__PURE__ */ jsxs(Fragment, { children: [
     /* @__PURE__ */ jsx("section", { className: "hero", id: "hero", children: /* @__PURE__ */ jsxs("div", { className: "hero-inner", children: [
       /* @__PURE__ */ jsxs("div", { className: "hero-left", children: [
         /* @__PURE__ */ jsx("div", { className: "hero-tag", children: "📍 South Extension, New Delhi" }),
-        /* @__PURE__ */ jsx("h1", { className: "hero-title", style: { fontSize: "42px", lineHeight: "1.15" }, children: h1 }),
+        /* @__PURE__ */ jsx(
+          "h1",
+          {
+            className: "hero-title",
+            style: { fontSize: "42px", lineHeight: "1.15" },
+            children: h1
+          }
+        ),
         /* @__PURE__ */ jsx("p", { className: "hero-subtitle", children: intro }),
         /* @__PURE__ */ jsx("ul", { className: "hero-bullets", children: bullets.slice(0, 3).map((b, i) => /* @__PURE__ */ jsx("li", { children: b }, i)) }),
         /* @__PURE__ */ jsxs("div", { className: "hero-btns", children: [
@@ -711,7 +1857,16 @@ function ServiceHero({ h1, intro, bullets, formOptions }) {
             "📞 Call ",
             PHONE_D
           ] }),
-          /* @__PURE__ */ jsx("a", { className: "btn-outline", href: WA, target: "_blank", rel: "noreferrer", children: "💬 WhatsApp Us" })
+          /* @__PURE__ */ jsx(
+            "a",
+            {
+              className: "btn-outline",
+              href: WA,
+              target: "_blank",
+              rel: "noreferrer",
+              children: "💬 WhatsApp Us"
+            }
+          )
         ] })
       ] }),
       /* @__PURE__ */ jsx("div", { className: "hero-right", children: /* @__PURE__ */ jsx(HeroForm, { options: formOptions }) })
@@ -759,7 +1914,7 @@ function GoldCalculator() {
         )
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "calc-field", children: [
-        /* @__PURE__ */ jsx("label", { htmlFor: "calc-nongold", children: "Non-gold component weight (grams)" }),
+        /* @__PURE__ */ jsx("label", { htmlFor: "calc-nongold", children: "Non-gold component weight — stones, enamel etc. (grams)" }),
         /* @__PURE__ */ jsx(
           "input",
           {
@@ -768,7 +1923,7 @@ function GoldCalculator() {
             min: "0",
             step: "0.01",
             inputMode: "decimal",
-            placeholder: "Stones, enamel etc. — e.g. 1.5",
+            placeholder: "e.g. 1.5",
             value: nonGold,
             onChange: (e) => setNonGold(e.target.value)
           }
@@ -792,7 +1947,7 @@ function GoldCalculator() {
         )) })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "calc-field", children: [
-        /* @__PURE__ */ jsx("label", { htmlFor: "calc-custom", children: "Custom purity % (optional override)" }),
+        /* @__PURE__ */ jsx("label", { htmlFor: "calc-custom", children: "Custom purity % (optional — overrides buttons above)" }),
         /* @__PURE__ */ jsx(
           "input",
           {
@@ -802,14 +1957,14 @@ function GoldCalculator() {
             max: "100",
             step: "0.1",
             inputMode: "decimal",
-            placeholder: "e.g. 91.6",
+            placeholder: "e.g. 87.5",
             value: custom,
             onChange: (e) => setCustom(e.target.value)
           }
         )
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "calc-field", children: [
-        /* @__PURE__ */ jsx("label", { htmlFor: "calc-rate", children: "Pure-gold (24K) buying rate per gram (₹)" }),
+        /* @__PURE__ */ jsx("label", { htmlFor: "calc-rate", children: "Pure-gold (24K) buying rate per gram (₹) — enter today's rate" }),
         /* @__PURE__ */ jsx(
           "input",
           {
@@ -826,7 +1981,7 @@ function GoldCalculator() {
         /* @__PURE__ */ jsx("div", { className: "hint", children: "Rates change daily — call or WhatsApp us for today's buying rate, then type it here." })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "calc-field", children: [
-        /* @__PURE__ */ jsx("label", { htmlFor: "calc-deduct", children: "Disclosed deductions (₹, optional)" }),
+        /* @__PURE__ */ jsx("label", { htmlFor: "calc-deduct", children: "Disclosed deductions, if any (₹, optional)" }),
         /* @__PURE__ */ jsx(
           "input",
           {
@@ -858,11 +2013,11 @@ function GoldCalculator() {
         /* @__PURE__ */ jsx("span", { children: valid ? inr(metalValue) : dash })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "bd-row", children: [
-        /* @__PURE__ */ jsx("span", { children: "Less: disclosed deductions" }),
+        /* @__PURE__ */ jsx("span", { children: "Less: deductions" }),
         /* @__PURE__ */ jsx("span", { children: valid ? inr(d) : dash })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "bd-total", children: [
-        /* @__PURE__ */ jsx("span", { children: "Estimated Net Value" }),
+        /* @__PURE__ */ jsx("span", { children: "Estimated net value" }),
         /* @__PURE__ */ jsx("span", { children: valid ? inr(netValue) : dash })
       ] }),
       /* @__PURE__ */ jsx("p", { className: "calc-disclaimer", children: "This is an indicative estimate only. The final offer depends on professional purity testing, actual weight, applicable buying rate and disclosed deductions." }),
@@ -886,135 +2041,398 @@ function ValuationForm() {
     ] }),
     /* @__PURE__ */ jsxs("form", { className: "hero-form", id: "valuation-form", onSubmit, children: [
       /* @__PURE__ */ jsxs("div", { className: "form-2col", children: [
-        /* @__PURE__ */ jsx("input", { type: "text", name: "name", placeholder: "Full Name", required: true }),
-        /* @__PURE__ */ jsx("input", { type: "tel", name: "phone", placeholder: "Mobile Number (10-digit)", required: true, pattern: "[0-9]{10}", maxLength: "10" })
+        /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+          "Full name *",
+          /* @__PURE__ */ jsx("input", { type: "text", name: "name", placeholder: "Your full name", required: true })
+        ] }),
+        /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+          "Mobile number (10-digit) *",
+          /* @__PURE__ */ jsx("input", { type: "tel", name: "phone", placeholder: "10-digit mobile number", required: true, pattern: "[0-9]{10}", maxLength: "10" })
+        ] })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "form-2col", children: [
-        /* @__PURE__ */ jsxs("select", { name: "item", required: true, defaultValue: "", children: [
-          /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "Item type" }),
-          /* @__PURE__ */ jsx("option", { children: "Gold Jewellery" }),
-          /* @__PURE__ */ jsx("option", { children: "Silver Items" }),
-          /* @__PURE__ */ jsx("option", { children: "Diamond Jewellery" }),
-          /* @__PURE__ */ jsx("option", { children: "Gold / Silver Coins" }),
-          /* @__PURE__ */ jsx("option", { children: "Pledged Gold Release" }),
-          /* @__PURE__ */ jsx("option", { children: "Other" })
+        /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+          "Item type *",
+          /* @__PURE__ */ jsxs("select", { name: "item", required: true, defaultValue: "", children: [
+            /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "Select item type" }),
+            /* @__PURE__ */ jsx("option", { children: "Gold Jewellery" }),
+            /* @__PURE__ */ jsx("option", { children: "Silver Items" }),
+            /* @__PURE__ */ jsx("option", { children: "Diamond Jewellery" }),
+            /* @__PURE__ */ jsx("option", { children: "Gold / Silver Coins" }),
+            /* @__PURE__ */ jsx("option", { children: "Pledged Gold Release" }),
+            /* @__PURE__ */ jsx("option", { children: "Other" })
+          ] })
         ] }),
-        /* @__PURE__ */ jsx("input", { type: "number", name: "weight", min: "0", step: "0.01", inputMode: "decimal", placeholder: "Approximate weight (grams, optional)" })
+        /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+          "Approx weight (grams, optional)",
+          /* @__PURE__ */ jsx("input", { type: "number", name: "weight", min: "0", step: "0.01", inputMode: "decimal", placeholder: "e.g. 20" })
+        ] })
       ] }),
-      /* @__PURE__ */ jsxs("select", { name: "contactMethod", defaultValue: "Phone Call", "aria-label": "Preferred contact method", children: [
-        /* @__PURE__ */ jsx("option", { children: "Phone Call" }),
-        /* @__PURE__ */ jsx("option", { children: "WhatsApp" }),
-        /* @__PURE__ */ jsx("option", { children: "Email" })
+      /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+        "Preferred contact method *",
+        /* @__PURE__ */ jsxs("select", { name: "contactMethod", defaultValue: "Phone Call", required: true, children: [
+          /* @__PURE__ */ jsx("option", { children: "Phone Call" }),
+          /* @__PURE__ */ jsx("option", { children: "WhatsApp" }),
+          /* @__PURE__ */ jsx("option", { children: "Email" })
+        ] })
       ] }),
-      /* @__PURE__ */ jsx("textarea", { name: "message", placeholder: "Message (optional)", rows: "3" }),
+      /* @__PURE__ */ jsxs("label", { className: "vf-label", children: [
+        "Message (optional)",
+        /* @__PURE__ */ jsx("textarea", { name: "message", placeholder: "Anything we should know?", rows: "3" })
+      ] }),
       /* @__PURE__ */ jsxs("label", { className: "consent-row", children: [
         /* @__PURE__ */ jsx("input", { type: "checkbox", name: "consent", required: true }),
-        /* @__PURE__ */ jsx("span", { children: "I agree to be contacted by Bharat Gold Buyer about my enquiry by phone, WhatsApp or email." })
+        /* @__PURE__ */ jsx("span", { children: "I agree to be contacted by Bharat Gold Buyer about my enquiry by phone, WhatsApp or email. *" })
       ] }),
       /* @__PURE__ */ jsx("button", { type: "submit", className: "btn-gold", style: { width: "100%" }, children: "Request Free Valuation" }),
       /* @__PURE__ */ jsx("p", { className: "form-note", id: "valuation-form-status", children: /* @__PURE__ */ jsx(EnquiryStatus, { status, defaultText: "No spam — we'll only contact you about your enquiry." }) })
     ] })
   ] });
 }
-const FEATURES6 = [
-  ["🔬", "German Karat Meter Testing"],
-  ["🧮", "Free Gold Valuation"],
-  ["🏷️", "Transparent Pricing"],
-  ["🛡️", "Non-Destructive Testing"],
-  ["📅", "Open All 7 Days"],
-  ["🤝", "No Obligation to Sell"]
-];
-const STATS6 = [
-  ["13", "Areas Served", "Across Delhi — all served from our one South Extension branch"],
-  ["21", "Services", "Cash for gold, silver, diamonds, coins & pledged gold release"],
-  ["7 Days", "Open Every Week", "Mon–Sun, 10 AM–8 PM"],
-  ["3", "Precious Metals We Buy", "Gold · Silver · Diamond"],
-  ["5+", "Years of Experience", "Buying gold, silver & diamonds in Delhi"],
-  ["2000+", "Customers Served", "At our South Extension branch"]
-];
-const BUY6 = [
-  [IMG.gold, "Gold Jewellery", "Rings, chains, bangles, necklaces and earrings — valued by tested purity at the day's rate.", "/sell-gold", "Sell Gold Jewellery →"],
-  [IMG.silver, "Silver Jewellery & Articles", "Silver jewellery, utensils, pooja articles and ornaments, weighed in front of you.", "/sell-silver", "Sell Silver Items →"],
-  [IMG.diamond, "Diamond Jewellery", "Diamond rings, solitaires, earrings and set jewellery, evaluated carefully by trained staff.", "/sell-diamonds", "Sell Diamond Jewellery →"],
-  [IMG.coins, "Gold & Silver Coins", "Bank, investment, temple and commemorative coins and bars, valued by weight and purity.", "/sell-coins", "Sell Coins →"],
-  [IMG.about, "Broken or Damaged Gold", "Broken chains, single earrings, dented bangles — condition does not matter, the metal does.", "/sell-broken-gold", "Sell Broken Gold →"],
-  [IMG.store, "Pledged Gold Release Assistance", "Gold pledged against a loan? We help you settle, release it and keep the difference.", "/release-pledged-gold", "Release Pledged Gold →"]
-];
-const WHY8 = [
-  ["🧮", "Professional Valuation", "Weight, purity and the day's rate — calculated in front of you."],
-  ["🛡️", "Transparent Process", "Testing to pricing, explained clearly before you decide."],
-  ["🔬", "Free Testing", "German Karat Meter purity test — free, always."],
-  ["👨‍💼", "Experienced Staff", "Evaluations by certified, trained professionals."],
-  ["⚡", "Convenient Payment", "Cash, cheque or bank transfer — in the same visit, once you accept."],
-  ["📍", "Physical Store in South Delhi", "A fixed branch at Wazir Nagar, South Extension — walk in any day."],
-  ["🤝", "Customer-Friendly Service", "No pressure, no hurry — decide at your own pace."],
-  ["↩️", "No Obligation", "Don't like the offer? Take your items back, free of charge."]
-];
-const GALLERY6 = [
-  [IMG.hero, "Gold jewellery and cash — what we buy at Bharat Gold Buyer"],
-  [IMG.gold, "Gold jewellery we buy — necklaces, bangles and earrings"],
-  [IMG.silver, "Silver items we buy — utensils, bangles and articles"],
-  [IMG.diamond, "Diamond jewellery we buy — rings and solitaires"],
-  [IMG.coins, "Gold and silver coins we buy"],
-  [IMG.testing, "German Karat Meter purity testing at our counter"]
-];
-function HomePage() {
-  const latestBlogs = [...BLOGS].sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 4);
-  return /* @__PURE__ */ jsxs(Fragment, { children: [
-    /* @__PURE__ */ jsx("section", { className: "hero", id: "hero", children: /* @__PURE__ */ jsxs("div", { className: "hero-inner", children: [
-      /* @__PURE__ */ jsxs("div", { className: "hero-left", children: [
-        /* @__PURE__ */ jsx("div", { className: "hero-tag", children: "Trusted Gold Buyer in Delhi" }),
-        /* @__PURE__ */ jsxs("h1", { className: "hero-title", children: [
-          "Cash Against ",
-          /* @__PURE__ */ jsx("span", { className: "gold", children: "Gold" }),
-          ", ",
-          /* @__PURE__ */ jsx("span", { className: "gold", children: "Silver" }),
-          " & ",
-          /* @__PURE__ */ jsx("span", { className: "gold", children: "Diamonds" }),
-          " in Delhi"
+function QuoteFormCard({ idSuffix = "" }) {
+  const [status, setStatus] = useState(null);
+  const onSubmit = makeSubmitHandler((f) => f.item.value, setStatus);
+  return /* @__PURE__ */ jsxs("div", { className: "banner-quote-card", children: [
+    /* @__PURE__ */ jsx("h2", { children: "Get a Free Quote" }),
+    /* @__PURE__ */ jsxs("form", { onSubmit, id: `banner-quote-form${idSuffix}`, children: [
+      /* @__PURE__ */ jsxs("label", { children: [
+        "Full Name",
+        /* @__PURE__ */ jsx("input", { type: "text", name: "name", placeholder: "Enter your full name", autoComplete: "name", required: true })
+      ] }),
+      /* @__PURE__ */ jsxs("label", { children: [
+        "Mobile Number",
+        /* @__PURE__ */ jsx(
+          "input",
+          {
+            type: "tel",
+            name: "phone",
+            placeholder: "Enter your mobile number",
+            autoComplete: "tel-national",
+            inputMode: "numeric",
+            pattern: "[0-9]{10}",
+            maxLength: "10",
+            required: true
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsxs("label", { children: [
+        "Select Service",
+        /* @__PURE__ */ jsxs("select", { name: "item", required: true, defaultValue: "", children: [
+          /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "Select a service" }),
+          /* @__PURE__ */ jsx("option", { children: "Gold Jewellery" }),
+          /* @__PURE__ */ jsx("option", { children: "Silver Items" }),
+          /* @__PURE__ */ jsx("option", { children: "Diamond Jewellery" }),
+          /* @__PURE__ */ jsx("option", { children: "Gold / Silver Coins" }),
+          /* @__PURE__ */ jsx("option", { children: "Pledged Gold Release" }),
+          /* @__PURE__ */ jsx("option", { children: "Other" })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsx("button", { type: "submit", children: "Get Free Quote" }),
+      /* @__PURE__ */ jsx("p", { className: "banner-quote-note", children: /* @__PURE__ */ jsx(EnquiryStatus, { status, defaultText: "No spam — we'll only call about your enquiry." }) })
+    ] })
+  ] });
+}
+function HomeBanner() {
+  return /* @__PURE__ */ jsxs("section", { className: "coded-hero", id: "hero", children: [
+    /* @__PURE__ */ jsxs("div", { className: "coded-hero-main", children: [
+      /* @__PURE__ */ jsx(
+        "img",
+        {
+          className: "coded-hero-photo",
+          src: "/images/coded-hero-jewellery.webp",
+          width: "475",
+          height: "812",
+          fetchpriority: "high",
+          alt: "Gold necklace, bangles, silver items and diamond jewellery on maroon velvet"
+        }
+      ),
+      /* @__PURE__ */ jsx("div", { className: "coded-hero-shade", "aria-hidden": "true" }),
+      /* @__PURE__ */ jsxs("div", { className: "coded-wrap coded-hero-grid", children: [
+        /* @__PURE__ */ jsxs("div", { className: "coded-hero-copy", children: [
+          /* @__PURE__ */ jsxs("h1", { children: [
+            "Cash Against ",
+            /* @__PURE__ */ jsx("em", { children: "Gold, Silver & Diamonds" }),
+            " in Delhi"
+          ] }),
+          /* @__PURE__ */ jsx("p", { children: "Sell your old jewellery, unwanted ornaments and precious metals with professional purity testing, transparent valuation and instant payment options." }),
+          /* @__PURE__ */ jsxs("div", { className: "coded-hero-actions", children: [
+            /* @__PURE__ */ jsx("a", { className: "coded-btn", href: "#enquire", children: "Get Free Valuation" }),
+            /* @__PURE__ */ jsx("a", { className: "coded-btn coded-hero-wa", href: WA, target: "_blank", rel: "noreferrer", children: "WhatsApp Us" })
+          ] }),
+          /* @__PURE__ */ jsxs("p", { className: "coded-hero-call", children: [
+            "Call Now: ",
+            /* @__PURE__ */ jsx("a", { href: `tel:${PHONE}`, children: PHONE_D })
+          ] })
         ] }),
-        /* @__PURE__ */ jsx("p", { className: "hero-subtitle", children: "Get a fair value for your gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and instant payment at our South Extension branch. Sona Lao, Paise Pao." }),
-        /* @__PURE__ */ jsxs("div", { className: "hero-btns", children: [
-          /* @__PURE__ */ jsx("a", { className: "btn-gold", href: "#enquire", children: "Get Free Valuation" }),
-          /* @__PURE__ */ jsx("a", { className: "btn-outline", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "📍 Locate Our Branch" }),
-          /* @__PURE__ */ jsx("a", { className: "btn-ghost", href: `tel:${PHONE}`, children: "📞 Call Now" })
+        /* @__PURE__ */ jsx("div", { className: "coded-hero-form", children: /* @__PURE__ */ jsx(QuoteFormCard, {}) })
+      ] })
+    ] }),
+    /* @__PURE__ */ jsx("div", { className: "coded-hero-strip", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap coded-hero-strip-grid", children: [
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "🛡" }),
+        "Free Purity Testing"
+      ] }),
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "⚖" }),
+        "Transparent Valuation"
+      ] }),
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "⚡" }),
+        "Instant Payment Options"
+      ] }),
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "📅" }),
+        "Open All 7 Days"
+      ] })
+    ] }) })
+  ] });
+}
+function BannerCalculator() {
+  const [weight, setWeight] = useState("");
+  const [karat, setKarat] = useState("");
+  const [rate, setRate] = useState("");
+  const [result, setResult] = useState(null);
+  const calculate = (e) => {
+    e.preventDefault();
+    const w = parseFloat(weight) || 0;
+    const k = parseFloat(karat) || 0;
+    const r = parseFloat(rate) || 0;
+    setResult(w > 0 && k > 0 && r > 0 ? w * (k / 24) * r : 0);
+  };
+  return /* @__PURE__ */ jsxs("div", { className: "banner-calc-card", children: [
+    /* @__PURE__ */ jsx("h3", { children: "Gold Value Calculator" }),
+    /* @__PURE__ */ jsx("p", { className: "banner-calc-sub", children: "Estimate your gold's metal value" }),
+    /* @__PURE__ */ jsxs("form", { onSubmit: calculate, children: [
+      /* @__PURE__ */ jsxs("label", { children: [
+        "Net Gold Weight (grams)",
+        /* @__PURE__ */ jsx(
+          "input",
+          {
+            type: "number",
+            name: "weight",
+            min: "0",
+            step: "0.01",
+            inputMode: "decimal",
+            placeholder: "Enter weight",
+            value: weight,
+            onChange: (e) => setWeight(e.target.value),
+            required: true
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsxs("label", { children: [
+        "Gold Purity",
+        /* @__PURE__ */ jsxs("select", { name: "karat", value: karat, onChange: (e) => setKarat(e.target.value), required: true, children: [
+          /* @__PURE__ */ jsx("option", { value: "", disabled: true, children: "Select karat" }),
+          /* @__PURE__ */ jsx("option", { value: "24", children: "24K" }),
+          /* @__PURE__ */ jsx("option", { value: "22", children: "22K" }),
+          /* @__PURE__ */ jsx("option", { value: "20", children: "20K" }),
+          /* @__PURE__ */ jsx("option", { value: "18", children: "18K" }),
+          /* @__PURE__ */ jsx("option", { value: "14", children: "14K" })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs("label", { children: [
+        "24K Gold Rate (₹/gram)",
+        /* @__PURE__ */ jsx(
+          "input",
+          {
+            type: "number",
+            name: "rate",
+            min: "0",
+            step: "0.01",
+            inputMode: "decimal",
+            placeholder: "Enter rate",
+            value: rate,
+            onChange: (e) => setRate(e.target.value),
+            required: true
+          }
+        )
+      ] }),
+      /* @__PURE__ */ jsx("button", { type: "submit", children: "Calculate Estimated Value" })
+    ] }),
+    /* @__PURE__ */ jsxs("div", { className: "banner-calc-result", "aria-live": "polite", children: [
+      /* @__PURE__ */ jsx("span", { children: "Estimated Gold Value" }),
+      /* @__PURE__ */ jsx("strong", { children: result === null ? "—" : "₹" + Math.round(result).toLocaleString("en-IN") })
+    ] }),
+    /* @__PURE__ */ jsx("p", { className: "banner-calc-note", children: "Indicative estimate only. Final offer depends on professional testing and valuation." })
+  ] });
+}
+const GOLD_TYPES = [
+  ["coded-card1", "Old gold jewellery set with necklace and rings", "Old Gold Jewellery", "Necklaces, bangles, rings and chains you no longer wear."],
+  ["coded-card2", "Broken gold chain and earring", "Broken & Damaged Gold", "Damaged ornaments can still retain their gold value."],
+  ["coded-card3", "Gold coins and gold bars", "Gold Coins & Bars", "Investment gold evaluated for its weight and purity."],
+  ["coded-card4", "Inherited antique gold bangles in a box", "Inherited & Antique Gold", "Traditional family jewellery, evaluated with care."],
+  ["coded-card5", "Non-hallmarked gold bangle and ring with magnifier", "Non-Hallmarked Gold", "Old gold can be tested even without a hallmark."],
+  ["coded-card6", "Gold jewellery without a bill", "Gold Without a Bill", "Evaluation subject to identity and ownership verification."]
+];
+const STEPS = [
+  ["01", "coded-step1", "Customer visiting Bharat Gold Buyer branch", "Visit Our Branch", "Bring your old gold jewellery and valid identification to our South Extension branch."],
+  ["02", "coded-step2", "Gold testing and valuation on a certified scale", "Testing & Valuation", "We assess purity and net weight, then explain the offer based on prevailing market rates."],
+  ["03", "coded-step3", "Customer receiving payment after selling gold", "Receive Your Payment", "Accept the offer, complete the required verification and receive your payment."]
+];
+function CashGoldSections() {
+  return /* @__PURE__ */ jsxs("div", { className: "coded-sections", children: [
+    /* @__PURE__ */ jsx("section", { className: "coded-sec coded-cream", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap coded-split", children: [
+      /* @__PURE__ */ jsx("figure", { className: "coded-photo", children: /* @__PURE__ */ jsx("img", { src: "/images/coded-s1.webp", width: "650", height: "730", loading: "lazy", alt: "Gold expert examining a gold bangle with a loupe" }) }),
+      /* @__PURE__ */ jsxs("div", { className: "coded-copy", children: [
+        /* @__PURE__ */ jsxs("h2", { children: [
+          "Turn Your ",
+          /* @__PURE__ */ jsx("em", { children: "Old Gold" }),
+          " into Money with Confidence"
         ] }),
-        /* @__PURE__ */ jsxs("div", { className: "hero-checks", children: [
-          /* @__PURE__ */ jsxs("span", { children: [
-            /* @__PURE__ */ jsx("i", { children: "✓" }),
-            " Free Purity Testing"
+        /* @__PURE__ */ jsx("p", { children: "Have gold jewellery you no longer wear? At Bharat Gold Buyer, we help you understand the actual value of your old, unused or broken gold before you decide to sell." }),
+        /* @__PURE__ */ jsx("p", { children: "Visit our South Extension branch for professional purity testing and a transparent valuation based on tested purity, net gold weight and prevailing market rates. Accept the offer only if you are satisfied." }),
+        /* @__PURE__ */ jsxs("ul", { className: "coded-checks", children: [
+          /* @__PURE__ */ jsx("li", { children: "Free Valuation" }),
+          /* @__PURE__ */ jsx("li", { children: "No Obligation to Sell" })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "coded-actions", children: [
+          /* @__PURE__ */ jsx("a", { className: "coded-btn", href: "/contact", children: "Get Free Gold Valuation" }),
+          /* @__PURE__ */ jsx("a", { className: "coded-link", href: "/process", children: "Learn How It Works" })
+        ] })
+      ] })
+    ] }) }),
+    /* @__PURE__ */ jsx("section", { className: "coded-sec coded-cream coded-types", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap", children: [
+      /* @__PURE__ */ jsxs("h2", { className: "coded-center", children: [
+        "What Types of ",
+        /* @__PURE__ */ jsx("em", { children: "Gold" }),
+        " Do We Buy?"
+      ] }),
+      /* @__PURE__ */ jsx("p", { className: "coded-sub coded-center", children: "From old family jewellery to broken ornaments and investment gold, we evaluate your items based on their actual gold content." }),
+      /* @__PURE__ */ jsx("div", { className: "coded-grid3", children: GOLD_TYPES.map(([img, alt, title, text]) => /* @__PURE__ */ jsxs("article", { className: "coded-card", children: [
+        /* @__PURE__ */ jsx("img", { src: `/images/${img}.webp`, width: "490", height: "210", loading: "lazy", alt }),
+        /* @__PURE__ */ jsxs("div", { children: [
+          /* @__PURE__ */ jsx("h3", { children: title }),
+          /* @__PURE__ */ jsx("p", { children: text })
+        ] })
+      ] }, title)) })
+    ] }) }),
+    /* @__PURE__ */ jsx("section", { className: "coded-sec coded-maroon", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap coded-split coded-value", children: [
+      /* @__PURE__ */ jsxs("div", { className: "coded-copy coded-light", children: [
+        /* @__PURE__ */ jsxs("h2", { children: [
+          "How Do We Determine the ",
+          /* @__PURE__ */ jsx("em", { children: "Value of Your Gold?" })
+        ] }),
+        /* @__PURE__ */ jsx("p", { children: "Your gold is valued according to its actual purity, net weight and the prevailing market rate. We explain the calculation before you decide to sell." }),
+        /* @__PURE__ */ jsxs("div", { className: "coded-points", children: [
+          /* @__PURE__ */ jsxs("div", { children: [
+            /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "◆" }),
+            /* @__PURE__ */ jsxs("div", { children: [
+              /* @__PURE__ */ jsx("h3", { children: "Gold Purity" }),
+              /* @__PURE__ */ jsx("p", { children: "Professional testing establishes the gold content." })
+            ] })
           ] }),
-          /* @__PURE__ */ jsxs("span", { children: [
-            /* @__PURE__ */ jsx("i", { children: "✓" }),
-            " Transparent Valuation"
+          /* @__PURE__ */ jsxs("div", { children: [
+            /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "⚖" }),
+            /* @__PURE__ */ jsxs("div", { children: [
+              /* @__PURE__ */ jsx("h3", { children: "Net Gold Weight" }),
+              /* @__PURE__ */ jsx("p", { children: "Stones and other non-gold components are considered separately." })
+            ] })
           ] }),
-          /* @__PURE__ */ jsxs("span", { children: [
-            /* @__PURE__ */ jsx("i", { children: "✓" }),
-            " Convenient Payment"
-          ] }),
-          /* @__PURE__ */ jsxs("span", { children: [
-            /* @__PURE__ */ jsx("i", { children: "✓" }),
-            " No Obligation to Sell"
+          /* @__PURE__ */ jsxs("div", { children: [
+            /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "↗" }),
+            /* @__PURE__ */ jsxs("div", { children: [
+              /* @__PURE__ */ jsx("h3", { children: "Current Gold Rate" }),
+              /* @__PURE__ */ jsx("p", { children: "Valuation reflects the applicable market rate." })
+            ] })
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ jsx("div", { className: "hero-right", children: /* @__PURE__ */ jsx("div", { className: "hero-arch", children: /* @__PURE__ */ jsx("img", { src: IMG.hero, alt: "Cash paid over gold bars and jewellery — sell gold, silver and diamonds at Bharat Gold Buyer, South Extension, Delhi", width: "600", height: "700", fetchpriority: "high" }) }) })
+      /* @__PURE__ */ jsx(BannerCalculator, {})
     ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec", style: { paddingTop: "44px", paddingBottom: "10px" }, children: /* @__PURE__ */ jsx("div", { className: "ctr", children: /* @__PURE__ */ jsx("div", { className: "feat-strip", children: FEATURES6.map(([icon, t], i) => /* @__PURE__ */ jsxs("div", { className: "feat-card", children: [
-      /* @__PURE__ */ jsx("div", { className: "feat-icon", children: icon }),
-      /* @__PURE__ */ jsx("div", { className: "feat-title", children: t })
-    ] }, i)) }) }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec", style: { paddingTop: "26px", paddingBottom: "54px" }, children: /* @__PURE__ */ jsx("div", { className: "ctr", children: /* @__PURE__ */ jsx("div", { className: "stats-grid", children: STATS6.map(([num, lbl, sub], i) => /* @__PURE__ */ jsxs("div", { className: "stat-card", children: [
+    /* @__PURE__ */ jsx("section", { className: "coded-sec coded-cream", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap coded-split", children: [
+      /* @__PURE__ */ jsxs("div", { className: "coded-copy", children: [
+        /* @__PURE__ */ jsxs("h2", { children: [
+          "Advanced ",
+          /* @__PURE__ */ jsx("em", { children: "Gold Purity Testing" }),
+          " with German Karat Meter"
+        ] }),
+        /* @__PURE__ */ jsx("p", { children: "Understanding the purity of your jewellery is an important part of getting its correct valuation. At Bharat Gold Buyer, we use a professional Karat Meter to assess the gold content of your ornaments." }),
+        /* @__PURE__ */ jsx("p", { children: "You can observe the testing process and understand the results before accepting an offer. We evaluate old, broken and non-hallmarked gold jewellery with no obligation to sell." }),
+        /* @__PURE__ */ jsxs("ul", { className: "coded-iconlist", children: [
+          /* @__PURE__ */ jsxs("li", { children: [
+            /* @__PURE__ */ jsx("span", { children: "◎" }),
+            "Professional Purity Testing"
+          ] }),
+          /* @__PURE__ */ jsxs("li", { children: [
+            /* @__PURE__ */ jsx("span", { children: "👥" }),
+            "Evaluation in Your Presence"
+          ] }),
+          /* @__PURE__ */ jsxs("li", { children: [
+            /* @__PURE__ */ jsx("span", { children: "🏷" }),
+            "Free Gold Valuation"
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "coded-actions", children: [
+          /* @__PURE__ */ jsx("a", { className: "coded-btn", href: "/contact", children: "Get Your Gold Tested" }),
+          /* @__PURE__ */ jsx("a", { className: "coded-link", href: "/gold-purity-testing", children: "Learn About Gold Purity Testing" })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs("figure", { className: "coded-photo", children: [
+        /* @__PURE__ */ jsx("img", { src: "/images/coded-s4.webp", width: "764", height: "754", loading: "lazy", alt: "Gold purity testing with a Karat Meter machine" }),
+        /* @__PURE__ */ jsx("figcaption", { children: "Illustrative testing equipment" })
+      ] })
+    ] }) }),
+    /* @__PURE__ */ jsx("section", { className: "coded-sec coded-cream coded-steps-sec", children: /* @__PURE__ */ jsxs("div", { className: "coded-wrap", children: [
+      /* @__PURE__ */ jsxs("h2", { className: "coded-center", children: [
+        "Sell Your Gold in ",
+        /* @__PURE__ */ jsx("em", { children: "3 Simple Steps" })
+      ] }),
+      /* @__PURE__ */ jsx("p", { className: "coded-sub coded-center", children: "From your first visit to receiving payment, we keep every step clear and convenient." }),
+      /* @__PURE__ */ jsx("div", { className: "coded-grid3 coded-steps", children: STEPS.map(([num, img, alt, title, text]) => /* @__PURE__ */ jsxs("article", { className: "coded-step", children: [
+        /* @__PURE__ */ jsx("div", { className: "coded-step-num", children: num }),
+        /* @__PURE__ */ jsx("img", { src: `/images/${img}.webp`, width: "500", height: "332", loading: "lazy", alt }),
+        /* @__PURE__ */ jsx("h3", { children: title }),
+        /* @__PURE__ */ jsx("p", { children: text })
+      ] }, num)) }),
+      /* @__PURE__ */ jsxs("div", { className: "coded-actions coded-center-actions", children: [
+        /* @__PURE__ */ jsx("a", { className: "coded-btn", href: "/contact", children: "Get Free Gold Valuation" }),
+        /* @__PURE__ */ jsx("a", { className: "coded-btn coded-btn-wa", href: WA, target: "_blank", rel: "noreferrer", children: "WhatsApp Us" })
+      ] })
+    ] }) })
+  ] });
+}
+const STATS6 = [
+  ["13", "Areas Served", "Across Delhi — all served from our one South Extension branch"],
+  ["21", "Services", "Cash for gold, silver, diamonds, coins & pledged gold release"],
+  ["7 Days", "Open Every Week", "Monday to Sunday, 10:00 AM – 8:00 PM"],
+  ["3", "Precious Metals We Buy", "Gold · Silver · Diamond"],
+  ["5+", "Years of Experience", "Buying gold, silver & diamonds in Delhi"],
+  ["2000+", "Customers Served", "Customers served at our South Extension branch"]
+];
+const BUY6 = [
+  ["/images/297d15a0-0e19-4801-b4f1-60b2850275d6.png", "Gold Jewellery", "Necklaces, bangles, rings, chains, earrings and sets — in any condition, old or new.", "/cash-for-gold", "Cash for Gold →"],
+  ["/images/909d9e17-4541-4350-aee6-dadd28c52af8.png", "Silver Jewellery & Articles", "Silver jewellery, utensils, pooja articles and other silver items, valued by weight and purity.", "/sell-silver", "Cash for Silver →"],
+  ["/images/3c857576-b671-4619-ad4b-8f4a76ae80d1.png", "Diamond Jewellery", "Diamond rings, solitaires, pendants and sets. Diamonds are assessed alongside the gold or platinum setting.", "/sell-diamonds", "Cash for Diamond →"],
+  ["/images/c1d59df7-f6af-40d8-9f41-4b0c2c1ef104.png", "Gold & Silver Coins", "Bank, investment, temple and commemorative coins and bars, valued by weight and purity.", "/sell-coins", "Sell Gold & Silver Coins →"],
+  ["/images/1baf1028-c8b2-4e8b-b233-7f26f2de6eb4.png", "Broken or Damaged Gold", "Broken chains, single earrings, dented bangles — condition does not matter, the metal does.", "/sell-broken-gold", "Sell Broken Gold Jewellery →"],
+  ["/images/d557d525-ba12-4de9-a399-3b34e40c69ca.png", "Pledged Gold Release Assistance", "Gold pledged against a loan? We help you settle, release it and keep the difference.", "/release-pledged-gold", "Release Pledged Gold →"]
+];
+const GALLERY4 = [
+  ["/images/297d15a0-0e19-4801-b4f1-60b2850275d6.png", "Gold Jewellery — Illustrative"],
+  ["/images/909d9e17-4541-4350-aee6-dadd28c52af8.png", "Silver Articles — Illustrative"],
+  ["/images/3c857576-b671-4619-ad4b-8f4a76ae80d1.png", "Diamond Jewellery — Illustrative"],
+  ["/images/c1d59df7-f6af-40d8-9f41-4b0c2c1ef104.png", "Coins We Buy — Illustrative"]
+];
+const fmtDate = (d) => {
+  const dt = /* @__PURE__ */ new Date(d + "T00:00:00");
+  return dt.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }).toUpperCase();
+};
+function HomePage() {
+  const latestBlogs = [...BLOGS].sort((a, b) => a.date < b.date ? 1 : -1).slice(0, 4);
+  return /* @__PURE__ */ jsxs(Fragment, { children: [
+    /* @__PURE__ */ jsx(HomeBanner, {}),
+    /* @__PURE__ */ jsx("section", { className: "sec", style: { paddingTop: "44px", paddingBottom: "54px" }, children: /* @__PURE__ */ jsx("div", { className: "ctr", children: /* @__PURE__ */ jsx("div", { className: "stats-grid", style: { marginTop: 0 }, children: STATS6.map(([num, lbl, sub], i) => /* @__PURE__ */ jsxs("div", { className: "stat-card", children: [
       /* @__PURE__ */ jsx("div", { className: "stat-num", children: num }),
       /* @__PURE__ */ jsx("div", { className: "stat-lbl", children: lbl }),
       /* @__PURE__ */ jsx("div", { className: "stat-sub", children: sub })
     ] }, i)) }) }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec sec-dark", style: { paddingTop: "54px" }, children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Our Gold Buying Services" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "What We Buy" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto" }, children: "We purchase a wide range of valuable items and offer a fair, transparent price for each." }),
+    /* @__PURE__ */ jsx("section", { className: "sec", style: { paddingTop: "10px" }, children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "What We Buy" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "We Buy Gold, Silver, Diamonds & Coins" }),
       /* @__PURE__ */ jsx("div", { className: "buy-cards cols-3", children: BUY6.map(([img, t, d, u, link], i) => /* @__PURE__ */ jsxs("div", { className: "buy-card stack", children: [
-        /* @__PURE__ */ jsx("div", { className: "bc-media", children: /* @__PURE__ */ jsx(SkeletonImg, { src: img, alt: t + " — Bharat Gold Buyer, Delhi", className: "skel-fill" }) }),
+        /* @__PURE__ */ jsx("div", { className: "bc-media", children: /* @__PURE__ */ jsx("img", { src: img, alt: t + " – Bharat Gold Buyer, Delhi", style: { width: "100%", height: "100%", objectFit: "cover", display: "block" } }) }),
+        "                ",
         /* @__PURE__ */ jsxs("div", { className: "bc-body", children: [
           /* @__PURE__ */ jsx("h3", { children: t }),
           /* @__PURE__ */ jsx("p", { children: d }),
@@ -1023,235 +2441,204 @@ function HomePage() {
       ] }, i)) })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Watch" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Bharat Gold Buyer in Action" }),
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Watch" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Bharat Gold Buyer in Action" }),
+      /* @__PURE__ */ jsx("p", { className: "sec-desc", children: "Two short films on how selling your gold, silver and diamonds works with us — free purity testing, transparent valuation and payment in the same visit." }),
       /* @__PURE__ */ jsxs("div", { className: "watch-grid", children: [
         /* @__PURE__ */ jsxs("div", { className: "film-card", children: [
-          /* @__PURE__ */ jsx("div", { className: "film-media", children: /* @__PURE__ */ jsx("video", { controls: true, preload: "none", poster: IMG.hero, "aria-label": "Sona Lao, Paise Pao — Bharat Gold Buyer promotional film", children: /* @__PURE__ */ jsx("source", { src: "/videos/sona-lao-paise-pao.mp4", type: "video/mp4" }) }) }),
+          /* @__PURE__ */ jsxs("div", { className: "film-media", children: [
+            /* @__PURE__ */ jsx("span", { className: "film-tag", children: "Promo Film · 0:12" }),
+            /* @__PURE__ */ jsx("video", { controls: true, preload: "none", poster: "/images/photo-gold2.webp", "aria-label": "Sona Lao, Paise Pao — Bharat Gold Buyer promotional film", children: /* @__PURE__ */ jsx("source", { src: "/videos/sona-lao-paise-pao.mp4", type: "video/mp4" }) }),
+            /* @__PURE__ */ jsx("div", { className: "film-caption", children: "Sona Lao, Paise Pao — turn unused gold into money" })
+          ] }),
           /* @__PURE__ */ jsxs("div", { className: "film-body", children: [
             /* @__PURE__ */ jsx("h3", { children: "Sona Lao, Paise Pao" }),
-            /* @__PURE__ */ jsx("p", { children: "Turn unused gold lying in the locker into money that works for you — old jewellery, coins and broken pieces, valued transparently at our counter." })
+            /* @__PURE__ */ jsx("p", { children: "Old gold sitting unused? See how Bharat Gold Buyer tests it, values it transparently and pays you — with no obligation to sell." })
           ] })
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "film-card", children: [
           /* @__PURE__ */ jsx("div", { className: "film-media", children: /* @__PURE__ */ jsxs("a", { className: "film-poster", href: "/process", "aria-label": "How selling works — 3 simple steps", children: [
-            /* @__PURE__ */ jsx("img", { src: IMG.testing, alt: "How selling gold works at Bharat Gold Buyer — German Karat Meter testing, valuation and instant payment", loading: "lazy" }),
-            /* @__PURE__ */ jsx("span", { className: "film-tag", children: "3 Steps" }),
-            /* @__PURE__ */ jsx("span", { className: "play-badge", children: "▶" })
+            /* @__PURE__ */ jsx("img", { src: IMG.coins, alt: "How selling gold works at Bharat Gold Buyer — visit, free testing and valuation, payment in the same visit", loading: "lazy" }),
+            /* @__PURE__ */ jsx("span", { className: "film-tag", children: "Promo Film · 0:12" }),
+            /* @__PURE__ */ jsx("span", { className: "play-badge", children: "▶" }),
+            /* @__PURE__ */ jsx("span", { className: "film-caption", children: "Step 1 — Walk in any day, 10 AM–8 PM. No appointment needed" })
           ] }) }),
           /* @__PURE__ */ jsxs("div", { className: "film-body", children: [
             /* @__PURE__ */ jsx("h3", { children: "How Selling Works — 3 Simple Steps" }),
-            /* @__PURE__ */ jsx("p", { children: "Visit our branch, get your gold evaluated on the German Karat Meter in front of you, and receive instant payment when you accept. See the full process →" })
+            /* @__PURE__ */ jsx("p", { children: "Visit, get tested and valued free, then decide. Watch the whole process before you visit our South Extension branch." })
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ jsx("p", { className: "film-note", children: "Promotional films with illustrative imagery — not footage of our branch. Visit us in South Extension to see the real process." })
+      /* @__PURE__ */ jsx("p", { className: "film-note", children: "Promotional films with illustrative jewellery imagery — not footage of our branch or staff. Visit us in South Extension to see the real process." })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec sec-dark", id: "about", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "About Bharat Gold Buyer" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Best Gold, Silver & Diamond Buyer in Delhi NCR" }),
-      /* @__PURE__ */ jsxs("div", { className: "sell-now-wrap", children: [
-        /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsx("div", { className: "img-box", children: /* @__PURE__ */ jsx(SkeletonImg, { className: "skel-fill", src: IMG.about, alt: "Gold bangle and diamond ring — Bharat Gold Buyer, South Extension, Delhi", width: "500", height: "375" }) }),
-          /* @__PURE__ */ jsx("p", { style: { marginTop: "12px", fontSize: "13px", color: "var(--gray)" }, children: "⭐⭐⭐⭐⭐ Rated by customers on Google — visit us and judge the process yourself." })
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "About Us" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "About Bharat Gold Buyer" }),
+      /* @__PURE__ */ jsxs("div", { className: "sell-now-wrap", style: { marginTop: "28px" }, children: [
+        /* @__PURE__ */ jsxs("div", { className: "img-box", children: [
+          /* @__PURE__ */ jsx(SkeletonImg, { className: "skel-fill", src: "/images/571bb39c-0cdd-46ac-823b-3008a68c049d.webp", alt: "Gold valuation using German Karat Meter at Bharat Gold Buyer in South Extension Delhi", width: "500", height: "375" }),
+          "            "
         ] }),
         /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsxs("p", { style: { fontSize: "15px", color: "var(--gray)", lineHeight: "1.8" }, children: [
-            /* @__PURE__ */ jsx("strong", { children: "Sona Lao, Paise Pao — Trusted Gold Buyers Near You." }),
-            " Looking to sell gold for instant cash? Bharat Gold Buyer is a trusted gold, silver and diamond buyer in Delhi NCR, offering fair market value for your gold, silver and diamonds. If you are searching for cash for gold near me, or a reliable place to sell gold in South Delhi, we make the process quick, secure and transparent."
+          /* @__PURE__ */ jsxs("p", { style: { fontSize: "15px", color: "var(--body)", lineHeight: "1.8" }, children: [
+            /* @__PURE__ */ jsx("strong", { children: "Sona Lao, Paise Pao." }),
+            " Bharat Gold Buyer is a trusted gold, silver and diamond buyer at Wazir Nagar, South Extension, Delhi. We help you turn unused jewellery, coins and articles into money — with professional purity testing, a transparent valuation explained in front of you, and convenient payment in the same visit."
           ] }),
-          /* @__PURE__ */ jsx("p", { style: { fontSize: "15px", color: "var(--gray)", lineHeight: "1.8", marginTop: "12px" }, children: "Our single branch at Wazir Nagar, South Extension, provides professional evaluation, instant payouts and complete transparency in every transaction — with no hidden charges. Customers travel to us from across South Delhi and Delhi NCR." }),
-          /* @__PURE__ */ jsxs("ul", { className: "sell-bullets", style: { marginTop: "16px" }, children: [
-            /* @__PURE__ */ jsxs("li", { children: [
-              /* @__PURE__ */ jsx("span", { className: "dot" }),
-              /* @__PURE__ */ jsx("strong", { children: "Fair & Transparent Valuation" }),
-              " — get the right price for your jewellery, calculated in front of you."
+          /* @__PURE__ */ jsxs("ul", { className: "hero-checks about-checks", style: { marginTop: "20px" }, children: [
+            /* @__PURE__ */ jsxs("span", { children: [
+              /* @__PURE__ */ jsx("i", { children: "✓" }),
+              " German Karat Meter (XRF) purity testing — non-destructive"
             ] }),
-            /* @__PURE__ */ jsxs("li", { children: [
-              /* @__PURE__ */ jsx("span", { className: "dot" }),
-              /* @__PURE__ */ jsx("strong", { children: "Certified Testing" }),
-              " — purity checked on a German Karat Meter machine, without damaging your jewellery."
+            /* @__PURE__ */ jsxs("span", { children: [
+              /* @__PURE__ */ jsx("i", { children: "✓" }),
+              " Valuation calculated and explained in front of you"
             ] }),
-            /* @__PURE__ */ jsxs("li", { children: [
-              /* @__PURE__ */ jsx("span", { className: "dot" }),
-              /* @__PURE__ */ jsx("strong", { children: "Instant Payment" }),
-              " — receive cash, cheque or bank transfer in the same visit, once you accept."
+            /* @__PURE__ */ jsxs("span", { children: [
+              /* @__PURE__ */ jsx("i", { children: "✓" }),
+              " Free testing and valuation, with no obligation to sell"
+            ] }),
+            /* @__PURE__ */ jsxs("span", { children: [
+              /* @__PURE__ */ jsx("i", { children: "✓" }),
+              " Convenient payment by cash, cheque or bank transfer"
+            ] }),
+            /* @__PURE__ */ jsxs("span", { children: [
+              /* @__PURE__ */ jsx("i", { children: "✓" }),
+              " A customer-first approach at a real, visitable South Delhi store"
             ] })
           ] }),
-          /* @__PURE__ */ jsxs("div", { style: { marginTop: "26px", display: "flex", gap: "12px", flexWrap: "wrap" }, children: [
-            /* @__PURE__ */ jsx("a", { className: "btn-gold", href: "/about", children: "Learn More About Us" }),
-            /* @__PURE__ */ jsx("a", { className: "btn-outline", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "📍 Find Our Branch" })
-          ] })
+          /* @__PURE__ */ jsx("div", { style: { marginTop: "26px" }, children: /* @__PURE__ */ jsx("a", { className: "btn-outline", href: "/about", children: "Learn More About Us" }) })
         ] })
       ] })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec", id: "calculator", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Gold Value Calculator" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Estimate What Your Gold Is Worth" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto" }, children: "The same maths we use at the counter: net metal weight × purity × the day's buying rate. Try it with your own numbers." }),
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Gold Value Calculator" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Estimate the Value of Your Gold" }),
+      /* @__PURE__ */ jsx("p", { className: "sec-desc", children: "Enter your jewellery's weight, purity and today's pure-gold buying rate (ask us for today's rate) to estimate its value." }),
       /* @__PURE__ */ jsx(GoldCalculator, {})
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec sec-dark", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "How It Works" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "How to Sell Your Gold in 3 Easy Steps" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto" }, children: "A simple, transparent and secure process to get a fair value for your gold, silver or diamonds." }),
-      /* @__PURE__ */ jsx(ProcessSteps, {}),
-      /* @__PURE__ */ jsxs("div", { style: { textAlign: "center", marginTop: "26px", display: "flex", gap: "12px", justifyContent: "center", flexWrap: "wrap" }, children: [
-        /* @__PURE__ */ jsx("a", { className: "btn-gold", href: `tel:${PHONE}`, children: "📞 Call Now" }),
-        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "📍 Get Directions" })
-      ] })
-    ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Purity Testing" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "German Karat Meter vs the Old Touchstone Test" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto" }, children: "Before price comes purity — and the method that produces the purity figure decides what you get paid." }),
-      /* @__PURE__ */ jsxs("table", { className: "compare-table", children: [
-        /* @__PURE__ */ jsx("thead", { children: /* @__PURE__ */ jsxs("tr", { children: [
-          /* @__PURE__ */ jsx("th", {}),
-          /* @__PURE__ */ jsx("th", { children: "German Karat Meter (XRF)" }),
-          /* @__PURE__ */ jsx("th", { children: "Traditional Touchstone" })
-        ] }) }),
-        /* @__PURE__ */ jsxs("tbody", { children: [
-          /* @__PURE__ */ jsxs("tr", { children: [
-            /* @__PURE__ */ jsx("td", { children: "How it works" }),
-            /* @__PURE__ */ jsx("td", { children: "X-ray fluorescence (XRF): the machine analyses the reflected signal and measures the exact metal composition of your item." }),
-            /* @__PURE__ */ jsx("td", { children: "The item is rubbed on a black touchstone to leave a metal streak, acids of known strength are applied, and the reaction is judged by eye." })
-          ] }),
-          /* @__PURE__ */ jsxs("tr", { children: [
-            /* @__PURE__ */ jsx("td", { children: "Effect on jewellery" }),
-            /* @__PURE__ */ jsx("td", { children: "Completely non-destructive — nothing is rubbed, scratched, cut, heated or dissolved. Your jewellery comes off the machine exactly as it went on." }),
-            /* @__PURE__ */ jsx("td", { children: "Physically scratches the piece and uses acid — the item is marked during the test itself." })
-          ] }),
-          /* @__PURE__ */ jsxs("tr", { children: [
-            /* @__PURE__ */ jsx("td", { children: "Reading" }),
-            /* @__PURE__ */ jsx("td", { children: "A measured percentage shown on screen in front of you — for example 22K, 91.6% — which you can see, photograph and compare at another counter." }),
-            /* @__PURE__ */ jsx("td", { children: "An approximate karat, estimated by the tester's eye. It reads only the surface, and two testers can read the same streak differently." })
-          ] }),
-          /* @__PURE__ */ jsxs("tr", { children: [
-            /* @__PURE__ */ jsx("td", { children: "Good to know" }),
-            /* @__PURE__ */ jsx("td", { children: "Because purity is measured and displayed, the rest is simple, checkable maths: pure-gold weight = item weight × measured purity, payout = pure-gold weight × the day's rate." }),
-            /* @__PURE__ */ jsx("td", { children: "When purity is estimated, the estimate protects the buyer — an uncertain piece is priced at the lower figure, and the difference comes out of your payout." })
-          ] })
-        ] })
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Areas We Serve" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "One Branch in South Extension — Serving All of Delhi" }),
+      /* @__PURE__ */ jsxs("p", { className: "sec-desc", style: { maxWidth: "760px" }, children: [
+        "Bharat Gold Buyer has a ",
+        /* @__PURE__ */ jsx("strong", { children: "single physical branch" }),
+        " — in South Extension. The areas below are ",
+        /* @__PURE__ */ jsx("strong", { children: "areas we serve, not separate branches" }),
+        ": customers travel from across Delhi to our one branch for German Karat Meter testing, a transparent valuation and convenient payment."
       ] }),
-      /* @__PURE__ */ jsx("p", { style: { textAlign: "center", marginTop: "22px" }, children: /* @__PURE__ */ jsx("a", { href: "/gold-purity-testing", children: "See how our purity testing works →" }) })
-    ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec sec-dark", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Why Choose Us" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Why Sellers Choose Bharat Gold Buyer" }),
-      /* @__PURE__ */ jsx("div", { className: "why-grid", children: WHY8.map(([icon, t, s], i) => /* @__PURE__ */ jsxs("div", { className: "feat-card", style: { width: "auto", textAlign: "left" }, children: [
-        /* @__PURE__ */ jsx("div", { className: "feat-icon", children: icon }),
-        /* @__PURE__ */ jsx("div", { className: "feat-title", children: t }),
-        /* @__PURE__ */ jsx("div", { className: "feat-sub", children: s })
-      ] }, i)) })
-    ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsx("div", { className: "ctr", children: /* @__PURE__ */ jsxs("div", { className: "rate-band", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Today's Gold Rate" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Contact Us for Today's Buying Rate" }),
-      /* @__PURE__ */ jsx("p", { children: "Gold rates change every day. The rate you see in the news is a market reference rate — it is not a buying rate, and any number printed on a website would be stale within hours. We share today's actual buying rate directly when you call or message us, and your valuation at the counter is calculated with that day's rate, in front of you." }),
-      /* @__PURE__ */ jsxs("div", { className: "cta-btns", children: [
-        /* @__PURE__ */ jsx("a", { className: "btn-gold", href: `tel:${PHONE}`, children: "📞 Call for Today's Rate" }),
-        /* @__PURE__ */ jsx("a", { className: "btn-wa", href: WA, target: "_blank", rel: "noreferrer", children: "💬 WhatsApp Us" }),
-        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: "/gold-rate-today", children: "How the Rate Works →" })
-      ] })
-    ] }) }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec sec-dark", children: /* @__PURE__ */ jsxs("div", { className: "ctr", style: { textAlign: "center" }, children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Customer Reviews" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "See What Our Customers Say" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto 26px" }, children: "Read genuine customer reviews on our Google Business listing — we link you straight to the source rather than copying testimonials here." }),
-      /* @__PURE__ */ jsx("a", { className: "btn-gold", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "⭐ View Reviews on Google" })
+      /* @__PURE__ */ jsx("div", { className: "chip-list", style: { justifyContent: "flex-start", marginTop: "26px" }, children: AREAS.slice(0, 13).map(([u, n]) => /* @__PURE__ */ jsx("a", { className: "chip chip-link", href: "/" + u, children: n }, u)) })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Gallery" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "What We Buy, Up Close" }),
-      /* @__PURE__ */ jsx("div", { className: "gallery-grid", children: GALLERY6.map(([src, cap], i) => /* @__PURE__ */ jsxs("figure", { className: "gallery-item", children: [
-        /* @__PURE__ */ jsx("div", { className: "g-img", children: /* @__PURE__ */ jsx(SkeletonImg, { src, alt: cap + " — Bharat Gold Buyer, South Extension, Delhi", className: "skel-fill" }) }),
-        /* @__PURE__ */ jsxs("figcaption", { children: [
-          cap,
-          " · Illustrative image"
-        ] })
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Gallery" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "A Look at What We Value" }),
+      /* @__PURE__ */ jsx("div", { className: "gallery-grid cols-4", children: GALLERY4.map(([src, cap], i) => /* @__PURE__ */ jsxs("figure", { className: "gallery-item", children: [
+        /* @__PURE__ */ jsx("div", { className: "g-img", children: /* @__PURE__ */ jsx("img", { src, alt: cap + " – Bharat Gold Buyer, South Extension, Delhi", style: { width: "100%", height: "100%", objectFit: "cover", display: "block" } }) }),
+        "                ",
+        /* @__PURE__ */ jsx("figcaption", { children: cap })
       ] }, i)) }),
-      /* @__PURE__ */ jsx("p", { style: { textAlign: "center", marginTop: "22px" }, children: /* @__PURE__ */ jsx("a", { href: "/gallery", children: "View the full gallery →" }) })
+      /* @__PURE__ */ jsxs("div", { style: { marginTop: "28px", display: "flex", gap: "12px", flexWrap: "wrap" }, children: [
+        /* @__PURE__ */ jsx("a", { className: "btn-gold", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "View Reviews on Google" }),
+        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: "/gallery", children: "View the Full Gallery" })
+      ] })
     ] }) }),
-    /* @__PURE__ */ jsx(
-      AreasSection,
-      {
-        title: "One Branch in South Extension — Serving All of Delhi",
-        desc: /* @__PURE__ */ jsxs(Fragment, { children: [
-          "Bharat Gold Buyer has a ",
-          /* @__PURE__ */ jsx("strong", { children: "single physical branch" }),
-          " — in South Extension. The areas below are ",
-          /* @__PURE__ */ jsx("strong", { children: "areas we serve, not separate branches" }),
-          ": customers travel from across Delhi to our one branch for German Karat Meter testing, a transparent valuation and instant payment."
-        ] })
-      }
-    ),
     /* @__PURE__ */ jsx("section", { className: "sec sec-dark", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
       /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Find Our Shop" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Our Branch — Find Us in South Extension, Delhi" }),
-      /* @__PURE__ */ jsxs("div", { className: "location-wrap", children: [
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Bharat Gold Buyer — South Extension" }),
+      /* @__PURE__ */ jsxs("div", { className: "location-wrap", style: { marginTop: "28px" }, children: [
         /* @__PURE__ */ jsxs("div", { className: "loc-info", children: [
-          /* @__PURE__ */ jsx("p", { style: { fontSize: "15px", color: "var(--gray)", lineHeight: "1.8", marginBottom: "16px" }, children: "Our Delhi branch sits at Wazir Nagar, on the South Extension–Kotla Mubarakpur border — an easy walk-in for customers from South Extension, Kotla Mubarakpur, Wazir Nagar and nearby Lajpat Nagar looking for a trusted local gold buyer in South Delhi. This is our only branch." }),
           /* @__PURE__ */ jsxs("div", { className: "loc-rows", children: [
             /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
-              /* @__PURE__ */ jsx("strong", { children: "📍 Delhi Branch" }),
-              /* @__PURE__ */ jsx("span", { children: ADDRESS_LINE })
+              /* @__PURE__ */ jsx("strong", { children: "Address" }),
+              /* @__PURE__ */ jsx("span", { children: "1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003" })
             ] }),
             /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
-              /* @__PURE__ */ jsx("strong", { children: "📞 Phone / WhatsApp" }),
-              /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx("a", { href: `tel:${PHONE}`, children: PHONE_D }) })
-            ] }),
-            /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
-              /* @__PURE__ */ jsx("strong", { children: "✉️ Email" }),
-              /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx("a", { href: `mailto:${EMAIL}`, children: EMAIL }) })
-            ] }),
-            /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
-              /* @__PURE__ */ jsx("strong", { children: "🕐 Branch Timings" }),
+              /* @__PURE__ */ jsx("strong", { children: "Hours" }),
               /* @__PURE__ */ jsxs("span", { children: [
-                "Open all 7 days — ",
-                HOURS_D
+                "Monday to Sunday — ",
+                HOURS_D,
+                " (Open All 7 Days)"
               ] })
             ] }),
             /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
-              /* @__PURE__ */ jsx("strong", { children: "🚇 Metro" }),
-              /* @__PURE__ */ jsx("span", { children: "South Extension metro station (Pink Line) is the nearest station." })
+              /* @__PURE__ */ jsx("strong", { children: "Phone" }),
+              /* @__PURE__ */ jsxs("span", { children: [
+                /* @__PURE__ */ jsx("a", { href: `tel:${PHONE}`, children: PHONE_D }),
+                " · ",
+                /* @__PURE__ */ jsx("a", { href: "tel:+919821598950", children: PHONE2_D })
+              ] })
+            ] }),
+            /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
+              /* @__PURE__ */ jsx("strong", { children: "Email" }),
+              /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx("a", { href: `mailto:${EMAIL}`, children: EMAIL }) })
+            ] }),
+            /* @__PURE__ */ jsxs("div", { className: "loc-row", children: [
+              /* @__PURE__ */ jsx("strong", { children: "Nearest Metro" }),
+              /* @__PURE__ */ jsx("span", { children: "South Extension (Pink Line)" })
             ] })
           ] }),
           /* @__PURE__ */ jsxs("div", { className: "loc-btns", children: [
-            /* @__PURE__ */ jsx("a", { className: "btn-gold", href: `tel:${PHONE}`, children: "Call Now" }),
-            /* @__PURE__ */ jsx("a", { className: "btn-wa", href: WA, target: "_blank", rel: "noreferrer", children: "💬 WhatsApp" }),
+            /* @__PURE__ */ jsx("a", { className: "btn-gold", href: `tel:${PHONE}`, children: "Call" }),
+            /* @__PURE__ */ jsx("a", { className: "btn-maroon-solid", href: WA, target: "_blank", rel: "noreferrer", children: "WhatsApp" }),
             /* @__PURE__ */ jsx("a", { className: "btn-outline", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "Get Directions" })
           ] })
         ] }),
-        /* @__PURE__ */ jsx("div", { className: "map-box", children: /* @__PURE__ */ jsx("iframe", { title: "Bharat Gold Buyer location — Wazir Nagar, South Extension, New Delhi", src: MAP_EMBED, loading: "lazy", style: { border: 0, width: "100%", height: "100%", minHeight: "320px" }, allowFullScreen: true, referrerPolicy: "no-referrer-when-downgrade" }) })
+        /* @__PURE__ */ jsxs("div", { children: [
+          /* @__PURE__ */ jsx(
+            "iframe",
+            {
+              src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.020840923847!2d77.22321157570745!3d28.569136886956194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce35a1d470653%3A0x24fca5337846f7e8!2sBharat%20Gold%20Buyer!5e0!3m2!1sen!2sin!4v1797166926032!5m2!1sen!2sin",
+              width: "100%",
+              height: "390",
+              style: {
+                border: "1px solid #dfc69d",
+                borderRadius: "15px",
+                display: "block"
+              },
+              allowFullScreen: true,
+              loading: "lazy",
+              referrerPolicy: "strict-origin-when-cross-origin",
+              title: "Bharat Gold Buyer - South Extension Delhi Google Maps"
+            }
+          ),
+          /* @__PURE__ */ jsx("p", { className: "film-note", style: { textAlign: "left" }, children: 'Tap the map or "Get Directions" to open our location in Google Maps and navigate to the branch.' })
+        ] })
       ] })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "From Our Blog" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Latest Articles" }),
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "From Our Blog" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Latest Articles" }),
       /* @__PURE__ */ jsx("div", { className: "blog-grid cols-4", children: latestBlogs.map((b) => /* @__PURE__ */ jsxs("a", { className: "blog-card", href: "/" + b.slug, children: [
         /* @__PURE__ */ jsx(SkeletonImg, { className: "blog-thumb", src: b.img, alt: b.h1 }),
         /* @__PURE__ */ jsxs("div", { className: "blog-cat", children: [
-          b.cat,
+          fmtDate(b.date),
           " · ",
-          b.date
+          b.cat
         ] }),
         /* @__PURE__ */ jsx("h3", { children: b.h1 }),
         /* @__PURE__ */ jsx("p", { children: b.desc }),
         /* @__PURE__ */ jsx("span", { className: "read-more", children: "Read More →" })
-      ] }, b.slug)) })
+      ] }, b.slug)) }),
+      /* @__PURE__ */ jsxs("div", { style: { marginTop: "28px", display: "flex", gap: "14px", flexWrap: "wrap", alignItems: "center" }, children: [
+        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: "/blog", children: "View All Blogs" }),
+        /* @__PURE__ */ jsxs("span", { style: { fontSize: "13.5px", color: "var(--muted)" }, children: [
+          "Also on the blog: ",
+          [...BLOGS].sort((a, b) => a.date < b.date ? 1 : -1).slice(4, 7).map((b, i) => /* @__PURE__ */ jsxs(React.Fragment, { children: [
+            i > 0 ? " · " : "",
+            /* @__PURE__ */ jsx("a", { href: "/" + b.slug, children: b.h1 })
+          ] }, b.slug))
+        ] })
+      ] })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "sec sec-dark", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "FAQs" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Frequently Asked Questions" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto" }, children: "Quick answers to common queries about selling gold, silver and diamonds at Bharat Gold Buyer." }),
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "FAQs" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Frequently Asked Questions" }),
       /* @__PURE__ */ jsx(FaqBlock, { faqs: HOME_FAQS, prefix: "home" }),
-      /* @__PURE__ */ jsx("p", { style: { textAlign: "center", marginTop: "22px" }, children: /* @__PURE__ */ jsx("a", { href: "/faq", children: "Read all FAQs →" }) })
+      /* @__PURE__ */ jsx("p", { style: { marginTop: "22px" }, children: /* @__PURE__ */ jsx("a", { href: "/faq", children: "Read all FAQs →" }) })
     ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "sec", id: "enquire", children: /* @__PURE__ */ jsxs("div", { className: "ctr", style: { maxWidth: "680px" }, children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Free Valuation" }),
-      /* @__PURE__ */ jsx("h2", { className: "sec-title center", children: "Request a Free Valuation" }),
-      /* @__PURE__ */ jsx("p", { className: "sec-desc center", style: { margin: "0 auto 26px" }, children: "Tell us what you want to sell — we'll call you back with today's rate. No spam, no obligation." }),
+    /* @__PURE__ */ jsx("section", { className: "sec", id: "enquire", children: /* @__PURE__ */ jsxs("div", { className: "ctr", style: { maxWidth: "860px" }, children: [
+      /* @__PURE__ */ jsx("div", { className: "eyebrow", children: "Free Valuation Enquiry" }),
+      /* @__PURE__ */ jsx("h2", { className: "sec-title", children: "Request a Free Valuation" }),
+      /* @__PURE__ */ jsx("p", { className: "sec-desc", style: { marginBottom: "26px" }, children: "Tell us what you want to sell — we'll call you back with today's rate. No spam, no obligation." }),
       /* @__PURE__ */ jsx(ValuationForm, {})
     ] }) })
   ] });
@@ -1580,10 +2967,12 @@ function ServicePage({
   faqs,
   faqPrefix,
   extraAfterParas = null,
-  formOptions
+  formOptions,
+  extraAfterHero = null
 }) {
   return /* @__PURE__ */ jsxs(Fragment, { children: [
-    /* @__PURE__ */ jsx(ServiceHero, { h1, intro, bullets, formOptions }),
+    /* @__PURE__ */ jsx(ServiceHero, { h1, intro, bullets, formOptions, sellGold: faqPrefix === "sg" }),
+    extraAfterHero,
     /* @__PURE__ */ jsx("section", { className: "sec", children: /* @__PURE__ */ jsxs("div", { className: "ctr", children: [
       /* @__PURE__ */ jsx(Crumbs, { items: crumbItems }),
       /* @__PURE__ */ jsxs("div", { className: "content-page", children: [
@@ -1773,6 +3162,7 @@ const SellGoldPage = make$1({
   cname: "Cash Against Gold",
   slug: "sell-gold",
   faqPrefix: "sg",
+  extraAfterHero: /* @__PURE__ */ jsx(CashGoldSections, {}),
   h1: "Cash Against Gold in Delhi — Sell Gold at Our South Extension Branch",
   intro: "Get instant cash for your gold jewellery, ornaments and gold items — tested on a German Karat Meter in front of you and valued at the day's market rate.",
   bullets: ["Gold jewellery — rings, chains, bangles, necklaces, earrings", "Old, broken or out-of-fashion gold jewellery", "Gold with or without hallmark, with or without bill", "Gold coins and bars (see also our coins page)"],
@@ -3322,156 +4712,104 @@ function getRoute(rawPath) {
 function allRoutes() {
   return [...ROUTES, NOT_FOUND_ROUTE];
 }
-const KEY = "bgb-consent";
-function readStored() {
-  try {
-    const raw = window.localStorage.getItem(KEY);
-    return raw ? JSON.parse(raw) : null;
-  } catch (e) {
-    return null;
-  }
+const ANSWERS = [
+  [/without bill|no bill|bill nahi/i, "Yes, you can sell gold without the original bill at our South Extension branch. Bring one valid government photo ID (Aadhaar, PAN, driving licence or passport). Purity is decided by the free German Karat Meter test, not the paperwork."],
+  [/document|id proof|aadhaar|pan card/i, "You need one valid government photo ID — Aadhaar, PAN, driving licence or passport. A PAN card is needed if the transaction is ₹2 lakh or above. Original bills are helpful if you have them, but not compulsory."],
+  [/rate|price|bhav|kitna milega|value/i, "Gold rates change every day, so we don't print a rate on the website — it would be stale within hours. Call or WhatsApp us on " + PHONE_D + " for today's buying rate, or use the Gold Value Calculator on this page with the rate we share. Your final valuation is calculated in front of you at the counter."],
+  [/silver|chandi/i, "Yes, we buy silver jewellery, utensils, pooja articles and coins. They are weighed in front of you and valued by weight and purity. Walk in any day, 10 AM–8 PM — no appointment needed."],
+  [/diamond|heera/i, "Yes, we buy diamond jewellery — rings, solitaires, earrings and sets. Diamonds are assessed alongside the gold or platinum setting by our trained staff, and the figures are explained before you decide."],
+  [/pledged|loan|girvi/i, "Yes, we offer pledged gold release assistance. We help you settle the loan, release the gold and keep the difference. Call us on " + PHONE_D + " with your loan details and we'll guide you."],
+  [/coin/i, "Yes, we buy gold and silver coins — bank, investment, temple and commemorative coins and bars — valued by weight and purity at the day's rate."],
+  [/broken|damaged|toota/i, "Broken or damaged gold is welcome — broken chains, single earrings, dented bangles. Condition does not matter; the metal and its tested purity decide the value."],
+  [/branch|address|location|where|kahan|direction|metro/i, "Our only branch: 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, Kotla Mubarakpur, New Delhi 110003. Nearest metro: South Extension (Pink Line). Open all 7 days, 10:00 AM – 8:00 PM."],
+  [/time|open|hour|timing|kab/i, "We are open all 7 days, Monday to Sunday, 10:00 AM – 8:00 PM. No appointment is needed — just walk in."],
+  [/payment|pay|cash|bank|cheque/i, "Once you accept our offer, payment is made in the same visit by cash, cheque or bank transfer, with a proper invoice. If you don't accept, you take your items back — free, no obligation."],
+  [/test|purity|karat|machine/i, "Purity is tested free on a German Karat Meter (XRF) — completely non-destructive, no acid, no scratching. The measured purity is shown on screen in front of you."],
+  [/sell|bechna|gold/i, "Selling is simple: visit our South Extension branch with your items and one photo ID, get free German Karat Meter testing and a transparent valuation, and receive payment in the same visit if you accept. No obligation to sell."],
+  [/human|team|call|phone|talk|speak/i, "You can speak to our team directly — call " + PHONE_D + " or tap the WhatsApp button below. Open all 7 days, 10 AM–8 PM."]
+];
+const FALLBACK = "I can help with selling gold, silver and diamonds, documents, testing, payment and reaching our branch. For anything else, call us on " + PHONE_D + " — open all 7 days, 10 AM–8 PM.";
+const CHIPS = ["Sell My Gold", "Check Gold Value", "Sell Silver", "Sell Diamonds", "Sell Gold Without Bill", "Required Documents", "Today's Gold Buying Rate", "Locate Our Branch", "Speak to Our Team"];
+function answerFor(text) {
+  for (const [re, a] of ANSWERS) if (re.test(text)) return a;
+  return FALLBACK;
 }
-function applyConsent(c) {
-  const analytics = c.analytics ? "granted" : "denied";
-  const marketing = c.marketing ? "granted" : "denied";
-  if (typeof window.gtag === "function") {
-    window.gtag("consent", "update", {
-      analytics_storage: analytics,
-      ad_storage: marketing,
-      ad_user_data: marketing,
-      ad_personalization: marketing
-    });
-  }
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: "consent_update",
-    consent_analytics: c.analytics ? "granted" : "denied",
-    consent_marketing: c.marketing ? "granted" : "denied"
-  });
-}
-function CookieConsent() {
-  const [banner, setBanner] = useState(false);
-  const [prefsOpen, setPrefsOpen] = useState(false);
-  const [analytics, setAnalytics] = useState(true);
-  const [marketing, setMarketing] = useState(false);
+function AiAssistant() {
+  const [open, setOpen] = useState(false);
+  const [msgs, setMsgs] = useState([
+    { from: "bot", text: "Namaste! I'm the Bharat Gold Buyer assistant. Ask me about selling gold, silver or diamonds, documents, testing or reaching our South Extension branch." }
+  ]);
+  const [input, setInput] = useState("");
+  const bodyRef = useRef(null);
   useEffect(() => {
-    const stored = readStored();
-    if (stored) {
-      applyConsent(stored);
-      setAnalytics(!!stored.analytics);
-      setMarketing(!!stored.marketing);
-    } else {
-      const t = setTimeout(() => setBanner(true), 600);
-      return () => clearTimeout(t);
-    }
-  }, []);
-  const openPrefs = useCallback(() => {
-    const stored = readStored();
-    if (stored) {
-      setAnalytics(!!stored.analytics);
-      setMarketing(!!stored.marketing);
-    }
-    setBanner(false);
-    setPrefsOpen(true);
-  }, []);
-  useEffect(() => {
-    window.addEventListener("bgb-cookie-settings", openPrefs);
-    return () => window.removeEventListener("bgb-cookie-settings", openPrefs);
-  }, [openPrefs]);
-  const save = (choice) => {
-    const c = { necessary: true, analytics: !!choice.analytics, marketing: !!choice.marketing, ts: Date.now() };
-    try {
-      window.localStorage.setItem(KEY, JSON.stringify(c));
-    } catch (e) {
-    }
-    applyConsent(c);
-    setBanner(false);
-    setPrefsOpen(false);
-    showToast("Cookie preferences saved.", "success");
+    if (bodyRef.current) bodyRef.current.scrollTop = bodyRef.current.scrollHeight;
+  }, [msgs, open]);
+  const ask = (text) => {
+    const q = (text || "").trim();
+    if (!q) return;
+    setMsgs((m) => [...m, { from: "user", text: q }, { from: "bot", text: answerFor(q) }]);
+    setInput("");
   };
-  if (!banner && !prefsOpen) return null;
   return /* @__PURE__ */ jsxs(Fragment, { children: [
-    banner ? /* @__PURE__ */ jsxs("div", { className: "cookie-banner", role: "dialog", "aria-label": "Cookie consent", "aria-live": "polite", children: [
-      /* @__PURE__ */ jsxs("p", { className: "cookie-text", children: [
-        "🍪 We use cookies to improve this site and measure visits. Analytics and marketing cookies run only if you allow them. Read our ",
-        /* @__PURE__ */ jsx("a", { href: "/privacy-policy", children: "Privacy Policy" }),
-        "."
+    open ? /* @__PURE__ */ jsxs("div", { className: "ai-panel", role: "dialog", "aria-label": "Bharat Gold Buyer AI Assistant", children: [
+      /* @__PURE__ */ jsxs("div", { className: "ai-head", children: [
+        /* @__PURE__ */ jsxs("div", { children: [
+          /* @__PURE__ */ jsx("strong", { children: "Bharat Gold Buyer AI Assistant" }),
+          /* @__PURE__ */ jsx("span", { children: "Instant answers · Open all 7 days, 10 AM–8 PM" })
+        ] }),
+        /* @__PURE__ */ jsx("button", { type: "button", className: "ai-close", "aria-label": "Close assistant", onClick: () => setOpen(false), children: "×" })
       ] }),
-      /* @__PURE__ */ jsxs("div", { className: "cookie-btns", children: [
-        /* @__PURE__ */ jsx("button", { type: "button", className: "btn-gold cookie-btn", onClick: () => save({ analytics: true, marketing: true }), children: "Accept All" }),
-        /* @__PURE__ */ jsx("button", { type: "button", className: "btn-outline cookie-btn", onClick: () => save({ analytics: false, marketing: false }), children: "Reject" }),
-        /* @__PURE__ */ jsx("button", { type: "button", className: "cookie-customise", onClick: openPrefs, children: "Customise" })
-      ] })
+      /* @__PURE__ */ jsxs("div", { className: "ai-body", ref: bodyRef, children: [
+        msgs.map((m, i) => /* @__PURE__ */ jsx("div", { className: "ai-msg " + m.from, children: m.text }, i)),
+        /* @__PURE__ */ jsx("div", { className: "ai-chips", children: CHIPS.map((c) => /* @__PURE__ */ jsx("button", { type: "button", onClick: () => ask(c), children: c }, c)) })
+      ] }),
+      /* @__PURE__ */ jsxs("form", { className: "ai-input-row", onSubmit: (e) => {
+        e.preventDefault();
+        ask(input);
+      }, children: [
+        /* @__PURE__ */ jsx(
+          "input",
+          {
+            value: input,
+            onChange: (e) => setInput(e.target.value),
+            placeholder: "Ask about selling gold, documents...",
+            "aria-label": "Ask the assistant"
+          }
+        ),
+        /* @__PURE__ */ jsx("button", { type: "submit", className: "ai-send", children: "Send" })
+      ] }),
+      /* @__PURE__ */ jsxs("div", { className: "ai-actions", children: [
+        /* @__PURE__ */ jsxs("a", { className: "ai-call", href: `tel:${PHONE}`, children: [
+          "Call ",
+          PHONE_D
+        ] }),
+        /* @__PURE__ */ jsx("a", { className: "ai-wa", href: WA, target: "_blank", rel: "noreferrer", children: "WhatsApp" })
+      ] }),
+      /* @__PURE__ */ jsx("a", { className: "ai-dir", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "Get Directions to Our Branch →" })
     ] }) : null,
-    prefsOpen ? /* @__PURE__ */ jsx("div", { className: "cookie-overlay", role: "dialog", "aria-modal": "true", "aria-labelledby": "cookie-prefs-title", children: /* @__PURE__ */ jsxs("div", { className: "cookie-panel", children: [
-      /* @__PURE__ */ jsx("button", { type: "button", className: "cookie-close", "aria-label": "Close cookie settings", onClick: () => setPrefsOpen(false), children: "×" }),
-      /* @__PURE__ */ jsx("h3", { id: "cookie-prefs-title", children: "Cookie Preferences" }),
-      /* @__PURE__ */ jsx("p", { className: "cookie-panel-desc", children: "Choose what this site may store. Essential cookies are always on — they keep the site working." }),
-      /* @__PURE__ */ jsxs("div", { className: "cookie-row", children: [
-        /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsx("strong", { children: "Essential" }),
-          /* @__PURE__ */ jsx("p", { children: "Security, load balancing and remembering this very choice." })
-        ] }),
-        /* @__PURE__ */ jsx("span", { className: "cookie-always", children: "Always on" })
-      ] }),
-      /* @__PURE__ */ jsxs("div", { className: "cookie-row", children: [
-        /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsx("strong", { children: "Analytics" }),
-          /* @__PURE__ */ jsx("p", { children: "Google Tag Manager / Analytics — helps us see which pages help sellers most." })
-        ] }),
-        /* @__PURE__ */ jsxs("label", { className: "cookie-switch", children: [
-          /* @__PURE__ */ jsx("input", { type: "checkbox", checked: analytics, onChange: (e) => setAnalytics(e.target.checked) }),
-          /* @__PURE__ */ jsx("span", { className: "cookie-slider", "aria-hidden": "true" }),
-          /* @__PURE__ */ jsx("span", { className: "cookie-switch-lbl", children: analytics ? "On" : "Off" })
-        ] })
-      ] }),
-      /* @__PURE__ */ jsxs("div", { className: "cookie-row", children: [
-        /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsx("strong", { children: "Marketing" }),
-          /* @__PURE__ */ jsx("p", { children: "Advertising cookies used to measure and improve our campaigns." })
-        ] }),
-        /* @__PURE__ */ jsxs("label", { className: "cookie-switch", children: [
-          /* @__PURE__ */ jsx("input", { type: "checkbox", checked: marketing, onChange: (e) => setMarketing(e.target.checked) }),
-          /* @__PURE__ */ jsx("span", { className: "cookie-slider", "aria-hidden": "true" }),
-          /* @__PURE__ */ jsx("span", { className: "cookie-switch-lbl", children: marketing ? "On" : "Off" })
-        ] })
-      ] }),
-      /* @__PURE__ */ jsxs("div", { className: "cookie-btns cookie-panel-btns", children: [
-        /* @__PURE__ */ jsx("button", { type: "button", className: "btn-gold cookie-btn", onClick: () => save({ analytics, marketing }), children: "Save Preferences" }),
-        /* @__PURE__ */ jsx("button", { type: "button", className: "btn-outline cookie-btn", onClick: () => save({ analytics: true, marketing: true }), children: "Accept All" })
-      ] })
-    ] }) }) : null
+    /* @__PURE__ */ jsx("button", { type: "button", className: "ai-pill", "aria-expanded": open, onClick: () => setOpen(!open), children: "✦ AI Assistant" })
   ] });
 }
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   return /* @__PURE__ */ jsxs(Fragment, { children: [
     /* @__PURE__ */ jsx("div", { className: "topbar", children: /* @__PURE__ */ jsxs("div", { className: "topbar-inner", children: [
-      /* @__PURE__ */ jsx("span", { className: "topbar-addr", children: "📍 South Extension, New Delhi – 110003" }),
+      /* @__PURE__ */ jsx("span", { className: "topbar-addr", children: "South Extension, New Delhi" }),
       /* @__PURE__ */ jsxs("span", { children: [
-        "🕐 Open All 7 Days | ",
+        "Open All 7 Days · ",
         HOURS_D
       ] }),
-      /* @__PURE__ */ jsxs("a", { href: WA, target: "_blank", rel: "noreferrer", children: [
-        "💬 ",
-        PHONE_D
-      ] }),
-      /* @__PURE__ */ jsxs("a", { href: `tel:${PHONE}`, children: [
-        "📞 ",
-        PHONE2_D
-      ] }),
-      /* @__PURE__ */ jsxs("a", { href: `mailto:${EMAIL}`, children: [
-        "✉️ ",
-        EMAIL
-      ] })
+      /* @__PURE__ */ jsx("a", { href: `tel:${PHONE}`, children: PHONE_D }),
+      /* @__PURE__ */ jsx("a", { href: "tel:+919821598950", children: PHONE2_D }),
+      /* @__PURE__ */ jsx("a", { href: `mailto:${EMAIL}`, children: EMAIL })
     ] }) }),
     /* @__PURE__ */ jsxs("nav", { className: "site-nav", children: [
       /* @__PURE__ */ jsxs("div", { className: "nav-inner", children: [
         /* @__PURE__ */ jsxs("a", { className: "logo", href: "/", "aria-label": "Bharat Gold Buyer — home", children: [
           /* @__PURE__ */ jsx("img", { src: "/images/logo.png", alt: "Bharat Gold Buyer logo", width: "44", height: "44", style: { borderRadius: "50%" } }),
           /* @__PURE__ */ jsxs("span", { className: "logo-text", children: [
-            "Bharat ",
-            /* @__PURE__ */ jsx("span", { children: "Gold Buyer" })
+            "Bharat Gold Buyer",
+            /* @__PURE__ */ jsx("small", { children: "Sona Lao, Paise Pao" })
           ] })
         ] }),
         /* @__PURE__ */ jsxs("ul", { className: "nav-links", children: [
@@ -3480,22 +4818,34 @@ function Header() {
           /* @__PURE__ */ jsxs("li", { className: "dropdown", children: [
             /* @__PURE__ */ jsx("a", { href: "/what-we-buy", children: "Our Services ▾" }),
             /* @__PURE__ */ jsxs("div", { className: "dropdown-menu", children: [
-              /* @__PURE__ */ jsx("a", { href: "/sell-gold", children: "🥇 Cash Against Gold" }),
-              /* @__PURE__ */ jsx("a", { href: "/sell-silver", children: "🥈 Cash For Silver" }),
-              /* @__PURE__ */ jsx("a", { href: "/sell-diamonds", children: "💎 Cash For Diamond" }),
-              /* @__PURE__ */ jsx("a", { href: "/sell-coins", children: "🪙 Sell Gold & Silver Coins" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-gold", children: "Cash Against Gold" }),
+              /* @__PURE__ */ jsx("a", { href: "/cash-for-gold", children: "Cash for Gold" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-old-gold", children: "Sell Old Gold" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-broken-gold", children: "Sell Broken Gold Jewellery" }),
+              /* @__PURE__ */ jsx("a", { href: "/scrap-gold-buyer", children: "Scrap Gold Buyer" }),
+              /* @__PURE__ */ jsx("a", { href: "/gold-purity-testing", children: "Gold Purity Testing" }),
+              /* @__PURE__ */ jsx("a", { href: "/gold-valuation", children: "Gold Valuation" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-coins", children: "Sell Gold & Silver Coins" }),
               /* @__PURE__ */ jsx("a", { href: "/release-pledged-gold", children: "Release Pledged Gold" }),
-              /* @__PURE__ */ jsx("a", { href: "/gold-rate-today", children: "Gold Rate Today" })
+              /* @__PURE__ */ jsx("a", { href: "/best-gold-buyer-in-delhi", children: "Best Gold Buyer in Delhi" }),
+              /* @__PURE__ */ jsx("a", { href: "/gold-rate-today", children: "Gold Rate Today" }),
+              /* @__PURE__ */ jsx("a", { href: "/where-to-sell-gold", children: "How & Where to Sell Gold" }),
+              /* @__PURE__ */ jsx("a", { href: "/safe-place-to-sell-gold", children: "Safe Place to Sell Gold" }),
+              /* @__PURE__ */ jsx("a", { href: "/old-gold-buyer-in-delhi", children: "Old Gold Buyer in Delhi" }),
+              /* @__PURE__ */ jsx("a", { href: "/cash-for-gold-in-south-delhi", children: "Cash for Gold in South Delhi" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-gold-jewellery-in-south-delhi", children: "Sell Gold Jewellery in South Delhi" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-silver", children: "Cash for Silver" }),
+              /* @__PURE__ */ jsx("a", { href: "/sell-diamonds", children: "Cash for Diamond" })
             ] })
           ] }),
           /* @__PURE__ */ jsxs("li", { className: "dropdown", children: [
             /* @__PURE__ */ jsx("a", { href: "/our-locations", children: "Our Locations ▾" }),
             /* @__PURE__ */ jsxs("div", { className: "dropdown-menu", children: [
-              AREAS.map(([u, n]) => /* @__PURE__ */ jsxs("a", { href: "/" + u, children: [
+              /* @__PURE__ */ jsx("a", { className: "dd-all", href: "/our-locations", children: "All Locations & Branch" }),
+              AREAS.slice(0, 13).map(([u, n]) => /* @__PURE__ */ jsxs("a", { href: "/" + u, children: [
                 "Gold Buyer in ",
                 n
-              ] }, u)),
-              /* @__PURE__ */ jsx("a", { className: "dd-all", href: "/our-locations", children: "All Locations & Branch" })
+              ] }, u))
             ] })
           ] }),
           /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsx("a", { href: "/why-choose-us", children: "Why Choose Us" }) }),
@@ -3619,55 +4969,67 @@ function LeadPopup() {
 function Footer() {
   return /* @__PURE__ */ jsxs(Fragment, { children: [
     /* @__PURE__ */ jsxs("section", { className: "cta-band", id: "contact-cta", children: [
-      /* @__PURE__ */ jsx("div", { className: "eyebrow center", children: "Get In Touch" }),
       /* @__PURE__ */ jsx("h2", { className: "sec-title center", style: { maxWidth: "640px" }, children: "Ready to Sell Your Old Gold?" }),
-      /* @__PURE__ */ jsx("p", { style: { fontSize: "16px", color: "var(--gray)", marginBottom: "28px", maxWidth: "520px", marginLeft: "auto", marginRight: "auto" }, children: "Walk in to our South Extension branch or call now. Free German Karat Meter valuation, no obligation, instant payment when you accept." }),
-      /* @__PURE__ */ jsxs("div", { className: "cta-phone", children: [
-        "📞 ",
-        PHONE_D
-      ] }),
-      /* @__PURE__ */ jsxs("div", { className: "cta-phone-label", children: [
-        "Call or WhatsApp — open all 7 days, ",
-        HOURS_D
+      /* @__PURE__ */ jsxs("p", { className: "cta-sub", children: [
+        "Walk in to our South Extension branch or call now. Free German Karat Meter valuation, no obligation, convenient payment when you accept. Open all 7 days, ",
+        HOURS_D,
+        "."
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "cta-btns", children: [
-        /* @__PURE__ */ jsx("a", { className: "btn-gold", href: `tel:${PHONE}`, style: { fontSize: "16px", padding: "15px 40px" }, children: "Call Now" }),
-        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: WA, target: "_blank", rel: "noreferrer", style: { fontSize: "16px", padding: "14px 40px" }, children: "💬 WhatsApp Us" }),
-        /* @__PURE__ */ jsx("a", { className: "btn-outline", href: MAPS_URL, target: "_blank", rel: "noreferrer", style: { fontSize: "16px", padding: "14px 40px" }, children: "📍 Get Directions" })
+        /* @__PURE__ */ jsx("a", { className: "btn-gold", href: "/#enquire", children: "Get Free Valuation" }),
+        /* @__PURE__ */ jsx("a", { className: "btn-outline-light", href: `tel:${PHONE}`, children: "Call Now" }),
+        /* @__PURE__ */ jsx("a", { className: "btn-outline-light", href: WA, target: "_blank", rel: "noreferrer", children: "WhatsApp Us" }),
+        /* @__PURE__ */ jsx("a", { className: "btn-outline-light", href: MAPS_URL, target: "_blank", rel: "noreferrer", children: "Get Directions" })
       ] })
     ] }),
     /* @__PURE__ */ jsxs("footer", { children: [
       /* @__PURE__ */ jsxs("div", { className: "footer-grid", children: [
         /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsxs("div", { className: "footer-brand", children: [
-            "BHARAT ",
-            /* @__PURE__ */ jsx("span", { children: "GOLD BUYER" })
+          /* @__PURE__ */ jsxs("div", { className: "footer-logo-row", children: [
+            /* @__PURE__ */ jsx("img", { src: "/images/logo.png", alt: "Bharat Gold Buyer logo", width: "46", height: "46", style: { borderRadius: "50%" } }),
+            /* @__PURE__ */ jsxs("div", { className: "footer-brand", children: [
+              "Bharat Gold Buyer",
+              /* @__PURE__ */ jsx("small", { children: "Sona Lao, Paise Pao" })
+            ] })
           ] }),
-          /* @__PURE__ */ jsx("p", { className: "footer-desc", children: "Sell gold, silver, diamonds and coins with transparent German Karat Meter valuation and instant payment at our South Extension, Delhi branch. Sona Lao, Paise Pao." }),
-          /* @__PURE__ */ jsxs("p", { className: "footer-desc", children: [
-            "🛡️ Transparent Process  ·  🔬 Purity Testing",
-            /* @__PURE__ */ jsx("br", {}),
-            "⚡ Instant Payment  ·  👨‍💼 Trusted Buyers"
-          ] })
+          /* @__PURE__ */ jsx("p", { className: "footer-desc", children: "Sona Lao, Paise Pao. We buy gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and convenient payment at our South Extension branch in New Delhi." })
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "f-col", children: [
           /* @__PURE__ */ jsx("h4", { children: "Quick Links" }),
           /* @__PURE__ */ jsx("a", { href: "/", children: "Home" }),
           /* @__PURE__ */ jsx("a", { href: "/about", children: "About Us" }),
-          /* @__PURE__ */ jsx("a", { href: "/blog", children: "Our Blog" }),
-          /* @__PURE__ */ jsx("a", { href: "/contact", children: "Contact Us" }),
+          /* @__PURE__ */ jsx("a", { href: "/what-we-buy", children: "What We Buy" }),
+          /* @__PURE__ */ jsx("a", { href: "/process", children: "How It Works" }),
+          /* @__PURE__ */ jsx("a", { href: "/why-choose-us", children: "Why Choose Us" }),
+          /* @__PURE__ */ jsx("a", { href: "/gallery", children: "Gallery" }),
+          /* @__PURE__ */ jsx("a", { href: "/blog", children: "Blog" }),
           /* @__PURE__ */ jsx("a", { href: "/faq", children: "FAQs" }),
+          /* @__PURE__ */ jsx("a", { href: "/contact", children: "Contact Us" }),
           /* @__PURE__ */ jsx("a", { href: "/sitemap", children: "Sitemap" })
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "f-col", children: [
           /* @__PURE__ */ jsx("h4", { children: "Our Services" }),
-          SERVICES.slice(0, 4).map(([u, n]) => /* @__PURE__ */ jsx("a", { href: "/" + u, children: n }, u)),
-          /* @__PURE__ */ jsx("a", { href: "/what-we-buy", children: "What We Buy" }),
-          /* @__PURE__ */ jsx("a", { href: "/process", children: "How It Works" })
+          /* @__PURE__ */ jsx("a", { href: "/sell-gold", children: "Cash Against Gold" }),
+          /* @__PURE__ */ jsx("a", { href: "/cash-for-gold", children: "Cash for Gold" }),
+          /* @__PURE__ */ jsx("a", { href: "/sell-old-gold", children: "Sell Old Gold" }),
+          /* @__PURE__ */ jsx("a", { href: "/sell-broken-gold", children: "Sell Broken Gold Jewellery" }),
+          /* @__PURE__ */ jsx("a", { href: "/scrap-gold-buyer", children: "Scrap Gold Buyer" }),
+          /* @__PURE__ */ jsx("a", { href: "/gold-purity-testing", children: "Gold Purity Testing" }),
+          /* @__PURE__ */ jsx("a", { href: "/gold-valuation", children: "Gold Valuation" }),
+          /* @__PURE__ */ jsx("a", { href: "/gold-exchange", children: "Gold Exchange Service" }),
+          /* @__PURE__ */ jsx("a", { href: "/instant-cash-for-gold", children: "Instant Cash for Gold" }),
+          /* @__PURE__ */ jsx("a", { href: "/gold-buyer-near-me", children: "Gold Buyer Near Me" }),
+          /* @__PURE__ */ jsx("a", { href: "/sell-silver", children: "Cash for Silver" }),
+          /* @__PURE__ */ jsx("a", { href: "/sell-diamonds", children: "Cash for Diamond" }),
+          /* @__PURE__ */ jsx("a", { href: "/sell-coins", children: "Sell Gold & Silver Coins" }),
+          /* @__PURE__ */ jsx("a", { href: "/release-pledged-gold", children: "Release Pledged Gold" }),
+          /* @__PURE__ */ jsx("a", { href: "/best-gold-buyer-in-delhi", children: "Best Gold Buyer in Delhi" }),
+          /* @__PURE__ */ jsx("a", { href: "/gold-rate-today", children: "Gold Rate Today" }),
+          /* @__PURE__ */ jsx("a", { href: "/where-to-sell-gold", children: "How & Where to Sell Gold" })
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "f-col", children: [
           /* @__PURE__ */ jsx("h4", { children: "Areas We Serve" }),
-          AREAS.slice(0, 8).map(([u, n]) => /* @__PURE__ */ jsxs("a", { href: "/" + u, children: [
+          AREAS.slice(0, 13).map(([u, n]) => /* @__PURE__ */ jsxs("a", { href: "/" + u, children: [
             "Gold Buyer in ",
             n
           ] }, u)),
@@ -3680,46 +5042,27 @@ function Footer() {
         ] }),
         /* @__PURE__ */ jsxs("div", { className: "f-col", children: [
           /* @__PURE__ */ jsx("h4", { children: "Contact & Hours" }),
+          /* @__PURE__ */ jsx("p", { className: "footer-desc", children: ADDRESS_LINE }),
           /* @__PURE__ */ jsxs("p", { className: "footer-desc", children: [
-            "📍 Our Branch (South Extension)",
-            /* @__PURE__ */ jsx("br", {}),
-            ADDRESS_LINE
-          ] }),
-          /* @__PURE__ */ jsxs("p", { className: "footer-desc", children: [
-            "📞 ",
             /* @__PURE__ */ jsx("a", { href: `tel:${PHONE}`, children: PHONE_D }),
             /* @__PURE__ */ jsx("br", {}),
-            "📞 ",
             /* @__PURE__ */ jsx("a", { href: "tel:+919821598950", children: PHONE2_D }),
             /* @__PURE__ */ jsx("br", {}),
-            "✉️ ",
             /* @__PURE__ */ jsx("a", { href: `mailto:${EMAIL}`, children: EMAIL }),
             /* @__PURE__ */ jsx("br", {}),
-            "🕐 Open Daily: ",
-            HOURS_D
+            "Open All 7 Days: ",
+            HOURS_D,
+            /* @__PURE__ */ jsx("br", {}),
+            "Nearest Metro: South Extension (Pink Line)"
           ] })
         ] })
       ] }),
-      /* @__PURE__ */ jsxs("div", { className: "footer-bottom", children: [
-        /* @__PURE__ */ jsxs("span", { children: [
-          "© 2026 Bharat Gold Buyer. All Rights Reserved. | ",
-          ADDRESS_LINE
-        ] }),
-        /* @__PURE__ */ jsx(
-          "button",
-          {
-            type: "button",
-            className: "cookie-settings-link",
-            onClick: () => window.dispatchEvent(new CustomEvent("bgb-cookie-settings")),
-            children: "🍪 Cookie Settings"
-          }
-        )
-      ] })
+      /* @__PURE__ */ jsx("div", { className: "footer-bottom", children: /* @__PURE__ */ jsxs("span", { children: [
+        "© 2026 Bharat Gold Buyer. All Rights Reserved. | ",
+        ADDRESS_LINE
+      ] }) })
     ] }),
-    /* @__PURE__ */ jsxs("div", { className: "floating", children: [
-      /* @__PURE__ */ jsx("a", { className: "fab fab-wa", href: WA, target: "_blank", rel: "noreferrer", "aria-label": "Chat on WhatsApp", children: "💬" }),
-      /* @__PURE__ */ jsx("a", { className: "fab fab-ph", href: `tel:${PHONE}`, "aria-label": "Call us", children: "📞" })
-    ] }),
+    /* @__PURE__ */ jsx(AiAssistant, {}),
     /* @__PURE__ */ jsxs("div", { className: "sticky-call", children: [
       /* @__PURE__ */ jsxs("a", { href: `tel:${PHONE}`, className: "sc-call", children: [
         "📞 Call ",
@@ -3736,8 +5079,7 @@ function Layout({ children, popup = false }) {
       popup ? /* @__PURE__ */ jsx(LeadPopup, {}) : null,
       children
     ] }),
-    /* @__PURE__ */ jsx(Footer, {}),
-    /* @__PURE__ */ jsx(CookieConsent, {})
+    /* @__PURE__ */ jsx(Footer, {})
   ] });
 }
 function App({ path }) {

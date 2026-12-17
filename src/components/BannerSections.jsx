@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { WA } from "../config.js";
+import { WA, PHONE, PHONE_D } from "../config.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
 
 // Homepage top banner (user-supplied image) with a REAL working quote form
@@ -40,24 +40,35 @@ export function QuoteFormCard({ idSuffix = "" }) {
   );
 }
 
+// Homepage hero — REAL coded design matching user banner (2026-12-17):
+// photo crop only (no baked text), real heading/buttons/form/feature strip.
 export function HomeBanner() {
   return (
-    <section className="home-banner" id="hero">
-      <h1 className="sr-only">Cash Against Gold, Silver &amp; Diamonds in Delhi — Bharat Gold Buyer, South Extension</h1>
-      <div className="home-banner-media">
-        <picture>
-          <source media="(max-width: 860px)" srcSet="/images/home-banner-mobile.webp" />
-          <img src="/images/home-banner.webp" width="1600" height="900" fetchpriority="high"
-            alt="Cash Against Gold, Silver and Diamonds in Delhi — sell your old jewellery, unwanted ornaments and precious metals with professional purity testing, transparent valuation and instant payment options. Free purity testing, transparent valuation, instant payment options, open all 7 days. Call +91 9990780499." />
-        </picture>
-        <a className="banner-hotlink banner-hotlink-valuation" href="#enquire" aria-label="Get Free Valuation"></a>
-        <a className="banner-hotlink banner-hotlink-whatsapp" href={WA} target="_blank" rel="noreferrer" aria-label="WhatsApp Us"></a>
-        <div className="home-banner-form-desktop">
-          <QuoteFormCard idSuffix="-desktop" />
+    <section className="coded-hero" id="hero">
+      <div className="coded-hero-main">
+        <img className="coded-hero-photo" src="/images/coded-hero-jewellery.webp" width="475" height="812"
+          fetchpriority="high" alt="Gold necklace, bangles, silver items and diamond jewellery on maroon velvet" />
+        <div className="coded-hero-shade" aria-hidden="true"></div>
+        <div className="coded-wrap coded-hero-grid">
+          <div className="coded-hero-copy">
+            <h1>Cash Against <em>Gold, Silver &amp; Diamonds</em> in Delhi</h1>
+            <p>Sell your old jewellery, unwanted ornaments and precious metals with professional purity testing, transparent valuation and instant payment options.</p>
+            <div className="coded-hero-actions">
+              <a className="coded-btn" href="#enquire">Get Free Valuation</a>
+              <a className="coded-btn coded-hero-wa" href={WA} target="_blank" rel="noreferrer">WhatsApp Us</a>
+            </div>
+            <p className="coded-hero-call">Call Now: <a href={`tel:${PHONE}`}>{PHONE_D}</a></p>
+          </div>
+          <div className="coded-hero-form"><QuoteFormCard /></div>
         </div>
       </div>
-      <div className="home-banner-form-mobile">
-        <QuoteFormCard idSuffix="-mobile" />
+      <div className="coded-hero-strip">
+        <div className="coded-wrap coded-hero-strip-grid">
+          <div><span aria-hidden="true">🛡</span>Free Purity Testing</div>
+          <div><span aria-hidden="true">⚖</span>Transparent Valuation</div>
+          <div><span aria-hidden="true">⚡</span>Instant Payment Options</div>
+          <div><span aria-hidden="true">📅</span>Open All 7 Days</div>
+        </div>
       </div>
     </section>
   );
@@ -112,72 +123,104 @@ export function BannerCalculator() {
   );
 }
 
-// Five user-supplied section images on the Cash Against Gold page (/sell-gold),
-// in order, below the top banner. Preview approved by user 2026-12-17.
+// Five REAL coded sections (HTML/CSS, photos only cropped from user designs,
+// all text/buttons real) on Cash Against Gold page. Preview 2026-12-17.
+const GOLD_TYPES = [
+  ["coded-card1", "Old gold jewellery set with necklace and rings", "Old Gold Jewellery", "Necklaces, bangles, rings and chains you no longer wear."],
+  ["coded-card2", "Broken gold chain and earring", "Broken & Damaged Gold", "Damaged ornaments can still retain their gold value."],
+  ["coded-card3", "Gold coins and gold bars", "Gold Coins & Bars", "Investment gold evaluated for its weight and purity."],
+  ["coded-card4", "Inherited antique gold bangles in a box", "Inherited & Antique Gold", "Traditional family jewellery, evaluated with care."],
+  ["coded-card5", "Non-hallmarked gold bangle and ring with magnifier", "Non-Hallmarked Gold", "Old gold can be tested even without a hallmark."],
+  ["coded-card6", "Gold jewellery without a bill", "Gold Without a Bill", "Evaluation subject to identity and ownership verification."],
+];
+const STEPS = [
+  ["01", "coded-step1", "Customer visiting Bharat Gold Buyer branch", "Visit Our Branch", "Bring your old gold jewellery and valid identification to our South Extension branch."],
+  ["02", "coded-step2", "Gold testing and valuation on a certified scale", "Testing & Valuation", "We assess purity and net weight, then explain the offer based on prevailing market rates."],
+  ["03", "coded-step3", "Customer receiving payment after selling gold", "Receive Your Payment", "Accept the offer, complete the required verification and receive your payment."],
+];
+
 export function CashGoldSections() {
   return (
-    <>
-      <section className="cash-section" aria-label="Turn your old gold into money with confidence">
-        <div className="cash-section-media">
-          <picture>
-            <source media="(max-width: 860px)" srcSet="/images/cash-old-gold-confidence-mobile.webp" />
-            <img src="/images/cash-old-gold-confidence.webp" width="1600" height="900" loading="lazy"
-              alt="Turn Your Old Gold into Money with Confidence. Have gold jewellery you no longer wear? At Bharat Gold Buyer, we help you understand the actual value of your old, unused or broken gold before you decide to sell. Visit our South Extension branch for professional purity testing and a transparent valuation based on tested purity, net gold weight and prevailing market rates. Accept the offer only if you are satisfied. Free valuation, no obligation to sell." />
-          </picture>
-          <a className="banner-hotlink cash-hotlink-valuation" href="/contact" aria-label="Get Free Gold Valuation"></a>
-          <a className="banner-hotlink cash-hotlink-process" href="/process" aria-label="Learn How It Works"></a>
-        </div>
-      </section>
-
-      <section className="cash-section" aria-label="What types of gold do we buy">
-        <div className="cash-section-media">
-          <picture>
-            <source media="(max-width: 860px)" srcSet="/images/cash-types-of-gold-mobile.webp" />
-            <img src="/images/cash-types-of-gold.webp" width="1600" height="900" loading="lazy"
-              alt="What Types of Gold Do We Buy? From old family jewellery to broken ornaments and investment gold, we evaluate your items based on their actual gold content. Old Gold Jewellery — necklaces, bangles, rings and chains you no longer wear. Broken and Damaged Gold — damaged ornaments can still retain their gold value. Gold Coins and Bars — investment gold evaluated for its weight and purity. Inherited and Antique Gold — traditional family jewellery, evaluated with care. Non-Hallmarked Gold — old gold can be tested even without a hallmark. Gold Without a Bill — evaluation subject to identity and ownership verification." />
-          </picture>
-        </div>
-      </section>
-
-      <section className="cash-section" aria-label="How do we determine the value of your gold">
-        <div className="cash-section-media">
-          <picture>
-            <source media="(max-width: 860px)" srcSet="/images/cash-how-value-determined-mobile.webp" />
-            <img src="/images/cash-how-value-determined.webp" width="1600" height="900" loading="lazy"
-              alt="How Do We Determine the Value of Your Gold? Your gold is valued according to its actual purity, net weight and the prevailing market rate. We explain the calculation before you decide to sell. Gold Purity — professional testing establishes the gold content. Net Gold Weight — stones and other non-gold components are considered separately. Current Gold Rate — valuation reflects the applicable market rate." />
-          </picture>
-          <div className="cash-calc-desktop">
-            <BannerCalculator />
+    <div className="coded-sections">
+      <section className="coded-sec coded-cream">
+        <div className="coded-wrap coded-split">
+          <figure className="coded-photo"><img src="/images/coded-s1.webp" width="650" height="730" loading="lazy" alt="Gold expert examining a gold bangle with a loupe" /></figure>
+          <div className="coded-copy">
+            <h2>Turn Your <em>Old Gold</em> into Money with Confidence</h2>
+            <p>Have gold jewellery you no longer wear? At Bharat Gold Buyer, we help you understand the actual value of your old, unused or broken gold before you decide to sell.</p>
+            <p>Visit our South Extension branch for professional purity testing and a transparent valuation based on tested purity, net gold weight and prevailing market rates. Accept the offer only if you are satisfied.</p>
+            <ul className="coded-checks"><li>Free Valuation</li><li>No Obligation to Sell</li></ul>
+            <div className="coded-actions"><a className="coded-btn" href="/contact">Get Free Gold Valuation</a><a className="coded-link" href="/process">Learn How It Works</a></div>
           </div>
         </div>
-        <div className="cash-calc-mobile">
+      </section>
+
+      <section className="coded-sec coded-cream coded-types">
+        <div className="coded-wrap">
+          <h2 className="coded-center">What Types of <em>Gold</em> Do We Buy?</h2>
+          <p className="coded-sub coded-center">From old family jewellery to broken ornaments and investment gold, we evaluate your items based on their actual gold content.</p>
+          <div className="coded-grid3">
+            {GOLD_TYPES.map(([img, alt, title, text]) => (
+              <article className="coded-card" key={title}>
+                <img src={`/images/${img}.webp`} width="490" height="210" loading="lazy" alt={alt} />
+                <div><h3>{title}</h3><p>{text}</p></div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="coded-sec coded-maroon">
+        <div className="coded-wrap coded-split coded-value">
+          <div className="coded-copy coded-light">
+            <h2>How Do We Determine the <em>Value of Your Gold?</em></h2>
+            <p>Your gold is valued according to its actual purity, net weight and the prevailing market rate. We explain the calculation before you decide to sell.</p>
+            <div className="coded-points">
+              <div><span aria-hidden="true">◆</span><div><h3>Gold Purity</h3><p>Professional testing establishes the gold content.</p></div></div>
+              <div><span aria-hidden="true">⚖</span><div><h3>Net Gold Weight</h3><p>Stones and other non-gold components are considered separately.</p></div></div>
+              <div><span aria-hidden="true">↗</span><div><h3>Current Gold Rate</h3><p>Valuation reflects the applicable market rate.</p></div></div>
+            </div>
+          </div>
           <BannerCalculator />
         </div>
       </section>
 
-      <section className="cash-section" aria-label="Advanced gold purity testing with German Karat Meter">
-        <div className="cash-section-media">
-          <picture>
-            <source media="(max-width: 860px)" srcSet="/images/cash-purity-testing-karat-meter-mobile.webp" />
-            <img src="/images/cash-purity-testing-karat-meter.webp" width="1600" height="900" loading="lazy"
-              alt="Advanced Gold Purity Testing with German Karat Meter. Understanding the purity of your jewellery is an important part of getting its correct valuation. At Bharat Gold Buyer, we use a professional Karat Meter to assess the gold content of your ornaments. You can observe the testing process and understand the results before accepting an offer. We evaluate old, broken and non-hallmarked gold jewellery with no obligation to sell. Professional purity testing, evaluation in your presence, free gold valuation. Illustrative testing equipment." />
-          </picture>
-          <a className="banner-hotlink cash-hotlink-tested" href="/contact" aria-label="Get Your Gold Tested"></a>
-          <a className="banner-hotlink cash-hotlink-learn-testing" href="/gold-purity-testing" aria-label="Learn About Gold Purity Testing"></a>
+      <section className="coded-sec coded-cream">
+        <div className="coded-wrap coded-split">
+          <div className="coded-copy">
+            <h2>Advanced <em>Gold Purity Testing</em> with German Karat Meter</h2>
+            <p>Understanding the purity of your jewellery is an important part of getting its correct valuation. At Bharat Gold Buyer, we use a professional Karat Meter to assess the gold content of your ornaments.</p>
+            <p>You can observe the testing process and understand the results before accepting an offer. We evaluate old, broken and non-hallmarked gold jewellery with no obligation to sell.</p>
+            <ul className="coded-iconlist">
+              <li><span>◎</span>Professional Purity Testing</li>
+              <li><span>👥</span>Evaluation in Your Presence</li>
+              <li><span>🏷</span>Free Gold Valuation</li>
+            </ul>
+            <div className="coded-actions"><a className="coded-btn" href="/contact">Get Your Gold Tested</a><a className="coded-link" href="/gold-purity-testing">Learn About Gold Purity Testing</a></div>
+          </div>
+          <figure className="coded-photo"><img src="/images/coded-s4.webp" width="764" height="754" loading="lazy" alt="Gold purity testing with a Karat Meter machine" /><figcaption>Illustrative testing equipment</figcaption></figure>
         </div>
       </section>
 
-      <section className="cash-section" aria-label="Sell your gold in 3 simple steps">
-        <div className="cash-section-media">
-          <picture>
-            <source media="(max-width: 860px)" srcSet="/images/cash-sell-gold-3-steps-mobile.webp" />
-            <img src="/images/cash-sell-gold-3-steps.webp" width="1600" height="900" loading="lazy"
-              alt="Sell Your Gold in 3 Simple Steps. From your first visit to receiving payment, we keep every step clear and convenient. Step 1: Visit Our Branch — bring your old gold jewellery and valid identification to our South Extension branch. Step 2: Testing and Valuation — we assess purity and net weight, then explain the offer based on prevailing market rates. Step 3: Receive Your Payment — accept the offer, complete the required verification and receive your payment." />
-          </picture>
-          <a className="banner-hotlink cash-hotlink-steps-valuation" href="/contact" aria-label="Get Free Gold Valuation"></a>
-          <a className="banner-hotlink cash-hotlink-steps-whatsapp" href={WA} target="_blank" rel="noreferrer" aria-label="WhatsApp Us"></a>
+      <section className="coded-sec coded-cream coded-steps-sec">
+        <div className="coded-wrap">
+          <h2 className="coded-center">Sell Your Gold in <em>3 Simple Steps</em></h2>
+          <p className="coded-sub coded-center">From your first visit to receiving payment, we keep every step clear and convenient.</p>
+          <div className="coded-grid3 coded-steps">
+            {STEPS.map(([num, img, alt, title, text]) => (
+              <article className="coded-step" key={num}>
+                <div className="coded-step-num">{num}</div>
+                <img src={`/images/${img}.webp`} width="500" height="332" loading="lazy" alt={alt} />
+                <h3>{title}</h3><p>{text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="coded-actions coded-center-actions">
+            <a className="coded-btn" href="/contact">Get Free Gold Valuation</a>
+            <a className="coded-btn coded-btn-wa" href={WA} target="_blank" rel="noreferrer">WhatsApp Us</a>
+          </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
