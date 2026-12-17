@@ -63,6 +63,9 @@ Base: https://www.bharatgoldbuyer.com
 | 57 | Best time to sell old gold | `/blog-best-time-to-sell-old-gold` |
 | 58 | Sell inherited gold jewellery (guide) | `/blog-sell-inherited-gold-jewellery` |
 | 59 | Gold purity tested without damaging jewellery / German Karat Meter testing | `/gold-purity-tested-without-damaging-jewellery` |
+| 60 | Things to know before selling old gold jewellery in Delhi (blog 8) | `/things-to-know-before-selling-old-gold-jewellery-delhi` |
+
+| 61 | Does old gold jewellery lose value after 20–30 years / old gold resale value | `/does-old-gold-jewellery-lose-value-after-20-30-years` |
 
 ## Notes
 - Every area page states plainly that Bharat Gold Buyer has **one branch only**
