@@ -112,8 +112,8 @@ export function BannerCalculator() {
   );
 }
 
-// Three user-supplied section images on the Cash Against Gold page (/sell-gold),
-// in order, below the top banner.
+// Five user-supplied section images on the Cash Against Gold page (/sell-gold),
+// in order, below the top banner. Preview approved by user 2026-12-17.
 export function CashGoldSections() {
   return (
     <>
@@ -152,6 +152,30 @@ export function CashGoldSections() {
         </div>
         <div className="cash-calc-mobile">
           <BannerCalculator />
+        </div>
+      </section>
+
+      <section className="cash-section" aria-label="Advanced gold purity testing with German Karat Meter">
+        <div className="cash-section-media">
+          <picture>
+            <source media="(max-width: 860px)" srcSet="/images/cash-purity-testing-karat-meter-mobile.webp" />
+            <img src="/images/cash-purity-testing-karat-meter.webp" width="1600" height="900" loading="lazy"
+              alt="Advanced Gold Purity Testing with German Karat Meter. Understanding the purity of your jewellery is an important part of getting its correct valuation. At Bharat Gold Buyer, we use a professional Karat Meter to assess the gold content of your ornaments. You can observe the testing process and understand the results before accepting an offer. We evaluate old, broken and non-hallmarked gold jewellery with no obligation to sell. Professional purity testing, evaluation in your presence, free gold valuation. Illustrative testing equipment." />
+          </picture>
+          <a className="banner-hotlink cash-hotlink-tested" href="/contact" aria-label="Get Your Gold Tested"></a>
+          <a className="banner-hotlink cash-hotlink-learn-testing" href="/gold-purity-testing" aria-label="Learn About Gold Purity Testing"></a>
+        </div>
+      </section>
+
+      <section className="cash-section" aria-label="Sell your gold in 3 simple steps">
+        <div className="cash-section-media">
+          <picture>
+            <source media="(max-width: 860px)" srcSet="/images/cash-sell-gold-3-steps-mobile.webp" />
+            <img src="/images/cash-sell-gold-3-steps.webp" width="1600" height="900" loading="lazy"
+              alt="Sell Your Gold in 3 Simple Steps. From your first visit to receiving payment, we keep every step clear and convenient. Step 1: Visit Our Branch — bring your old gold jewellery and valid identification to our South Extension branch. Step 2: Testing and Valuation — we assess purity and net weight, then explain the offer based on prevailing market rates. Step 3: Receive Your Payment — accept the offer, complete the required verification and receive your payment." />
+          </picture>
+          <a className="banner-hotlink cash-hotlink-steps-valuation" href="/contact" aria-label="Get Free Gold Valuation"></a>
+          <a className="banner-hotlink cash-hotlink-steps-whatsapp" href={WA} target="_blank" rel="noreferrer" aria-label="WhatsApp Us"></a>
         </div>
       </section>
     </>

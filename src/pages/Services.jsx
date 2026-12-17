@@ -3,12 +3,14 @@ import { PHONE, PHONE_D } from "../config.js";
 import { ServicePage } from "../components/Layouts.jsx";
 import { Crumbs, FaqBlock, ProcessSteps } from "../components/Blocks.jsx";
 import { CORE_FAQS as F } from "../data/core.js";
+import { CashGoldSections } from "../components/BannerSections.jsx";
 
 const svc = (name, slug) => [["Home", ""], ["What We Buy", "what-we-buy"], [name, null]];
 function make(props) { return function Page() { return <ServicePage crumbItems={svc(props.cname, props.slug)} {...props} />; }; }
 
 export const SellGoldPage = make({
   cname: "Cash Against Gold", slug: "sell-gold", faqPrefix: "sg",
+  extraAfterHero: <CashGoldSections />,
   h1: "Cash Against Gold in Delhi — Sell Gold at Our South Extension Branch",
   intro: "Get instant cash for your gold jewellery, ornaments and gold items — tested on a German Karat Meter in front of you and valued at the day's market rate.",
   bullets: ["Gold jewellery — rings, chains, bangles, necklaces, earrings", "Old, broken or out-of-fashion gold jewellery", "Gold with or without hallmark, with or without bill", "Gold coins and bars (see also our coins page)"],
