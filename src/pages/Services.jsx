@@ -9,19 +9,95 @@ const svc = (name, slug) => [["Home", ""], ["What We Buy", "what-we-buy"], [name
 function make(props) { return function Page() { return <ServicePage crumbItems={svc(props.cname, props.slug)} {...props} />; }; }
 
 export const SellGoldPage = make({
-  cname: "Cash Against Gold", slug: "sell-gold", faqPrefix: "sg",
+//   cname: "Cash Against Gold", slug: "sell-gold", faqPrefix: "sg",
+//   extraAfterHero: <CashGoldSections />,
+//   h1: "Cash Against Gold in Delhi — Sell Gold at Our South Extension Branch",
+//   intro: "Get instant cash for your gold jewellery, ornaments and gold items — tested on a German Karat Meter in front of you and valued at the day's market rate.",
+//   bullets: ["Gold jewellery — rings, chains, bangles, necklaces, earrings", "Old, broken or out-of-fashion gold jewellery", "Gold with or without hallmark, with or without bill", "Gold coins and bars (see also our coins page)"],
+//   detailH2: "Sell Gold for Cash in South Delhi — Transparently",
+//   paras: [
+//     "Bharat Gold Buyer buys gold jewellery at our single branch in Wazir Nagar, South Extension. The process is built so you never have to take our word for anything: your gold is tested on a <strong>German Karat Meter</strong> in front of you, the purity shows on screen, the item is weighed at the counter, and the value is calculated from the day's market rate with the full working explained.",
+//     "We accept gold of every purity and condition — hallmarked or not, with a bill or without one, new, old or broken. Set diamonds are evaluated separately and added to the gold value; stones and non-gold parts are explained openly rather than buried in a deduction.",
+//     "When you accept the offer, payment is made in the same visit by <strong>cash, cheque or bank transfer</strong>, with proper documentation and a receipt. Testing and valuation are free, and there is no obligation to sell — if the figure doesn't suit you, you take your gold back.",
+//     'New to selling? Read <a href="/where-to-sell-gold">how and where to sell gold</a>, or check <a href="/gold-rate-today">how today\'s rate decides your payout</a> before you visit.',
+//   ],
+//   faqs: [F[1], F[2], F[4], F[3]],
+// });
+  cname: "Cash Against Gold",
+  slug: "cash-against-gold",
+  faqPrefix: "cag",
   extraAfterHero: <CashGoldSections />,
-  h1: "Cash Against Gold in Delhi — Sell Gold at Our South Extension Branch",
-  intro: "Get instant cash for your gold jewellery, ornaments and gold items — tested on a German Karat Meter in front of you and valued at the day's market rate.",
-  bullets: ["Gold jewellery — rings, chains, bangles, necklaces, earrings", "Old, broken or out-of-fashion gold jewellery", "Gold with or without hallmark, with or without bill", "Gold coins and bars (see also our coins page)"],
-  detailH2: "Sell Gold for Cash in South Delhi — Transparently",
-  paras: [
-    "Bharat Gold Buyer buys gold jewellery at our single branch in Wazir Nagar, South Extension. The process is built so you never have to take our word for anything: your gold is tested on a <strong>German Karat Meter</strong> in front of you, the purity shows on screen, the item is weighed at the counter, and the value is calculated from the day's market rate with the full working explained.",
-    "We accept gold of every purity and condition — hallmarked or not, with a bill or without one, new, old or broken. Set diamonds are evaluated separately and added to the gold value; stones and non-gold parts are explained openly rather than buried in a deduction.",
-    "When you accept the offer, payment is made in the same visit by <strong>cash, cheque or bank transfer</strong>, with proper documentation and a receipt. Testing and valuation are free, and there is no obligation to sell — if the figure doesn't suit you, you take your gold back.",
-    'New to selling? Read <a href="/where-to-sell-gold">how and where to sell gold</a>, or check <a href="/gold-rate-today">how today\'s rate decides your payout</a> before you visit.',
+
+  h1: "Get Cash Against Gold in Delhi with Bharat Gold Buyer",
+
+  intro: "If you have old jewellery sitting unused in a locker, selling it can help you access its financial value. Whether it is a necklace, unwanted bangles or inherited ornaments, understanding what your gold is worth is the first step before selling.",
+
+  bullets: [
+    "Old jewellery sitting unused in your locker",
+    "Necklaces, unwanted bangles and inherited ornaments",
+    "Sell jewellery outright without taking a loan",
+    "Gold purity testing using a German Karat Meter",
+    "Old, broken or damaged gold jewellery",
+    "Unhallmarked jewellery and ornaments without purchase invoices",
+    "Gold coins and bars for evaluation",
+    "Free gold valuation with no obligation to sell",
+    "Cash, cheque and bank transfer payment options"
   ],
-  faqs: [F[1], F[2], F[4], F[3]],
+
+  detailH2: "Sell Your Gold Without Taking a Loan",
+
+  paras: [
+    "At <strong>Bharat Gold Buyer</strong>, we offer cash against gold services at our South Extension branch in New Delhi. Our team evaluates your jewellery, explains the purchase offer and helps you understand your payment options. You can request a valuation even if you are not yet sure whether you want to sell.",
+
+    "Our <strong>cash against gold in Delhi</strong> service is designed for customers who wish to sell jewellery outright rather than borrow against it. While a gold loan involves pledging jewellery as security and repaying the borrowed amount, an outright sale transfers ownership of your gold in exchange for an agreed payment.",
+
+    "If you no longer wish to keep ornaments, you can bring them for an assessment without committing to a sale. There are no loan instalments associated with an outright purchase."
+  ],
+
+  sections: [
+    {
+      h2: "How Do We Determine the Value of Your Gold?",
+      paras: [
+        "The resale value of jewellery depends primarily on its tested gold purity, net gold-bearing metal weight and applicable buying rate. The purchase price may include making charges and decorative components that are not necessarily recovered when selling.",
+
+        'At Bharat Gold Buyer, we use a German Karat Meter for <a href="https://www.bharatgoldbuyer.com/gold-purity-testing">gold purity testing</a>. We explain the evaluation and the factors affecting your offer before you decide to proceed. You can also check our <a href="https://www.bharatgoldbuyer.com/gold-rate-today">gold rate today</a> page to understand market prices. The actual purchase amount depends on the assessment and any applicable deductions.'
+      ]
+    },
+    {
+      h2: "Sell Old, Broken or Unhallmarked Gold Jewellery",
+      paras: [
+        'You do not need to have a complete jewellery set or ornaments in perfect condition. Customers looking to <a href="https://www.bharatgoldbuyer.com/sell-old-gold">sell old gold jewellery</a> can bring necklaces, earrings, rings, bangles, gold coins and bars for evaluation. We also assess damaged ornaments, so you can <a href="https://www.bharatgoldbuyer.com/sell-broken-gold">sell broken gold jewellery</a> without repairing it first.',
+
+        "Older jewellery may not have a modern hallmark or purchase invoice. Its gold content can still be assessed. If you have inherited or unhallmarked ornaments, contact us to discuss the documentation needed. Purchase remains subject to identity and ownership verification."
+      ]
+    },
+
+    {
+      h2: "Why Choose Bharat Gold Buyer for Cash Against Gold?",
+      paras: [
+        "Selling jewellery should be a straightforward and transparent experience. We offer <strong>free purity testing</strong> and explain how the purchase offer is determined, allowing you to ask questions before making your decision.",
+
+        "Once you accept the offer and complete the verification, payment can be arranged during the visit. We provide cash, cheque and bank transfer options, subject to applicable transaction requirements. There is no obligation to sell if the offer does not meet your expectations."
+      ]
+    },
+
+    {
+      h2: "Looking for Cash Against Gold Near You in South Delhi?",
+      paras: [
+        'If you are searching for a <a href="https://www.bharatgoldbuyer.com/where-to-sell-gold">professional place to sell gold</a>, Bharat Gold Buyer is located in South Extension Part I, New Delhi. Our branch welcomes customers from Lajpat Nagar, Defence Colony, Greater Kailash, Hauz Khas, Green Park, Kotla Mubarakpur and surrounding areas.',
+
+        'Whether you want to <strong>sell gold for cash in Delhi</strong> or find out the value of jewellery you no longer wear, our team is here to help. You can discuss purity, pricing and payment before deciding which items you wish to sell. Visit Bharat Gold Buyer for a <a href="https://www.bharatgoldbuyer.com/gold-valuation">free gold valuation</a> and make your decision with confidence.',
+
+        "<strong>Bharat Gold Buyer – Sona Lao, Paise Pao.</strong>",
+
+        "<strong>Call or WhatsApp:</strong> +91 9990780499",
+
+        "<strong>Visit our branch:</strong> South Extension Part I, New Delhi."
+      ]
+    }
+  ],
+
+  faqs: []
 });
 
 export const CashForGoldPage = make({

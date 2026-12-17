@@ -4,34 +4,145 @@ import {
   Crumbs, FaqBlock, ProcessSteps, AreasSection, ServicesSection, ServiceHero, EmptyState,
 } from "./Blocks.jsx";
 
+// export function ServicePage({
+//   crumbItems, h1, intro, bullets, detailH2, paras, faqs, faqPrefix, extraAfterParas = null, formOptions, extraAfterHero = null,
+// }) {
+//   return (
+//     <>
+// <ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} sellGold={faqPrefix === "sg"} />
+//       {extraAfterHero}
+//       <section className="sec">
+//         <div className="ctr">
+//           <Crumbs items={crumbItems} />
+//           <div className="content-page">
+//             <h2>{detailH2}</h2>
+//             {paras.map((p, i) => (<p key={i} dangerouslySetInnerHTML={{ __html: p }} />))}
+//             {extraAfterParas}
+//             <h2>What We Accept</h2>
+//             <ul className="sell-bullets">
+//               {bullets.map((b, i) => (<li key={i}><span className="dot"></span>{b}</li>))}
+//             </ul>
+//           </div>
+//         </div>
+//       </section>
+//       <section className="sec sec-gold-bg">
+//         <div className="ctr">
+//           <div className="eyebrow">How It Works</div>
+//           <h2 className="sec-title">How to Sell Your Gold in 3 Easy Steps</h2>
+//           <ProcessSteps />
+//         </div>
+//       </section>
+//       <section className="sec">
+//         <div className="ctr">
+//           <div className="eyebrow">FAQs</div>
+//           <h2 className="sec-title">Common Questions</h2>
+//           <FaqBlock faqs={faqs} prefix={faqPrefix || "svc"} />
+//         </div>
+//       </section>
+//       <AreasSection />
+//     </>
+//   );
+// }
+
 export function ServicePage({
-  crumbItems, h1, intro, bullets, detailH2, paras, faqs, faqPrefix, extraAfterParas = null, formOptions, extraAfterHero = null,
+  crumbItems,
+  h1,
+  intro,
+  bullets,
+  detailH2,
+  paras = [],
+  sections = [],
+  faqs,
+  faqPrefix,
+  extraAfterParas = null,
+  formOptions,
+  extraAfterHero = null,
 }) {
   return (
     <>
-<ServiceHero h1={h1} intro={intro} bullets={bullets} formOptions={formOptions} sellGold={faqPrefix === "sg"} />
+      <ServiceHero
+        h1={h1}
+        intro={intro}
+        bullets={bullets}
+        formOptions={formOptions}
+        sellGold={faqPrefix === "sg" || faqPrefix === "cag"}
+      />
+
       {extraAfterHero}
+
       <section className="sec">
         <div className="ctr">
           <Crumbs items={crumbItems} />
+
           <div className="content-page">
-            <h2>{detailH2}</h2>
-            {paras.map((p, i) => (<p key={i} dangerouslySetInnerHTML={{ __html: p }} />))}
+
+            {/* Main Detail Section */}
+            {detailH2 ? <h2>{detailH2}</h2> : null}
+
+            {paras.map((p, i) => (
+              <p
+                key={`main-${i}`}
+                dangerouslySetInnerHTML={{ __html: p }}
+              />
+            ))}
+
+            {/* Additional Content Sections */}
+            {sections.map((s, i) => (
+              <React.Fragment key={`section-${i}`}>
+                <h2>{s.h2}</h2>
+
+                {(s.paras || []).map((p, j) => (
+                  <p
+                    key={j}
+                    dangerouslySetInnerHTML={{ __html: p }}
+                  />
+                ))}
+
+                {s.bullets ? (
+                  <ul>
+                    {s.bullets.map((b, j) => (
+                      <li
+                        key={j}
+                        dangerouslySetInnerHTML={{ __html: b }}
+                      />
+                    ))}
+                  </ul>
+                ) : null}
+
+                {s.table || null}
+              </React.Fragment>
+            ))}
+
             {extraAfterParas}
+
+            {/* What We Accept */}
             <h2>What We Accept</h2>
+
             <ul className="sell-bullets">
-              {bullets.map((b, i) => (<li key={i}><span className="dot"></span>{b}</li>))}
+              {bullets.map((b, i) => (
+                <li key={i}>
+                  <span className="dot"></span>
+                  {b}
+                </li>
+              ))}
             </ul>
+
           </div>
         </div>
       </section>
+
+      {/* How It Works */}
       <section className="sec sec-gold-bg">
         <div className="ctr">
           <div className="eyebrow">How It Works</div>
-          <h2 className="sec-title">How to Sell Your Gold in 3 Easy Steps</h2>
+          <h2 className="sec-title">
+            How to Sell Your Gold in 3 Easy Steps
+          </h2>
           <ProcessSteps />
         </div>
       </section>
+
+      {/* FAQs */}
       <section className="sec">
         <div className="ctr">
           <div className="eyebrow">FAQs</div>
@@ -39,10 +150,12 @@ export function ServicePage({
           <FaqBlock faqs={faqs} prefix={faqPrefix || "svc"} />
         </div>
       </section>
+
       <AreasSection />
     </>
   );
 }
+
 
 // Area page — honest framing: ONE branch in South Extension; this page is
 // for customers who travel from `area` to that branch.
