@@ -52,7 +52,7 @@ const R = (path, title, desc, element, schemas, extra = {}) => ({
 export const ROUTES = [
   R("/", "Gold Buyer in Delhi | Cash Against Gold, Silver & Diamonds — Bharat Gold Buyer, South Extension",
     "Sell gold, silver, diamonds & coins in Delhi at Bharat Gold Buyer, South Extension. Free German Karat Meter purity testing, transparent valuation & instant payment. Open 7 days — call +91 9990780499.",
-    <HomePage />, [faqLd(HOME_FAQS), bc([["Home", ""]])], { popup: true, priority: "1.0" }),
+    <HomePage />, [faqLd(HOME_FAQS), bc([["Home", ""]])], { popup: false, priority: "1.0" }), // hero already has quote form; popup covered it (preview 2026-12-18)
 
   R("/about", "About Us | Bharat Gold Buyer — Trusted Gold Buyer in South Extension, Delhi",
     "Bharat Gold Buyer at Wazir Nagar, South Extension buys gold, silver, diamonds & coins with German Karat Meter testing, transparent valuation and instant payment. Know who you're selling to.",

@@ -1200,3 +1200,13 @@ footer{background:var(--maroon2);border-top:none;}
     font-size: 16px;
   }
 }
+
+/* ===== Preview fix 2026-12-18: hero photo seam blend + gold line icons ===== */
+.coded-hero-photo{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
+.gold-icon{flex:0 0 auto;color:#c9920e}
+.coded-hero-strip-grid .gold-icon{width:26px;height:26px}
+.coded-points .gold-icon{width:30px;height:30px;color:#eab02e}
+.coded-iconlist .gold-icon{width:24px;height:24px;vertical-align:-6px;margin-right:10px}
+@media(max-width:860px){
+  .coded-hero-photo{-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+}

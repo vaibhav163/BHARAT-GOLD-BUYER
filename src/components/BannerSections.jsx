@@ -2,6 +2,27 @@ import React, { useState } from "react";
 import { WA, PHONE, PHONE_D } from "../config.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
 
+// Unified gold line icons (stroke=currentColor) — replaces mixed emoji (preview 2026-12-18)
+const ICON_PATHS = {
+  shield: "M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z M9 12l2 2 4-4",
+  scale: "M12 4v16 M6 20h12 M12 7H5m7 0h7 M5 7l-2.5 6a3.5 3.5 0 0 0 5 0L5 7zm14 0l-2.5 6a3.5 3.5 0 0 0 5 0L19 7z",
+  bolt: "M13 2L4 14h6l-1 8 9-12h-6l1-8z",
+  calendar: "M4 6h16v14H4z M4 10h16 M8 3v4 M16 3v4 M8 15h3",
+  gem: "M6 3h12l3 5-9 13L3 8l3-5z M3 8h18 M12 21L8.5 8 12 3l3.5 5L12 21",
+  chart: "M4 20V6 M4 20h16 M7 15l4-5 3 3 5-7 M15 6h4v4",
+  target: "M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0-16 0 M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0 M12 12h.01",
+  users: "M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c.8-3 2.8-4.5 5.5-4.5S12.7 17 13.5 20 M16 4.6a3.5 3.5 0 0 1 0 6.8 M17.5 15.7c2 .4 3.5 1.8 4 4.3",
+  tag: "M3 3h8l10 10-8 8L3 11V3z M7.5 7.5h.01",
+};
+export function GoldIcon({ name }) {
+  return (
+    <svg className="gold-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+      strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d={ICON_PATHS[name]} />
+    </svg>
+  );
+}
+
 // Homepage top banner (user-supplied image) with a REAL working quote form
 // overlaid exactly over the form baked into the image, plus real links over
 // the baked buttons. Mobile uses a cropped banner (heading + jewellery,
@@ -64,10 +85,10 @@ export function HomeBanner() {
       </div>
       <div className="coded-hero-strip">
         <div className="coded-wrap coded-hero-strip-grid">
-          <div><span aria-hidden="true">🛡</span>Free Purity Testing</div>
-          <div><span aria-hidden="true">⚖</span>Transparent Valuation</div>
-          <div><span aria-hidden="true">⚡</span>Instant Payment Options</div>
-          <div><span aria-hidden="true">📅</span>Open All 7 Days</div>
+          <div><GoldIcon name="shield" />Free Purity Testing</div>
+          <div><GoldIcon name="scale" />Transparent Valuation</div>
+          <div><GoldIcon name="bolt" />Instant Payment Options</div>
+          <div><GoldIcon name="calendar" />Open All 7 Days</div>
         </div>
       </div>
     </section>
@@ -176,9 +197,9 @@ export function CashGoldSections() {
             <h2>How Do We Determine the <em>Value of Your Gold?</em></h2>
             <p>Your gold is valued according to its actual purity, net weight and the prevailing market rate. We explain the calculation before you decide to sell.</p>
             <div className="coded-points">
-              <div><span aria-hidden="true">◆</span><div><h3>Gold Purity</h3><p>Professional testing establishes the gold content.</p></div></div>
-              <div><span aria-hidden="true">⚖</span><div><h3>Net Gold Weight</h3><p>Stones and other non-gold components are considered separately.</p></div></div>
-              <div><span aria-hidden="true">↗</span><div><h3>Current Gold Rate</h3><p>Valuation reflects the applicable market rate.</p></div></div>
+              <div><GoldIcon name="gem" /><div><h3>Gold Purity</h3><p>Professional testing establishes the gold content.</p></div></div>
+              <div><GoldIcon name="scale" /><div><h3>Net Gold Weight</h3><p>Stones and other non-gold components are considered separately.</p></div></div>
+              <div><GoldIcon name="chart" /><div><h3>Current Gold Rate</h3><p>Valuation reflects the applicable market rate.</p></div></div>
             </div>
           </div>
           <BannerCalculator />
@@ -192,9 +213,9 @@ export function CashGoldSections() {
             <p>Understanding the purity of your jewellery is an important part of getting its correct valuation. At Bharat Gold Buyer, we use a professional Karat Meter to assess the gold content of your ornaments.</p>
             <p>You can observe the testing process and understand the results before accepting an offer. We evaluate old, broken and non-hallmarked gold jewellery with no obligation to sell.</p>
             <ul className="coded-iconlist">
-              <li><span>◎</span>Professional Purity Testing</li>
-              <li><span>👥</span>Evaluation in Your Presence</li>
-              <li><span>🏷</span>Free Gold Valuation</li>
+              <li><GoldIcon name="target" />Professional Purity Testing</li>
+              <li><GoldIcon name="users" />Evaluation in Your Presence</li>
+              <li><GoldIcon name="tag" />Free Gold Valuation</li>
             </ul>
             <div className="coded-actions"><a className="coded-btn" href="/contact">Get Your Gold Tested</a><a className="coded-link" href="/gold-purity-testing">Learn About Gold Purity Testing</a></div>
           </div>

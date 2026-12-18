@@ -57,6 +57,7 @@ export function ServicePage({
   extraAfterParas = null,
   formOptions,
   extraAfterHero = null,
+  hideLegacyBelow = false,
 }) {
   return (
     <>
@@ -72,7 +73,7 @@ export function ServicePage({
 
       <section className="sec">
         <div className="ctr">
-          <Crumbs items={crumbItems} />
+          {hideLegacyBelow ? null : <Crumbs items={crumbItems} />}
 
           <div className="content-page">
 
@@ -115,41 +116,38 @@ export function ServicePage({
 
             {extraAfterParas}
 
-            {/* What We Accept */}
+            {hideLegacyBelow ? null : (<>
             <h2>What We Accept</h2>
-
             <ul className="sell-bullets">
               {bullets.map((b, i) => (
-                <li key={i}>
-                  <span className="dot"></span>
-                  {b}
-                </li>
+                <li key={i}><span className="dot"></span>{b}</li>
               ))}
             </ul>
+            </>)}
 
           </div>
         </div>
       </section>
 
-      {/* How It Works */}
-      {/* <section className="sec sec-gold-bg">
+      {hideLegacyBelow ? null : (
+      <section className="sec sec-gold-bg">
         <div className="ctr">
           <div className="eyebrow">How It Works</div>
-          <h2 className="sec-title">
-            How to Sell Your Gold in 3 Easy Steps
-          </h2>
+          <h2 className="sec-title">How to Sell Your Gold in 3 Easy Steps</h2>
           <ProcessSteps />
         </div>
-      </section> */}
+      </section>
+      )}
 
-      {/* FAQs */}
-      {/* <section className="sec">
+      {faqs && faqs.length ? (
+      <section className="sec">
         <div className="ctr">
           <div className="eyebrow">FAQs</div>
           <h2 className="sec-title">Common Questions</h2>
           <FaqBlock faqs={faqs} prefix={faqPrefix || "svc"} />
         </div>
-      </section> */}
+      </section>
+      ) : null}
 
       <AreasSection />
     </>

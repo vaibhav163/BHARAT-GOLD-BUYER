@@ -26,7 +26,7 @@ export const SellGoldPage = make({
   cname: "Cash Against Gold",
   slug: "cash-against-gold",
   faqPrefix: "cag",
-  extraAfterHero: <CashGoldSections />,
+  extraAfterHero: <CashGoldSections />, hideLegacyBelow: true, // coded sections replace duplicate What We Accept/steps; user paras/sections kept
 
   h1: "Get Cash Against Gold in Delhi with Bharat Gold Buyer",
 
@@ -97,7 +97,7 @@ export const SellGoldPage = make({
     }
   ],
 
-  faqs: []
+  faqs: [F[1], F[2], F[4], F[3]]
 });
 
 export const CashForGoldPage = make({
