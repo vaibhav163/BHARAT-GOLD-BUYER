@@ -3,10 +3,19 @@ import { PHONE, PHONE_D } from "../config.js";
 import { ServicePage } from "../components/Layouts.jsx";
 import { Crumbs, FaqBlock, ProcessSteps } from "../components/Blocks.jsx";
 import { CORE_FAQS as F } from "../data/core.js";
-import { CashGoldSections } from "../components/BannerSections.jsx";
+import { CashGoldSections, ServiceSections } from "../components/BannerSections.jsx";
+import { PAGE_TREATMENT } from "../data/servicePages.jsx";
+import { ServiceHero, AreasSection } from "../components/Blocks.jsx";
 
 const svc = (name, slug) => [["Home", ""], ["What We Buy", "what-we-buy"], [name, null]];
 function make(props) { return function Page() { return <ServicePage crumbItems={svc(props.cname, props.slug)} {...props} />; }; }
+
+// /sell-gold design treatment (special hero + coded sections + no legacy
+// duplicates), content per page from data/servicePages.jsx.
+const treated = (slug) => {
+  const t = PAGE_TREATMENT[slug];
+  return { hero: t.hero, formOptions: t.formOptions, extraAfterHero: <ServiceSections config={t.sections} />, hideLegacyBelow: true };
+};
 
 export const SellGoldPage = make({
 //   cname: "Cash Against Gold", slug: "sell-gold", faqPrefix: "sg",
@@ -102,6 +111,7 @@ export const SellGoldPage = make({
 
 export const CashForGoldPage = make({
   cname: "Cash for Gold", slug: "cash-for-gold", faqPrefix: "cfg",
+  ...treated("cash-for-gold"),
   h1: "Cash for Gold in Delhi — Transparent Evaluation, Instant Payment",
   intro: "Cash for gold with the evaluation done in front of you: German Karat Meter purity on screen, counter weighing, the day's rate, and payment in the same visit.",
   bullets: ["All gold jewellery and ornaments", "Broken chains, single earrings and damaged pieces", "Old and inherited gold, with or without bill", "Scrap gold and loose gold pieces"],
@@ -111,11 +121,17 @@ export const CashForGoldPage = make({
     "There are no charges for testing or evaluation and no obligation to sell. If you accept, choose how you are paid: <strong>cash, cheque or bank transfer</strong>, completed in the same visit with a proper receipt.",
     "Because rates move daily, the honest way to compare buyers is the final payable amount on the same day. Get our figure — free — and compare it. We are comfortable with that comparison because every number behind it is shown to you.",
   ],
+  sections: [
+    { h2: "What We Accept for Cash", paras: ["All gold jewellery and ornaments, broken chains, single earrings, damaged pieces, old and inherited gold with or without a bill, and scrap gold and loose gold pieces. If it contains gold, it can be tested and valued — there is no minimum quantity and no condition requirement."], bullets: ["Gold jewellery — rings, chains, bangles, necklaces, earrings", "Broken, damaged and single unmatched pieces", "Old and inherited gold, hallmarked or not", "Scrap gold, findings and loose pieces"] },
+    { h2: "Documents You Need", paras: ["One valid government photo ID — Aadhaar, PAN, driving licence or passport — and a PAN card if the transaction is ₹2 lakh or above. Purchase bills are helpful if you have them, but most sellers don't, and that is normal: the machine test, not the paperwork, decides purity and value."] },
+    { h2: "Cash, Cheque or Transfer — Which to Choose?", paras: ["Cash at the counter suits smaller sales. For larger amounts, a bank transfer initiated in front of you is the safer carry, and a cheque is available if you prefer it. Every mode comes with proper documentation and a receipt recording the items, tested purity, weight and amount paid."] },
+  ],
   faqs: [F[2], F[3], F[4], F[9]],
 });
 
 export const SellOldGoldPage = make({
   cname: "Sell Old Gold", slug: "sell-old-gold", faqPrefix: "sog",
+  ...treated("sell-old-gold"),
   h1: "Sell Old Gold Jewellery for Cash in Delhi",
   intro: "Old gold jewellery buyer in South Delhi — old, inherited and out-of-fashion gold valued by tested purity and weight, not by age. With or without bill.",
   bullets: ["Old and inherited gold jewellery of any age", "Out-of-fashion designs you no longer wear", "Old gold with or without hallmark or bill", "Single pieces and complete family sets"],
@@ -126,6 +142,11 @@ export const SellOldGoldPage = make({
     "If your old jewellery has stones, the gold is tested and weighed, set diamonds are evaluated separately and included, and we show you how each part was treated before you decide.",
     'If the pieces came to you from a parent or grandparent, our <a href="/sell-inherited-gold">sell inherited gold</a> page covers the documents and family-consent points specific to inherited jewellery.',
   ],
+  sections: [
+    { h2: "Old Gold With Stones and Enamel", paras: ["Old sets often mix gold with stones, beads and enamel. The gold is tested and weighed, set diamonds are evaluated separately and added to the figure, and non-gold parts are explained openly rather than buried in a deduction. You see how each part of the piece was treated before you decide."] },
+    { h2: "Documents for Old and Inherited Gold", paras: ["One valid photo ID is enough for most sales, with PAN for transactions of ₹2 lakh and above. Inherited pieces need no purchase bill. If the gold belongs to several family members, we recommend the family agrees on the sale before you visit — our <a href=\"/sell-inherited-gold\">sell inherited gold</a> page covers the family-consent points in detail."] },
+    { h2: "Why Sellers Choose Our Counter", paras: ["Free German Karat Meter testing in front of you, the day's market rate stated openly, the calculation explained line by line, and payment in the same visit by cash, cheque or bank transfer. If the figure doesn't suit you, your gold goes home with you — there is no obligation to sell."] },
+  ],
   faqs: [
     ["Can I sell old gold without a purchase bill?", "Yes. Most old and inherited gold has no bill. You only need one valid photo ID (Aadhaar, Voter ID, Driving Licence or Passport) — and PAN for transactions of ₹2 lakh and above. Value is decided by tested purity and weight, not paperwork."],
     ["Is old gold paid less than new gold?", "No. Gold is paid by weight and purity, not by age. An old 22K piece earns the same per-gram rate as a new 22K piece."],
@@ -134,6 +155,7 @@ export const SellOldGoldPage = make({
 
 export const SellSilverPage = make({
   cname: "Cash For Silver", slug: "sell-silver", faqPrefix: "ss",
+  ...treated("sell-silver"),
   h1: "Cash For Silver in Delhi — Sell Silver at Our South Extension Branch",
   intro: "Convert your silver jewellery and items into immediate cash — weighed in front of you, valued at the day's silver rate, paid in the same visit.",
   bullets: ["Silver jewellery — bangles, chains, anklets, rings", "Silver utensils, plates, bowls and pooja articles", "Silver coins and gift items", "Tarnished or blackened silver (tarnish does not reduce value)"],
@@ -144,6 +166,11 @@ export const SellSilverPage = make({
     "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free and carry no obligation.",
     'For a fuller guide to choosing a buyer and checking purity grades, see our <a href="/silver-buyer-in-delhi">silver buyer in Delhi</a> page.',
   ],
+  sections: [
+    { h2: "Silver Purity Grades, Explained", paras: ["Silver is graded by content: <strong>999</strong> is fine silver, <strong>925</strong> is sterling, and traditional household silver is often <strong>900</strong> or <strong>800</strong> grade. The grade decides the per-gram figure, so we check it at the counter and tell you which grade your item was valued at — a sterling piece and a lower-grade article are never priced as if they were the same."] },
+    { h2: "Utensils, Pooja Articles and Complete Sets", paras: ["Glasses, plates, bowls, lamps, idols and complete pooja sets are weighed piece by piece so you can follow every figure. Gift items and presentation silver are accepted in the same way. Tarnish and blackening change nothing — the silver underneath is what you are paid for."] },
+    { h2: "Documents and Payment", paras: ["One valid photo ID, and PAN for transactions of ₹2 lakh and above. Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt. Testing and valuation are free and carry no obligation."] },
+  ],
   faqs: [
     ["Do you buy silver utensils and pooja articles?", "Yes — glasses, plates, bowls, lamps, idols and complete pooja sets are all accepted and valued by weight and purity."],
     ["Does tarnished or blackened silver fetch less?", "No. Tarnish is only surface oxidation; the silver content is unchanged, and that is what you are paid for."],
@@ -152,6 +179,7 @@ export const SellSilverPage = make({
 
 export const SellDiamondsPage = make({
   cname: "Cash For Diamond", slug: "sell-diamonds", faqPrefix: "sd",
+  ...treated("sell-diamonds"),
   h1: "Cash For Diamond in Delhi — Sell Diamond Jewellery in South Extension",
   intro: "Fair rates for diamond jewellery and gemstones — diamonds evaluated carefully by trained staff, and the gold setting valued separately and added.",
   bullets: ["Diamond rings and solitaires", "Diamond earrings, pendants and bracelets", "Set diamond jewellery of all kinds", "Certified and uncertified diamonds"],
@@ -162,6 +190,11 @@ export const SellDiamondsPage = make({
     "When you accept, payment is made in the same visit by cash, cheque or bank transfer, with proper documentation. Evaluation is free and there is no obligation to sell.",
     'See also our <a href="/diamond-buyer-in-delhi">diamond buyer in Delhi</a> page for how the 4Cs and resale evaluation work in practice.',
   ],
+  sections: [
+    { h2: "The 4Cs in Plain Words", paras: ["<strong>Cut</strong> is how well the stone returns light, <strong>colour</strong> how white it is, <strong>clarity</strong> how clean it is inside, and <strong>carat</strong> its weight. Together with current demand for that grade and size, they decide resale value. Our staff explain the grading of your stone in these terms before any figure is finalised."] },
+    { h2: "Certified vs Uncertified Diamonds", paras: ["A certificate makes grading quicker to confirm, but an uncertified diamond is still graded on the same 4Cs by our staff and valued on the stone itself. Bring the certificate if you have one; its absence never blocks an evaluation."] },
+    { h2: "The Setting Is Never Ignored", paras: ["The gold or platinum setting is tested on the German Karat Meter, weighed separately, and its value is <strong>added</strong> to the diamond figure. Both numbers are shown to you, and payment — cash, cheque or bank transfer — is completed in the same visit with proper documentation."] },
+  ],
   faqs: [
     ["Do I need a certificate to sell my diamond?", "No. A certificate helps, but our staff can evaluate uncertified diamonds as well and will explain the grading to you."],
     ["Is the gold in my diamond ring paid for separately?", "Yes. The diamond and the gold setting are valued separately and both are included in your offer."],
@@ -170,6 +203,7 @@ export const SellDiamondsPage = make({
 
 export const SellCoinsPage = make({
   cname: "Sell Gold & Silver Coins", slug: "sell-coins", faqPrefix: "sc",
+  ...treated("sell-coins"),
   h1: "Sell Gold & Silver Coins in Delhi — Coin Buyer in South Extension",
   intro: "Fair prices for collectible and investment coins — gold and silver coins and bars valued by weight, tested purity and the day's market rate.",
   bullets: ["Gold coins — bank, investment, temple and commemorative", "Silver coins of all kinds", "Gold and silver bars", "Coins with or without original packing or bill"],
@@ -180,6 +214,11 @@ export const SellCoinsPage = make({
     "Payment is made in the same visit by cash, cheque or bank transfer once you accept, with a proper receipt.",
     'Searching specifically for a coin buyer? See our dedicated <a href="/gold-coin-buyer-in-delhi">gold coin buyer in Delhi</a> page for how bank, temple and commemorative coins are graded and paid.',
   ],
+  sections: [
+    { h2: "Bank, Temple and Commemorative Coins", paras: ["Bank and investment coins are usually struck at 24K (99.9%) or 22K (91.6%). Temple and commemorative coins are valued on their metal content in exactly the same way. We pay for the gold or silver itself — weight and tested purity at the day's rate — not for packaging or branding."] },
+    { h2: "Sealed Packing vs Loose Coins", paras: ["Sealed packing and purchase bills help confirm what a coin is, but loose coins and bars are accepted in exactly the same way after the free purity test. There is no minimum quantity — a single small coin is tested and valued the same way as a full collection."] },
+    { h2: "Plated Coins — the Honest Answer", paras: ["Plated coins carry negligible precious-metal content, so they carry little or no metal value. We will test the coin free and tell you honestly what it is. If it is solid gold or silver, you are paid for the full tested content at the day's rate."] },
+  ],
   faqs: [
     ["Do you buy coins and bars without the original bill or packing?", "Yes. Sealed packing and bills help, but loose coins and bars are accepted after a free purity test."],
     ["Are plated coins accepted?", "Plated coins have negligible precious-metal content, so they carry little or no metal value. We will test the coin free and tell you honestly what it is."],
@@ -188,6 +227,7 @@ export const SellCoinsPage = make({
 
 export const ReleasePledgedGoldPage = make({
   cname: "Release Pledged Gold", slug: "release-pledged-gold", faqPrefix: "rpg",
+  ...treated("release-pledged-gold"),
   h1: "Release Pledged Gold in Delhi — Settle Your Gold Loan and Keep the Difference",
   intro: "Gold pledged in a bank, NBFC or with a financier? We help you release pledged gold in Delhi, settle the loan and keep the difference.",
   bullets: ["Gold pledged with banks and NBFCs", "Gold pledged with local financiers", "Loan receipt / pawn ticket cases", "Full settlement help at our South Extension branch"],
@@ -196,6 +236,11 @@ export const ReleasePledgedGoldPage = make({
     "When gold sits in a loan, interest keeps growing while the gold earns nothing. If the gold's value today is more than the loan dues, releasing it and selling it can leave you with money in hand instead of a growing liability — and stop the risk of losing the gold entirely if the loan goes unpaid.",
     "The process is straightforward: bring your <strong>loan receipt or pawn ticket</strong> and one photo ID. We calculate the gold's value at the day's rate, go with the settlement figure the lender confirms, help you settle and release the gold, and buy it from you — you keep the difference between the value and the dues.",
     "If the loan amount turns out to be more than the gold's value, releasing may not benefit you, and we will tell you that clearly. There is no charge for the valuation or the advice, and no obligation. Please note: we help you settle a loan you already have — <strong>we do not offer loans or financial advice</strong>.",
+  ],
+  sections: [
+    { h2: "When Releasing Makes Sense — and When It Doesn't", paras: ["Releasing makes sense when the gold's value today comfortably exceeds the loan dues, so the difference reaches you instead of being eaten by growing interest. If the dues are close to or above the gold's value, releasing may not benefit you — and we will tell you that clearly, free of charge, before you commit to anything."] },
+    { h2: "Documents to Bring", paras: ["Your loan receipt or pawn ticket, one valid photo ID, and the lender's details. PAN is needed if the final transaction is ₹2 lakh or above. Call us first with the loan details and we will work out the indicative figures and plan the release around the lender's procedure."] },
+    { h2: "What We Don't Do", paras: ["We help you settle a gold loan you already have and buy the released gold. We do <strong>not</strong> offer loans, refinancing or financial advice, and we will never push a release that doesn't benefit you. There is no charge for the valuation or the advice, and no obligation."] },
   ],
   faqs: [
     ["What documents do I need to release pledged gold?", "Your loan receipt / pawn ticket, one valid photo ID, and the lender's details. PAN is needed if the final transaction is ₹2 lakh or above."],
@@ -206,6 +251,7 @@ export const ReleasePledgedGoldPage = make({
 
 export const ScrapGoldBuyerPage = make({
   cname: "Scrap Gold Buyer", slug: "scrap-gold-buyer", faqPrefix: "scrap",
+  ...treated("scrap-gold-buyer"),
   h1: "Scrap Gold Buyer in Delhi — Fair Scrap Gold Evaluation, On Screen",
   intro: "Scrap gold buying with on-screen German Karat Meter evaluation — broken bits, findings and workshop scrap valued by tested purity and weight at the day's rate.",
   bullets: ["Broken and damaged gold pieces of any kind", "Loose findings, clasps and odd gold bits", "Dental gold with gold content", "Mixed scrap — grouped and tested in front of you"],
@@ -214,6 +260,11 @@ export const ScrapGoldBuyerPage = make({
     "Scrap gold is priced by tested purity and weight at the day's market rate — the same formula as jewellery. There is no separate lower 'scrap rate' at our counter; the German Karat Meter reading decides, and you watch it happen.",
     "Mixed scrap is handled openly: we group similar pieces, test representative items from each group in front of you, and weigh each group. You see every reading and every weight before you accept anything.",
     "There is no minimum quantity. Small amounts are tested and valued the same way — free of charge and with no obligation to sell.",
+  ],
+  sections: [
+    { h2: "What Counts as Scrap Gold?", paras: ["Broken and damaged pieces, loose findings and clasps, odd gold bits, workshop scrap and dental gold with gold content. Mixed lots are welcome — similar pieces are grouped, representative items tested in front of you, and each group weighed separately so you see every reading."] },
+    { h2: "Dental Gold and Findings", paras: ["Dental gold is accepted if it has gold content; the Karat Meter reading shows the actual percentage and you are paid for what is really there. Small findings and clasps are weighed together by group — no quantity is too small to test."] },
+    { h2: "No Minimum, No Scrap Rate", paras: ["There is no minimum quantity and no separate lower 'scrap rate'. Scrap is priced by tested purity and weight at the day's market rate, exactly like jewellery — the reading decides, and you watch it happen."] },
   ],
   faqs: [
     ["How is scrap gold priced?", "By tested purity and weight, at the day's market rate — the same formula as jewellery. There is no separate lower 'scrap rate' at our counter; the Karat Meter reading decides."],
@@ -224,6 +275,7 @@ export const ScrapGoldBuyerPage = make({
 
 export const SellBrokenGoldPage = make({
   cname: "Sell Broken Gold", slug: "sell-broken-gold", faqPrefix: "sbg",
+  ...treated("sell-broken-gold"),
   h1: "Sell Broken Gold Jewellery in Delhi — Broken Jewellery Buyer",
   intro: "Sell broken gold jewellery for cash — broken chains, single earrings and damaged pieces valued by purity and weight, not by condition.",
   bullets: ["Broken chains, bangles and bracelets", "Single earrings and unmatched pieces", "Damaged rings and pendants", "Pieces with missing stones"],
@@ -232,6 +284,11 @@ export const SellBrokenGoldPage = make({
     "A broken chain contains exactly as much gold as it did the day before it broke. At Bharat Gold Buyer, broken gold is paid by <strong>tested purity and weight</strong> — the same formula as intact jewellery — so damage does not reduce your payout.",
     "Single earrings, odd studs and unmatched pieces are accepted and valued on their own weight and purity. If a stone has fallen out of a broken ring, that simply means less non-gold material in the piece; any set diamonds are still evaluated separately.",
     "Testing on the German Karat Meter is free and non-destructive, and payment is made in the same visit once you accept.",
+  ],
+  sections: [
+    { h2: "Single Earrings and Odd Pieces", paras: ["One earring of a pair, an odd stud, a broken pendant — all are accepted and valued on their own weight and purity. You do not need a complete set, and there is no discount for incompleteness: the gold inside the piece is what is paid for."] },
+    { h2: "Broken Sets and Missing Stones", paras: ["If a stone has fallen out of a broken ring, that simply means less non-gold material in the piece. Any set diamonds still present are evaluated separately and added. The gold itself is tested non-destructively, so a fragile piece is never damaged further by the test."] },
+    { h2: "Repair or Sell? The Arithmetic", paras: ["Repairing broken jewellery costs making charges on top of the metal value, and the repaired piece is still worth its gold content if sold later. If you no longer wear the piece, selling it as-is usually recovers more than repairing it first. Get the free valuation, compare it with a repair quote, and decide with both numbers in hand."] },
   ],
   faqs: [
     ["Is broken gold paid at a lower rate?", "No. We pay by tested purity and weight — the same formula as intact jewellery. Damage does not reduce the gold content, so it does not reduce your payout."],
@@ -361,17 +418,14 @@ export const SellInheritedGoldPage = make({
 });
 
 export function GoldRatePage() {
+  const t = PAGE_TREATMENT["gold-rate-today"];
   return (
     <>
+      <ServiceHero formOptions={t.formOptions} hero={t.hero} />
+      <ServiceSections config={t.sections} />
       <section className="sec">
         <div className="ctr">
-          <Crumbs items={[["Home", ""], ["Gold Rate Today", null]]} />
-          <div className="eyebrow">Gold Rate Today</div>
-          <h1 className="sec-title">Gold Rate Today in Delhi — and How Your Payout Is Calculated</h1>
-          <p className="sec-desc">
-            Gold rates change every day, so we do not print a stale number on this page. Call us on <a href={`tel:${PHONE}`}>{PHONE_D}</a> for today's live gold buying rate — then use the formula below to verify any buyer's calculation, including ours.
-          </p>
-          <div className="content-page" style={{ marginTop: "26px" }}>
+          <div className="content-page">
             <h2>The Formula</h2>
             <p><strong>Payout = net weight of pure gold × today's rate per gram of pure gold.</strong> Your item's weight is converted to pure-gold weight using its tested purity, and that pure weight is multiplied by the day's rate.</p>
             <h2>Purity Table (BIS)</h2>
@@ -391,13 +445,6 @@ export function GoldRatePage() {
           </div>
         </div>
       </section>
-      <section className="sec sec-gold-bg">
-        <div className="ctr">
-          <div className="eyebrow">How It Works</div>
-          <h2 className="sec-title">How to Sell Your Gold in 3 Easy Steps</h2>
-          <ProcessSteps />
-        </div>
-      </section>
       <section className="sec">
         <div className="ctr">
           <div className="eyebrow">FAQs</div>
@@ -408,6 +455,7 @@ export function GoldRatePage() {
           </p>
         </div>
       </section>
+      <AreasSection />
     </>
   );
 }

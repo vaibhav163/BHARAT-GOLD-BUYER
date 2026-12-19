@@ -58,6 +58,7 @@ export function ServicePage({
   formOptions,
   extraAfterHero = null,
   hideLegacyBelow = false,
+  hero = null,
 }) {
   return (
     <>
@@ -67,6 +68,7 @@ export function ServicePage({
         bullets={bullets}
         formOptions={formOptions}
         sellGold={faqPrefix === "sg" || faqPrefix === "cag"}
+        hero={hero}
       />
 
       {extraAfterHero}
@@ -220,9 +222,16 @@ export function AreaPage({ area, slug, intro, neighbourhoods, reach, extraPara, 
 export function GuidePage({
   crumbItems, eyebrow, h1, intro, sections, faqs, faqPrefix, related,
   showAreas = false, showServices = false,
+  hero = null, extraAfterHero = null, hideLegacyBelow = false, formOptions,
 }) {
   return (
     <>
+      {hero ? (
+        <>
+          <ServiceHero h1={h1} intro={intro} bullets={[]} formOptions={formOptions} hero={hero} />
+          {extraAfterHero}
+        </>
+      ) : (
       <section className="sec">
         <div className="ctr">
           <Crumbs items={crumbItems} />
@@ -236,6 +245,7 @@ export function GuidePage({
           </div>
         </div>
       </section>
+      )}
       <section className="sec sec-gold-bg">
         <div className="ctr">
           <div className="content-page">
@@ -250,6 +260,7 @@ export function GuidePage({
           </div>
         </div>
       </section>
+      {hideLegacyBelow ? null : (
       <section className="sec">
         <div className="ctr">
           <div className="eyebrow">How It Works</div>
@@ -257,6 +268,7 @@ export function GuidePage({
           <ProcessSteps />
         </div>
       </section>
+      )}
       {faqs ? (
         <section className="sec sec-gold-bg">
           <div className="ctr">

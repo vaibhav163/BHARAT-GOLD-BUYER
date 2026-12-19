@@ -614,9 +614,27 @@ export function ServicesSection() {
   );
 }
 
-export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false }) {
+// Special coded hero (reference: /sell-gold Cash Against Gold). Per-page
+// content comes via `hero`; every default below is the sell-gold original,
+// so the reference page renders byte-identically.
+const SG_FEATURES = [
+  ["M8 3H5a2 2 0 0 0-2 2v3 M16 3h3a2 2 0 0 1 2 2v3 M21 16v3a2 2 0 0 1-2 2h-3 M8 21H5a2 2 0 0 1-2-2v-3 M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0", "German Karat Meter Testing"],
+  ["M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z", "Transparent Valuation"],
+  ["M13 2L3 14h8l-1 8 11-13h-8z", "Instant Payment"]
+];
+const SG_TRUST = [
+  ["M12 2l9 4v6c0 5-5 9-9 10-4-1-9-5-9-10V6z M8 12l3 3 5-6", "Free Purity Testing", "On German Karat Meter"],
+  ["M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z", "Fair & Transparent Pricing", "Based on today's market rate"],
+  ["M3 6h16a2 2 0 0 1 2 2v12H3a2 2 0 0 1-2-2V6l15-4v4 M21 10h-6v6h6 M17 13h1", "Instant Payment", "Cash, Cheque or Bank Transfer"],
+  ["M2 10l5-5 5 3 5-3 5 5-5 7-5 3-5-3z M8 12l4-4 M12 14l4 4", "No Obligation to Sell", "Get a free valuation first"]
+];
 
-  if (sellGold) {
+export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false, hero = null }) {
+
+  if (sellGold || hero) {
+    const bg = (hero && hero.bg) || "/images/sell-gold-jewellery-bg.webp";
+    const features = (hero && hero.features) || SG_FEATURES;
+    const trust = (hero && hero.trust) || SG_TRUST;
     return (
       <>
         <style>{`
@@ -924,7 +942,7 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
       rgba(57,7,9,0) 58%,
       rgba(57,7,9,.08) 100%
     ),
-    url("/images/sell-gold-jewellery-bg.webp");
+    url("${bg}");
 
   background-size: cover, cover;
   background-position: center, center 52%;
@@ -995,7 +1013,7 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
         rgba(57,7,9,.78),
         rgba(57,7,9,.65)
       ),
-      url("/images/sell-gold-jewellery-bg.webp");
+      url("${bg}");
 
     background-size: cover;
     background-position: center;
@@ -1016,35 +1034,37 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
             <div className="bgb-sg-content">
 
               <div className="bgb-sg-location">
-                📍 South Extension, New Delhi
+                {(hero && hero.location) || "📍 South Extension, New Delhi"}
               </div>
 
               <div className="bgb-sg-tag">
-                SELL YOUR GOLD WITH CONFIDENCE
+                {(hero && hero.tag) || "SELL YOUR GOLD WITH CONFIDENCE"}
               </div>
 
+              {hero && hero.h1 ? (
+                <h1>
+                  {hero.h1.pre} <span className="bgb-sg-gold">{hero.h1.gold}</span>
+                  <br />
+                  {hero.h1.post}
+                </h1>
+              ) : (
               <h1>
                 Cash Against <span className="bgb-sg-gold">Gold</span>
                 <br />
                 in Delhi
               </h1>
+              )}
 
               <div className="bgb-sg-slogan">
-                Your Gold. Its True Value.
+                {(hero && hero.slogan) || "Your Gold. Its True Value."}
               </div>
 
               <p className="bgb-sg-description">
-                Turn your old, unused or broken gold jewellery into money
-                with free purity testing, transparent valuation and instant
-                payment options at our South Extension branch.
+                {(hero && hero.description) || "Turn your old, unused or broken gold jewellery into money with free purity testing, transparent valuation and instant payment options at our South Extension branch."}
               </p>
 
               <div className="bgb-sg-features">
-                {[
-                  ["M8 3H5a2 2 0 0 0-2 2v3 M16 3h3a2 2 0 0 1 2 2v3 M21 16v3a2 2 0 0 1-2 2h-3 M8 21H5a2 2 0 0 1-2-2v-3 M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0", "German Karat Meter Testing"],
-                  ["M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z", "Transparent Valuation"],
-                  ["M13 2L3 14h8l-1 8 11-13h-8z", "Instant Payment"]
-                ].map(([path, label], i) => (
+                {features.map(([path, label], i) => (
                   <div className="bgb-sg-feature" key={i}>
                     <svg
                       width="42"
@@ -1111,28 +1131,7 @@ export function ServiceHero({ h1, intro, bullets, formOptions, sellGold = false 
         <section className="bgb-sg-trust">
           <div className="bgb-sg-trust-grid">
 
-            {[
-              [
-                "M12 2l9 4v6c0 5-5 9-9 10-4-1-9-5-9-10V6z M8 12l3 3 5-6",
-                "Free Purity Testing",
-                "On German Karat Meter"
-              ],
-              [
-                "M12 3v18 M4 21h16 M3 7h18 M6 7l-4 8h8z M18 7l-4 8h8z",
-                "Fair & Transparent Pricing",
-                "Based on today's market rate"
-              ],
-              [
-                "M3 6h16a2 2 0 0 1 2 2v12H3a2 2 0 0 1-2-2V6l15-4v4 M21 10h-6v6h6 M17 13h1",
-                "Instant Payment",
-                "Cash, Cheque or Bank Transfer"
-              ],
-              [
-                "M2 10l5-5 5 3 5-3 5 5-5 7-5 3-5-3z M8 12l4-4 M12 14l4 4",
-                "No Obligation to Sell",
-                "Get a free valuation first"
-              ]
-            ].map(([path, title, sub], i) => (
+            {trust.map(([path, title, sub], i) => (
               <div className="bgb-sg-trust-item" key={i}>
 
                 <svg

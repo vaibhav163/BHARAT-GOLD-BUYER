@@ -1,6 +1,14 @@
 import React from "react";
 import { ADDRESS_LINE, PHONE_D } from "../config.js";
 import { GuidePage } from "../components/Layouts.jsx";
+import { ServiceSections } from "../components/BannerSections.jsx";
+import { PAGE_TREATMENT } from "../data/servicePages.jsx";
+
+// /sell-gold design treatment (special hero + coded sections), per page.
+const treated = (slug) => {
+  const t = PAGE_TREATMENT[slug];
+  return { hero: t.hero, formOptions: t.formOptions, extraAfterHero: <ServiceSections config={t.sections} />, hideLegacyBelow: true };
+};
 import { CORE_FAQS as F } from "../data/core.js";
 
 const rel = {
@@ -43,7 +51,7 @@ export function BestGoldBuyerDelhiPage() {
       { h2: "Compare Us — Please", paras: ["Get a free valuation from us, note your exact purity and weight, and compare the final payable amount at any other Delhi buyer the same day. We are comfortable being compared because every number behind our offer is shown to you. That, more than any slogan, is what a seller should look for."] },
     ]}
     faqs={[F[1], F[2], F[3], F[4]]}
-    faqPrefix="bgd" related={[rel.near, rel.rate, rel.where]} showAreas />;
+    faqPrefix="bgd" {...treated("best-gold-buyer-in-delhi")} related={[rel.near, rel.rate, rel.where]} showAreas />;
 }
 
 export function OldGoldBuyerDelhiPage() {
@@ -61,7 +69,7 @@ export function OldGoldBuyerDelhiPage() {
       ["Is old gold paid less than new gold?", "No. Gold is paid by weight and purity, not by age or design."],
       ["Can I sell inherited gold without a bill?", "Yes. One photo ID is enough (PAN above ₹2 lakh). The machine test decides purity and value."],
       F[1], F[4]]}
-    faqPrefix="ogd" related={[["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], ["/sell-inherited-gold", "Sell Inherited Gold", "Documents and family-consent points for inherited jewellery."], rel.rate, rel.safe]} showServices />;
+    faqPrefix="ogd" {...treated("old-gold-buyer-in-delhi")} related={[["/sell-old-gold", "Sell Old Gold", "Our old gold buying service in detail."], ["/sell-inherited-gold", "Sell Inherited Gold", "Documents and family-consent points for inherited jewellery."], rel.rate, rel.safe]} showServices />;
 }
 
 export function WhereToSellGoldPage() {
@@ -80,7 +88,7 @@ export function WhereToSellGoldPage() {
       ["Can I sell gold without a bill or hallmark?", "Yes, at a genuine buyer. The bill is optional and the hallmark only an indicator — the machine test measures actual purity either way. ID, however, is mandatory."],
       ["Should I sell gold or take a gold loan instead?", "They solve different problems. A loan keeps ownership but adds interest and risk; selling converts the asset to money permanently at today's rate. If gold is already pledged and the loan has grown, see our pledged gold release page."],
       F[3]]}
-    faqPrefix="wts" related={[rel.near, rel.safe, rel.testing]} showAreas />;
+    faqPrefix="wts" {...treated("where-to-sell-gold")} related={[rel.near, rel.safe, rel.testing]} showAreas />;
 }
 
 export function SafePlacePage() {
@@ -98,7 +106,7 @@ export function SafePlacePage() {
       ["Is it safe to carry gold to your branch?", "Our branch is at a fixed, published address in South Extension Part I — a busy, well-known South Delhi market area. You are visiting an established shop, not meeting a stranger."],
       ["Is bank transfer safer than cash?", "For larger amounts, yes — the money reaches your account directly and you carry no cash. Cash and cheque are also available; the transfer is always initiated in front of you."],
       F[6], F[4]]}
-    faqPrefix="safe" related={[rel.near, rel.where, rel.sell]} showAreas />;
+    faqPrefix="safe" {...treated("safe-place-to-sell-gold")} related={[rel.near, rel.where, rel.sell]} showAreas />;
 }
 
 export function CashForGoldSouthDelhiPage() {
@@ -113,7 +121,7 @@ export function CashForGoldSouthDelhiPage() {
       { h2: "Cash, Cheque or Transfer — Your Choice", paras: ["On acceptance, choose cash at the counter, a cheque, or a bank transfer initiated in front of you. For larger amounts, transfer is the safer carry. Every payment comes with proper documentation and a receipt."] },
     ]}
     faqs={[F[2], F[4], F[3], F[9]]}
-    faqPrefix="cfgsd" related={[["/cash-for-gold", "Cash for Gold", "Our cash-for-gold service in detail."], rel.rate, rel.near]} showAreas />;
+    faqPrefix="cfgsd" {...treated("cash-for-gold-in-south-delhi")} related={[["/cash-for-gold", "Cash for Gold", "Our cash-for-gold service in detail."], rel.rate, rel.near]} showAreas />;
 }
 
 export function SellGoldJewellerySouthDelhiPage() {
@@ -128,7 +136,7 @@ export function SellGoldJewellerySouthDelhiPage() {
       { h2: "One Visit, Start to Finish", paras: ["Walk into our South Extension branch with your jewellery and one photo ID. Free German Karat Meter testing, valuation and — if you accept — payment by cash, cheque or bank transfer, all in the same visit, with a proper receipt."] },
     ]}
     faqs={[F[1], F[5], F[2], F[4]]}
-    faqPrefix="sgjsd" related={[rel.sell, rel.rate, rel.safe]} showAreas />;
+    faqPrefix="sgjsd" {...treated("sell-gold-jewellery-in-south-delhi")} related={[rel.sell, rel.rate, rel.safe]} showAreas />;
 }
 
 export function GoldPurityTestingPage() {
@@ -147,7 +155,7 @@ export function GoldPurityTestingPage() {
       ["Will the test damage my jewellery?", "No. The German Karat Meter test is non-destructive — the piece is not scratched, cut, heated or acid-tested. It comes back exactly as you brought it."],
       ["Can you test gold without a hallmark?", "Yes — that is exactly what the machine is for. Hallmarked or not, the reading shows the actual metal composition."],
       F[2]]}
-    faqPrefix="gpt" related={[["/why-choose-us", "Why Choose Us", "The full old-method vs Karat Meter comparison."], rel.rate, rel.sell]} showServices />;
+    faqPrefix="gpt" {...treated("gold-purity-testing")} related={[["/why-choose-us", "Why Choose Us", "The full old-method vs Karat Meter comparison."], rel.rate, rel.sell]} showServices />;
 }
 
 export function GoldValuationPage() {
@@ -166,5 +174,5 @@ export function GoldValuationPage() {
       ["Can I get a valuation without selling?", "Yes — that is the point of the service. There is no charge and no obligation."],
       ["Do you value diamonds in the same evaluation?", "Yes. Diamond pieces are assessed on the 4Cs by trained staff, and the gold setting is tested and valued separately — both figures are shown to you."],
       F[9]]}
-    faqPrefix="gv" related={[rel.testing, rel.rate, rel.sell]} showServices />;
+    faqPrefix="gv" {...treated("gold-valuation")} related={[rel.testing, rel.rate, rel.sell]} showServices />;
 }
