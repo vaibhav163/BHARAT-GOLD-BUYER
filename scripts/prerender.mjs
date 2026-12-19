@@ -2,6 +2,7 @@
 // home -> dist/index.html, /sell-gold -> dist/sell-gold/index.html,
 // 404 -> dist/404.html. Also generates dist/sitemap.xml (clean URLs).
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { render, allRoutes } from "../dist-ssr/entry-server.js";
@@ -13,15 +14,24 @@ const dist = join(root, "dist");
 const manifest = JSON.parse(readFileSync(join(dist, ".vite", "manifest.json"), "utf-8"));
 const clientJs = manifest["index.html"].file;
 
+// Cache-busting: /css/* and /js/* are served immutable for 30 days, so the
+// URL must change whenever the file does — otherwise returning visitors
+// keep stale CSS/JS against new HTML and sections render unstyled.
+const assetHash = (rel) =>
+  createHash("md5").update(readFileSync(join(root, "public", rel))).digest("hex").slice(0, 8);
+const cssV = assetHash("css/style.css");
+const jsV = assetHash("js/main.js");
+
 const routes = allRoutes();
 for (const route of routes) {
-  const { head, file, html } = render(route.path);
+  let { head, file, html } = render(route.path);
+  head = head.replace("/css/style.css", `/css/style.css?v=${cssV}`);
   const doc =
     `<!DOCTYPE html>\n<html lang="en"><head>\n${head}</head><body>\n` +
     (GTM ? `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n` : "") +
     `<a class="skip-link" href="#main">Skip to content</a>\n` +
     `<div id="root">${html}</div>\n` +
-    `<script src="/js/main.js"></script>\n` +
+    `<script src="/js/main.js?v=${jsV}"></script>\n` +
     `<script type="module" src="/${clientJs}"></script>\n` +
     `</body></html>\n`;
   const out = join(dist, file);
