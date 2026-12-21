@@ -9,7 +9,7 @@ export function localBusiness() {
     "@id": DOMAIN + "/#localbusiness",
     name: NAME,
     url: DOMAIN + "/",
-    logo: DOMAIN + "/images/icon-512.png",
+    logo: DOMAIN + "/images/logo.png",
     image: DOMAIN + "/images/store-front.webp",
     slogan: "Sona Lao, Paise Pao",
     telephone: PHONE,
