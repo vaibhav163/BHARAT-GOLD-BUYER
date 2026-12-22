@@ -1,4 +1,4 @@
-import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx";
+import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { FaqBlock, SkeletonImg, GoldCalculator, ValuationForm } from "../components/Blocks.jsx";
 import { HomeBanner } from "../components/BannerSections.jsx";
@@ -185,7 +185,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* GOOGLE REVIEWS */}<ReviewsCarousel />{/* FIND OUR SHOP */}
+      {/* GOOGLE REVIEWS */}<KnowBeforeYouSell /><ReviewsCarousel />{/* FIND OUR SHOP */}
       <section className="sec sec-dark">
         <div className="ctr">
           <div className="eyebrow">Find Our Shop</div>
