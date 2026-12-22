@@ -83,7 +83,7 @@ export default function FaqSection() {
               <ChatIcon />
               <span className="fq-card-divider" aria-hidden="true" />
               <div>
-                <h3>Still have a question?</h3>
+                <h3 style={{ color: "#fff" }}>Still have a question?</h3>
                 <p>Talk to our team in South Extension.</p>
               </div>
             </div>
