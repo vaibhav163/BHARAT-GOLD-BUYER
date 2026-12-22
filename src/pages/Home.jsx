@@ -1,8 +1,8 @@
-import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx";
+import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx"; import FaqSection from "../components/FaqSection.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
-import { FaqBlock, SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
+import { SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
 import { HomeBanner } from "../components/BannerSections.jsx";
-import { HOME_FAQS, BLOGS } from "../data/core.js";
+import { BLOGS } from "../data/core.js";
 
 const FEATURES6 = [
   ["🔬", "German Karat Meter Testing"],
@@ -254,14 +254,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQS */}
-      <section className="sec sec-dark">
-        <div className="ctr">
-          <div className="eyebrow">FAQs</div>
-          <h2 className="sec-title">Frequently Asked Questions</h2>
-          <FaqBlock faqs={HOME_FAQS} prefix="home" />
-          <p style={{ marginTop: "22px" }}><a href="/faq">Read all FAQs →</a></p>
-        </div>
-      </section>
+      <FaqSection />
 
       {/* CALLBACK / ENQUIRY FORM */}
       <CallbackSection />
