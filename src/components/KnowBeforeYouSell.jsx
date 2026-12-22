@@ -12,7 +12,7 @@ const ROWS = [
 const CSS = `
 .kb-sec{padding:76px 20px;background:linear-gradient(180deg,#fffdf7,#fdf3df)}
 .kb-wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:400px 1fr;gap:48px;align-items:center}
-.kb-photo{min-height:600px;border-radius:220px 220px 26px 26px;background-image:url("/images/image-d35ccf3a.png");background-repeat:no-repeat;background-size:auto 138%;background-position:10% 42%;box-shadow:0 28px 60px rgba(90,60,20,.28);border:4px solid #f0d9a0}
+.kb-photo{min-height:600px;border-radius:220px 220px 26px 26px;background-image:url("/images/image-d35ccf3a.png");background-repeat:no-repeat;background-size:auto 132%;background-position:3% 42%;box-shadow:0 28px 60px rgba(90,60,20,.28);border:4px solid #f0d9a0}
 .kb-title{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:0 0 10px;color:#300B0B}
 .kb-sub{font-size:clamp(17px,2vw,21px);margin:0 0 26px;color:#6b4a1f;font-weight:600}
 .kb-tablewrap{overflow-x:auto;border-radius:18px;box-shadow:0 18px 44px rgba(90,60,20,.14)}
