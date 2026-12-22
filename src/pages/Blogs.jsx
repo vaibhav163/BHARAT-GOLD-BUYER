@@ -79,8 +79,8 @@ export function BlogIndexPage() {
         <div className="blog-grid">
           {BLOGS.map((b) => (
             <a className="blog-card" href={"/" + b.slug} key={b.slug}>
-              
-              <div className="blog-cat">{b.cat}</div>
+            <SkeletonImg className="blog-thumb" src={b.img} alt={b.h1} />
+            <div className="blog-cat">{b.cat}</div>
               <h3>{b.h1}</h3>
               
               <p>{b.desc}</p>
