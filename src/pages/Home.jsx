@@ -42,7 +42,6 @@ export default function HomePage() {
       <HomeBanner />
 
       {/* STATS STRIP */}
-      <StatsStrip />
 
       {/* WHAT WE BUY */}
       <section className="sec" style={{ paddingTop: "10px" }}>
@@ -58,6 +57,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <StatsStrip />
 
       {/* WATCH */}
       <section className="sec">
