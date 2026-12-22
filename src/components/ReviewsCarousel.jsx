@@ -23,11 +23,11 @@ const CSS = `
 .rc-g b:nth-child(1){color:#4285F4}.rc-g b:nth-child(2){color:#EA4335}.rc-g b:nth-child(3){color:#FBBC05}.rc-g b:nth-child(4){color:#4285F4}.rc-g b:nth-child(5){color:#34A853}.rc-g b:nth-child(6){color:#EA4335}
 .rc-stars{color:#e8a812;letter-spacing:3px;font-size:20px}
 .rc-stage{position:relative;height:400px;max-width:1200px;margin:34px auto 6px;perspective:1200px}
-.rc-card{position:absolute;top:50%;left:50%;width:min(520px,86vw);min-height:290px;box-sizing:border-box;padding:36px 38px;border-radius:22px;text-align:center;transition:transform .65s ease,opacity .65s ease;will-change:transform}
+.rc-card{position:absolute;top:50%;left:50%;width:min(480px,84vw);min-height:290px;box-sizing:border-box;padding:36px 38px;border-radius:22px;text-align:center;transition:transform .65s ease,opacity .65s ease;will-change:transform}
 .rc-card.center{background:#300B0B;color:#fff6e3;box-shadow:0 28px 60px rgba(48,11,11,.38);z-index:3}
 .rc-card.side{background:#fff8ea;color:#3a2a1a;box-shadow:0 18px 40px rgba(90,60,20,.18);z-index:1;opacity:.92}
 .rc-ava{width:62px;height:62px;margin:0 auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;background:linear-gradient(135deg,#f3c34d,#c98a12);color:#300B0B;border:2px solid rgba(255,255,255,.65)}
-.rc-name{font-size:21px;font-weight:700;margin:0}
+.rc-name{font-size:21px;font-weight:700;margin:0;color:inherit}
 .rc-src{font-size:13px;opacity:.75;margin:4px 0 10px}
 .rc-text{font-size:17px;line-height:1.65;margin:12px 0 0;overflow-wrap:break-word}
 .rc-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:48px;height:48px;border-radius:50%;border:1px solid #e3c98f;background:#fff;color:#300B0B;font-size:24px;cursor:pointer;box-shadow:0 8px 22px rgba(90,60,20,.22)}
@@ -70,7 +70,7 @@ export default function ReviewsCarousel() {
           const shown = Math.abs(off) <= 1;
           const transform = off === 0
             ? "translate(-50%,-50%) scale(1)"
-            : `translate(calc(-50% + ${off * 64}%),-50%) scale(.82) rotateY(${off < 0 ? 18 : -18}deg)`;
+            : `translate(calc(-50% + ${off * 56}%),-50%) scale(.82) rotateY(${off < 0 ? 18 : -18}deg)`;
           return (
             <article key={r.name} className={"rc-card " + (off === 0 ? "center" : "side")}
               style={{ transform, opacity: shown ? undefined : 0, pointerEvents: shown ? "auto" : "none" }}
