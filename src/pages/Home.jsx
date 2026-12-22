@@ -1,6 +1,6 @@
-import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx";
+import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
-import { FaqBlock, SkeletonImg, GoldCalculator, ValuationForm } from "../components/Blocks.jsx";
+import { FaqBlock, SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
 import { HomeBanner } from "../components/BannerSections.jsx";
 import { HOME_FAQS, BLOGS } from "../data/core.js";
 
@@ -263,15 +263,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ENQUIRY FORM */}
-      <section className="sec" id="enquire">
-        <div className="ctr" style={{ maxWidth: "860px" }}>
-          <div className="eyebrow">Free Valuation Enquiry</div>
-          <h2 className="sec-title">Request a Free Valuation</h2>
-          <p className="sec-desc" style={{ marginBottom: "26px" }}>Tell us what you want to sell — we'll call you back with today's rate. No spam, no obligation.</p>
-          <ValuationForm />
-        </div>
-      </section>
+      {/* CALLBACK / ENQUIRY FORM */}
+      <CallbackSection />
     </>
   );
 }
