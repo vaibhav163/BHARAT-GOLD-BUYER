@@ -1,4 +1,4 @@
-import React from "react";
+import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { FaqBlock, SkeletonImg, GoldCalculator, ValuationForm } from "../components/Blocks.jsx";
 import { HomeBanner } from "../components/BannerSections.jsx";
@@ -180,13 +180,12 @@ export default function HomePage() {
             ))}
           </div>
           <div style={{ marginTop: "28px", display: "flex", gap: "12px", flexWrap: "wrap" }}>
-            <a className="btn-gold" href={MAPS_URL} target="_blank" rel="noreferrer">View Reviews on Google</a>
             <a className="btn-outline" href="/gallery">View the Full Gallery</a>
           </div>
         </div>
       </section>
 
-      {/* FIND OUR SHOP */}
+      {/* GOOGLE REVIEWS */}<ReviewsCarousel />{/* FIND OUR SHOP */}
       <section className="sec sec-dark">
         <div className="ctr">
           <div className="eyebrow">Find Our Shop</div>
