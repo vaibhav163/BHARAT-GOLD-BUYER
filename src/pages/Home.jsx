@@ -1,4 +1,4 @@
-import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx"; import FaqSection from "../components/FaqSection.jsx";
+import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx"; import FaqSection from "../components/FaqSection.jsx"; import StatsStrip from "../components/StatsStrip.jsx"; import GoldRateToday from "../components/GoldRateToday.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
 import { HomeBanner } from "../components/BannerSections.jsx";
@@ -13,14 +13,6 @@ const FEATURES6 = [
   ["✓", "No Obligation to Sell"],
 ];
 
-const STATS6 = [
-  ["13", "Areas Served", "Across Delhi — all served from our one South Extension branch"],
-  ["21", "Services", "Cash for gold, silver, diamonds, coins & pledged gold release"],
-  ["7 Days", "Open Every Week", "Monday to Sunday, 10:00 AM – 8:00 PM"],
-  ["3", "Precious Metals We Buy", "Gold · Silver · Diamond"],
-  ["5+", "Years of Experience", "Buying gold, silver & diamonds in Delhi"],
-  ["2000+", "Customers Served", "Customers served at our South Extension branch"],
-];
 
 const BUY6 = [
   ["/images/297d15a0-0e19-4801-b4f1-60b2850275d6.png", "Gold Jewellery", "Necklaces, bangles, rings, chains, earrings and sets — in any condition, old or new.", "/cash-for-gold", "Cash for Gold →"],
@@ -49,16 +41,8 @@ export default function HomePage() {
       {/* TOP BANNER — user image, working quote form overlay; feature strip is baked into banner, old feat-band removed to avoid duplication */}
       <HomeBanner />
 
-      {/* STATS */}
-      <section className="sec" style={{ paddingTop: "44px", paddingBottom: "54px" }}>
-        <div className="ctr">
-          <div className="stats-grid" style={{ marginTop: 0 }}>
-            {STATS6.map(([num, lbl, sub], i) => (
-              <div className="stat-card" key={i}><div className="stat-num">{num}</div><div className="stat-lbl">{lbl}</div><div className="stat-sub">{sub}</div></div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* STATS STRIP */}
+      <StatsStrip />
 
       {/* WHAT WE BUY */}
       <section className="sec" style={{ paddingTop: "10px" }}>
@@ -150,6 +134,9 @@ export default function HomePage() {
           <GoldCalculator />
         </div>
       </section>
+
+      {/* GOLD RATE TODAY */}
+      <GoldRateToday />
 
       {/* AREAS WE SERVE */}
       <section className="sec sec-dark">
