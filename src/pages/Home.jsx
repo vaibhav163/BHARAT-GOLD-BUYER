@@ -1,7 +1,7 @@
 import React from "react"; import ReviewsCarousel from "../components/ReviewsCarousel.jsx"; import KnowBeforeYouSell from "../components/KnowBeforeYouSell.jsx"; import CallbackSection from "../components/CallbackSection.jsx"; import FaqSection from "../components/FaqSection.jsx"; import StatsStrip from "../components/StatsStrip.jsx"; import GoldRateToday from "../components/GoldRateToday.jsx";
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
-import { HomeBanner } from "../components/BannerSections.jsx";
+import HomeCarousel from "../components/HomeCarousel.jsx";
 import { BLOGS } from "../data/core.js";
 
 const FEATURES6 = [
@@ -39,7 +39,7 @@ export default function HomePage() {
   return (
     <>
       {/* TOP BANNER — user image, working quote form overlay; feature strip is baked into banner, old feat-band removed to avoid duplication */}
-      <HomeBanner />
+      <HomeCarousel />
 
       {/* STATS STRIP */}
 
