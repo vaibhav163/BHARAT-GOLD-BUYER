@@ -15,13 +15,14 @@ import {
   SellGoldNearMePage, SellInheritedGoldPage,
 } from "./pages/Services.jsx";
 import {
-  DelhiPage, SouthDelhiPage, SouthExtensionPage, SouthExtensionPartIPage,
+  SouthDelhiPage, SouthExtensionPage, SouthExtensionPartIPage,
   LajpatNagarPage, GreaterKailashPage, DefenceColonyPage, SaketPage,
   KotlaMubarakpurPage, HauzKhasPage, NehruPlacePage, KalkajiPage, MalviyaNagarPage,
   CrParkPage, GreenParkPage, SaritaViharPage, OkhlaPage, JasolaPage, BadarpurPage,
   KhanpurPage, SangamViharPage, ChiragDelhiPage, SheikhSaraiPage, PanchsheelParkPage,
   VasantKunjPage,
 } from "./pages/Areas.jsx";
+import DelhiGoldBuyerPage, { DELHI_FAQS } from "./pages/DelhiGoldBuyer.jsx";
 import { BlogIndexPage, BlogPostPage, blogPostSchemas } from "./pages/Blogs.jsx";
 import { PrivacyPage, TermsPage, SitemapPage, NotFoundPage } from "./pages/Legal.jsx";
 import {
@@ -204,7 +205,9 @@ export const ROUTES = [
   // ----- area pages (single branch in South Extension) -----
   R("/sell-gold-in-delhi", "Gold Buyer in Delhi | Sell Gold — Bharat Gold Buyer (South Extension Branch)",
     "Sell gold in Delhi at Bharat Gold Buyer, South Extension. German Karat Meter testing, transparent valuation & instant payment. Call +91 9990780499.",
-    <DelhiPage />, areaSchemas("Delhi", "sell-gold-in-delhi", areaFaqs("Delhi")), { priority: "0.9" }),
+    <DelhiGoldBuyerPage />,
+    [bc([["Home", ""], ["Our Locations", "our-locations"], ["Delhi", "sell-gold-in-delhi"]]), faqLd(DELHI_FAQS)],
+    { priority: "0.9" }),
 
   R("/sell-gold-in-south-delhi", "Sell Gold in South Delhi | Trusted Gold Buyer — Bharat Gold Buyer, South Extension",
     "Sell gold in South Delhi at Bharat Gold Buyer — in South Delhi itself, at Wazir Nagar, South Extension. Karat Meter testing, the day's rate, instant payment.",
