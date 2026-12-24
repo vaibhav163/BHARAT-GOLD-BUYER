@@ -25,6 +25,7 @@ export function blogPostSchemas(b) {
 function blogBody(paras) {
   return paras.map((p, i) => {
     if (p.startsWith("## ")) return <h2 key={i}>{p.slice(3)}</h2>;
+    if (p.startsWith("<div")) return <div key={i} dangerouslySetInnerHTML={{ __html: p }} />;
     if (p.startsWith("**") && p.indexOf("**", 2) > 0) {
       const end = p.indexOf("**", 2);
       const bold = p.slice(2, end);
@@ -50,7 +51,7 @@ export function BlogPostPage({ blog: b }) {
           <h1 className="sec-title">{b.h1}</h1>
           <SkeletonImg
             src={b.img}
-            alt={`${b.h1} — Bharat Gold Buyer, South Extension, Delhi`}
+            alt={b.alt || `${b.h1} — Bharat Gold Buyer, South Extension, Delhi`}
             className="skel-auto"
             style={{ width: "100%", borderRadius: "14px", margin: "14px 0 22px" }}
             eager
@@ -169,7 +170,7 @@ export function BlogIndexPage() {
         </div>
 
         <section className="pg-featured" aria-label="Featured article">
-          <img src={feat.img} alt={feat.h1} />
+          <img src={feat.img} alt={feat.alt || feat.h1} />
           <div className="pg-featured-copy">
             <span className="pg-featured-tag">★ FEATURED ARTICLE</span>
             <h2>{feat.h1}</h2>
@@ -211,7 +212,7 @@ export function BlogIndexPage() {
             visible.map((b) => (
               <a className="pg-blog-card" href={"/" + b.slug} key={b.slug}>
                 <div className="pg-blog-thumb">
-                  <img src={b.img} alt={b.h1} loading="lazy" />
+                  <img src={b.img} alt={b.alt || b.h1} loading="lazy" />
                   <span className="pg-blog-chip">{bucketOf(b)}</span>
                 </div>
                 <div className="pg-blog-body">
