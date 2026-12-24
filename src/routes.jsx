@@ -23,6 +23,7 @@ import {
   VasantKunjPage,
 } from "./pages/Areas.jsx";
 import DelhiGoldBuyerPage, { DELHI_FAQS } from "./pages/DelhiGoldBuyer.jsx";
+import LajpatGoldBuyerPage, { LAJPAT_FAQS } from "./pages/LajpatGoldBuyer.jsx";
 import { BlogIndexPage, BlogPostPage, blogPostSchemas } from "./pages/Blogs.jsx";
 import { PrivacyPage, TermsPage, SitemapPage, NotFoundPage } from "./pages/Legal.jsx";
 import {
@@ -223,7 +224,9 @@ export const ROUTES = [
 
   R("/gold-buyer-in-lajpat-nagar", "Gold Buyer in Lajpat Nagar | Sell Gold — Bharat Gold Buyer (South Extension)",
     "Sell gold near Lajpat Nagar at Bharat Gold Buyer — minutes away in South Extension, one metro stop on the Pink Line. Karat Meter testing & instant payment.",
-    <LajpatNagarPage />, areaSchemas("Lajpat Nagar", "gold-buyer-in-lajpat-nagar", areaFaqs("Lajpat Nagar")), { priority: "0.8" }),
+    <LajpatGoldBuyerPage />,
+    [bc([["Home", ""], ["Our Locations", "our-locations"], ["Lajpat Nagar", "gold-buyer-in-lajpat-nagar"]]), faqLd(LAJPAT_FAQS)],
+    { priority: "0.8" }),
 
   R("/gold-buyer-in-greater-kailash", "Gold Buyer in Greater Kailash | Sell Gold — Bharat Gold Buyer (South Extension)",
     "Sell gold near Greater Kailash at Bharat Gold Buyer, South Extension — a short drive via Ring Road. Machine-tested valuation & instant payment.",

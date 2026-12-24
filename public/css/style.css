@@ -1620,3 +1620,15 @@ footer{background:var(--maroon2);border-top:none;}
   .dl-faq-item h3 button{font-size:16.5px;padding:17px 18px}
   .dl-faq-answer{margin:0 18px}
 }
+
+/* Lajpat Nagar page additions (lj-) — reuse dl- system from Delhi page */
+.lj-purity-photo{border-bottom-left-radius:42% 58%}
+.lj-local-intro{text-align:center;margin-left:auto;margin-right:auto}
+.lj-map-card{display:flex;flex-direction:column}
+.lj-metro-line{display:flex;align-items:center;justify-content:center;gap:10px;margin:0;padding:15px 18px;background:#fffaf0;border-top:1.5px solid #ecd9b8;font-size:16px;font-weight:700;color:#5c0a16;text-align:center}
+.lj-metro-line svg{color:#7a1020;flex-shrink:0}
+.lj-center{text-align:center}
+.lj-chips-center{justify-content:center}
+.lj-chip-plain{cursor:default}
+.lj-chip-plain:hover{background:#fffaf0;color:#5c0a16}
+.lj-one-branch{text-align:center;font-style:italic;margin-top:26px}
