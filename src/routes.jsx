@@ -4,9 +4,10 @@ import { faqLd, breadcrumbLd, serviceLd } from "./lib/schema.js";
 import { CORE_FAQS, HOME_FAQS, BLOGS } from "./data/core.js";
 import HomePage from "./pages/Home.jsx";
 import {
-  AboutPage, WhatWeBuyPage, ProcessPage, GalleryPage, FaqPage, ContactPage,
-  WhyChooseUsPage, LocationsPage,
+  AboutPage, WhatWeBuyPage, ProcessPage, GalleryPage, FaqPage, LocationsPage,
 } from "./pages/Simple.jsx";
+import ContactPage from "./pages/ContactPage.jsx";
+import WhyChooseUsPage from "./pages/WhyChooseUsPage.jsx";
 import {
   SellGoldPage, CashForGoldPage, SellOldGoldPage, SellSilverPage, SellDiamondsPage,
   SellCoinsPage, ReleasePledgedGoldPage, GoldRatePage, ScrapGoldBuyerPage,
