@@ -60,6 +60,14 @@ nav.site-nav{background:#1C1007;border-bottom:1px solid var(--line);position:sti
 .hamburger{display:none;background:none;border:none;color:var(--ink);font-size:26px;cursor:pointer;}
 .mobile-menu{display:none;flex-direction:column;background:#1C1007;padding:16px 20px;gap:4px;border-top:1px solid var(--line);max-height:75vh;overflow-y:auto;}
 .mobile-menu a{color:rgba(255,247,232,0.85);text-decoration:none;padding:12px 0;font-size:15px;border-bottom:1px solid rgba(227,179,65,0.12);}
+
+/* Exact column images cropped from Sumit's design image */
+.mega-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.mega-head h3{margin:0;font-size:26px}
+.mega-img{flex:0 0 auto;width:120px;height:80px;border-radius:0;background-image:url(/images/image-7eddc0f7.png);background-repeat:no-repeat}
+.mega-img-gold{background-size:772px 434px;background-position:-25px -60px}
+.mega-img-silver{background-size:819px 461px;background-position:-289px -69px}
+.mega-img-diamond{width:100px;background-size:761px 428px;background-position:-516px -59px}
 .mobile-menu .mm-label{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px 0 4px;}
 .mobile-menu.open{display:flex;}
 
@@ -1905,3 +1913,50 @@ footer{background:var(--maroon2);border-top:none;}
 .blog-body table.doc-table tbody tr:nth-child(even){background:#fff8ec}
 .blog-body table.doc-table td:first-child{font-weight:700;color:#4a0a14;white-space:nowrap}
 @media (max-width:640px){.blog-body table.doc-table{font-size:14px}.blog-body table.doc-table th,.blog-body table.doc-table td{padding:10px 12px}}
+
+/* Our Services mega menu (preview) */
+.dropdown-menu.mega-menu{left:50%;transform:translateX(-50%);width:min(800px,94vw);min-width:0;padding:22px 24px 20px;border-radius:14px}
+.mega-cols{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:28px}
+.mega-col{display:flex;flex-direction:column}
+.mega-img{width:100%;height:92px;object-fit:cover;border-radius:10px;display:block}
+.mega-img-gold{object-position:78% 88%}
+.mega-img-silver{object-position:50% 55%}
+.mega-img-diamond{object-position:18% 45%}
+.mega-col h3,.mega-testing h3{margin:14px 0 10px;padding-bottom:8px;font-size:19px;line-height:1.2;color:#5c0a16;border-bottom:2px solid #c79a0a}
+.dropdown-menu.mega-menu .mega-col a{padding:7px 10px;margin:0 -10px;border-radius:8px;font-size:15px;line-height:1.35;color:#3d2a1a;white-space:nowrap}
+.dropdown-menu.mega-menu a:hover,.dropdown-menu.mega-menu a:focus-visible{background:#fff1d6;color:#5c0a16}
+.mega-testing{margin-top:18px;background:#fdf6e3;border:1px solid #ecd9b8;border-radius:12px;padding:14px 18px 16px;display:flex;align-items:center;gap:10px 26px;flex-wrap:wrap}
+.mega-testing h3{margin:0;padding:0;border:0;font-size:18px}
+.dropdown-menu.mega-menu .mega-testing a{padding:7px 12px;border-radius:8px;font-size:15px;color:#3d2a1a;white-space:nowrap}
+@media(max-width:1100px){.dropdown-menu.mega-menu{width:min(720px,94vw)}.mega-cols{gap:20px}.dropdown-menu.mega-menu .mega-col a{white-space:normal}}
+
+/* Exact column images cropped from Sumit's design image (override) */
+.mega-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.mega-head h3{margin:0;font-size:26px}
+.mega-img{flex:0 0 auto;width:120px;height:80px;border-radius:0;background-image:url(/images/image-7eddc0f7.png);background-repeat:no-repeat}
+.mega-img-gold{background-size:772px 434px;background-position:-25px -60px}
+.mega-img-silver{background-size:819px 461px;background-position:-289px -69px}
+.mega-img-diamond{width:100px;background-size:761px 428px;background-position:-516px -59px}
+
+/* Mobile Our Services menu (Sumit design) */
+.mm-services-btn{display:flex;justify-content:space-between;width:100%;background:none;border:0;padding:12px 4px;font:inherit;font-weight:600;color:inherit;cursor:pointer;text-align:left}
+.mobile-services{position:fixed;inset:0;z-index:1200;background:#fffaf0;color:#3d2a1a;overflow-y:auto;padding:16px 18px 28px;text-align:left}
+.ms-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.ms-logo{display:flex;align-items:center;gap:10px;color:#2b1608;font-weight:800;font-size:19px;line-height:1.1;text-decoration:none}
+.ms-logo small{display:block;font-size:9px;letter-spacing:2px;color:#b8860b;font-weight:700}
+.ms-close{background:none;border:0;font-size:34px;line-height:1;color:#2b1608;cursor:pointer;padding:4px 8px}
+.ms-title{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.ms-title button{background:none;border:0;font-size:30px;color:#5c0a16;cursor:pointer;padding:0}
+.ms-title h2{margin:0;font-size:30px;color:#5c0a16;padding-bottom:6px;border-bottom:3px solid #c79a0a}
+.ms-box{background:#fff;border:1px solid #f0dfc0;border-radius:16px;margin-bottom:14px;overflow:hidden;box-shadow:0 2px 10px rgba(92,10,22,.06)}
+.ms-head{display:flex;align-items:center;gap:14px;width:100%;background:#fff;border:0;padding:12px 16px;cursor:pointer;font:inherit;text-align:left}
+.ms-head .mega-img{width:92px;height:62px}
+.ms-head .mega-img-gold{background-size:592px 333px;background-position:-19px -46px}
+.ms-head .mega-img-silver{background-size:628px 353px;background-position:-222px -53px}
+.ms-head .mega-img-diamond{width:78px;background-size:594px 334px;background-position:-402px -46px}
+.ms-name{flex:1;font-size:23px;font-weight:800;color:#5c0a16}
+.ms-arrow{font-size:24px;color:#5c0a16}
+.ms-items{display:flex;flex-direction:column;padding:2px 16px 14px}
+.ms-items a{display:flex;justify-content:space-between;padding:11px 12px;border-radius:10px;color:#3d2a1a;text-decoration:none;font-size:16px}
+.ms-items a:hover,.ms-items a.ms-highlight{background:#fdf0d5;color:#5c0a16}
+.ms-quote{display:block;text-align:center;background:linear-gradient(180deg,#f3c94e,#d9a404);color:#3a2400;font-weight:800;font-size:19px;padding:17px;border-radius:14px;text-decoration:none;margin-top:20px}
