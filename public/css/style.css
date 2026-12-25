@@ -1960,3 +1960,5 @@ footer{background:var(--maroon2);border-top:none;}
 .ms-items a{display:flex;justify-content:space-between;padding:11px 12px;border-radius:10px;color:#3d2a1a;text-decoration:none;font-size:16px}
 .ms-items a:hover,.ms-items a.ms-highlight{background:#fdf0d5;color:#5c0a16}
 .ms-quote{display:block;text-align:center;background:linear-gradient(180deg,#f3c94e,#d9a404);color:#3a2400;font-weight:800;font-size:19px;padding:17px;border-radius:14px;text-decoration:none;margin-top:20px}
+
+/* Mega menu live deploy 2026-12-25 */
