@@ -1962,3 +1962,32 @@ footer{background:var(--maroon2);border-top:none;}
 .ms-quote{display:block;text-align:center;background:linear-gradient(180deg,#f3c94e,#d9a404);color:#3a2400;font-weight:800;font-size:19px;padding:17px;border-radius:14px;text-decoration:none;margin-top:20px}
 
 /* Mega menu live deploy 2026-12-25 */
+
+/* Mega menu exact-to-design refinement */
+.dropdown-menu.mega-menu{width:min(1020px,96vw);padding:26px 30px 24px;border-radius:18px}
+.mega-cols{grid-template-columns:1.08fr 1fr 1fr;gap:0}
+.mega-col{padding:0 26px}
+.mega-col:first-child{padding-left:4px}
+.mega-col+.mega-col{border-left:1px solid #eadfc8}
+.mega-head{gap:16px;margin-bottom:18px}
+.mega-col .mega-head h3{font-family:Georgia,'Times New Roman',serif;font-size:34px;margin:0;padding-bottom:8px;border-bottom:3px solid #c79a0a;line-height:1.05}
+.mega-head .mega-img{width:150px;height:100px}
+.mega-head .mega-img-gold{background-size:965px 543px;background-position:-32px -75px}
+.mega-head .mega-img-silver{background-size:1024px 576px;background-position:-361px -86px}
+.mega-head .mega-img-diamond{width:125px;background-size:950px 535px;background-position:-645px -74px}
+.dropdown-menu.mega-menu .mega-col a{font-size:17.5px;padding:9px 12px;margin:0 -12px}
+.mega-testing{margin:20px 0 0 35.5%;padding:18px 22px;border-radius:16px;gap:12px 30px}
+.mega-testing h3{font-family:Georgia,'Times New Roman',serif;font-size:27px}
+.mega-testing h3::before{content:'⚖ ';color:#8a5a00}
+.dropdown-menu.mega-menu .mega-testing a{font-size:17px;font-weight:600}
+.ms-title h2{font-family:Georgia,'Times New Roman',serif;font-size:36px}
+.ms-box{border-radius:20px;margin-bottom:16px}
+.ms-head{padding:14px 18px;gap:16px}
+.ms-head .mega-img{width:130px;height:88px}
+.ms-head .mega-img-gold{background-size:836px 471px;background-position:-28px -65px}
+.ms-head .mega-img-silver{background-size:888px 500px;background-position:-313px -74px}
+.ms-head .mega-img-diamond{width:110px;background-size:836px 471px;background-position:-568px -65px}
+.ms-name{font-family:Georgia,'Times New Roman',serif;font-size:31px}
+.ms-items a{font-size:18px;padding:13px 14px}
+.ms-quote{font-size:21px;padding:19px;border-radius:16px}
+@media(max-width:1100px){.dropdown-menu.mega-menu{width:min(920px,96vw)}.mega-head .mega-img{width:118px;height:80px}.mega-head .mega-img-gold{background-size:772px 434px;background-position:-25px -60px}.mega-head .mega-img-silver{background-size:819px 461px;background-position:-289px -69px}.mega-head .mega-img-diamond{width:100px;background-size:761px 428px;background-position:-516px -59px}.mega-col .mega-head h3{font-size:27px}}
