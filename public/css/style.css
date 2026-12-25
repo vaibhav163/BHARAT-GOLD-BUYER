@@ -1991,3 +1991,5 @@ footer{background:var(--maroon2);border-top:none;}
 .ms-items a{font-size:18px;padding:13px 14px}
 .ms-quote{font-size:21px;padding:19px;border-radius:16px}
 @media(max-width:1100px){.dropdown-menu.mega-menu{width:min(920px,96vw)}.mega-head .mega-img{width:118px;height:80px}.mega-head .mega-img-gold{background-size:772px 434px;background-position:-25px -60px}.mega-head .mega-img-silver{background-size:819px 461px;background-position:-289px -69px}.mega-head .mega-img-diamond{width:100px;background-size:761px 428px;background-position:-516px -59px}.mega-col .mega-head h3{font-size:27px}}
+
+.mega-testing{flex-wrap:nowrap}.mega-testing h3{font-size:24px;white-space:nowrap}.dropdown-menu.mega-menu .mega-testing a{font-size:16px;padding:7px 8px;white-space:nowrap}
