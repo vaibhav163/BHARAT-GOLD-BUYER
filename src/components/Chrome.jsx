@@ -10,7 +10,7 @@ import AiAssistant from "./AiAssistant.jsx";
 // Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
 // white header, round gold BGB logo, services dropdown, gold quote button.
 export function Header() {
-  const [menuOpen, setMenuOpen] = useState(false); const [mobileServices, setMobileServices] = useState(false); const [openSection, setOpenSection] = useState("gold");
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <>
       <div className="topbar">
@@ -33,7 +33,26 @@ export function Header() {
             <li><a href="/about">About Us</a></li>
             <li className="dropdown">
               <a href="/what-we-buy">Our Services ▾</a>
-              <div className="dropdown-menu mega-menu"><div className="mega-cols"><div className="mega-col"><div className="mega-head"><span className="mega-img mega-img-gold" role="img" aria-label="Gold bangles"></span><h3>Gold</h3></div><a href="/cash-for-gold">Cash for Gold</a><a href="/sell-gold">Cash Against Gold</a><a href="/sell-old-gold">Sell Old Gold Jewellery</a><a href="/sell-broken-gold">Sell Broken Gold Jewellery</a><a href="/sell-coins">Sell Gold Coins &amp; Bars</a><a href="/scrap-gold-buyer">Sell Scrap Gold</a><a href="/release-pledged-gold">Release Pledged Gold</a></div><div className="mega-col"><div className="mega-head"><span className="mega-img mega-img-silver" role="img" aria-label="Silver bowl and coins"></span><h3>Silver</h3></div><a href="/sell-silver">Cash for Silver</a><a href="/silver-buyer-in-delhi">Sell Silver Jewellery</a><a href="/sell-silver">Sell Silver Coins &amp; Utensils</a></div><div className="mega-col"><div className="mega-head"><span className="mega-img mega-img-diamond" role="img" aria-label="Diamond ring"></span><h3>Diamond</h3></div><a href="/sell-diamonds">Cash for Diamonds</a><a href="/diamond-buyer-in-delhi">Sell Diamond Jewellery</a><a href="/sell-diamonds">Diamond Valuation</a></div></div><div className="mega-testing"><h3>Testing &amp; Valuation</h3><a href="/gold-purity-testing">Gold Purity Testing</a><a href="/gold-valuation">Gold Valuation</a></div></div>
+              <div className="dropdown-menu">
+                <a href="/sell-gold">Cash Against Gold</a>
+                <a href="/cash-for-gold">Cash for Gold</a>
+                <a href="/sell-old-gold">Sell Old Gold</a>
+                <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
+                <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
+                <a href="/gold-purity-testing">Gold Purity Testing</a>
+                <a href="/gold-valuation">Gold Valuation</a>
+                <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
+                <a href="/release-pledged-gold">Release Pledged Gold</a>
+                <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
+                <a href="/gold-rate-today">Gold Rate Today</a>
+                <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
+                <a href="/safe-place-to-sell-gold">Safe Place to Sell Gold</a>
+                <a href="/old-gold-buyer-in-delhi">Old Gold Buyer in Delhi</a>
+                <a href="/cash-for-gold-in-south-delhi">Cash for Gold in South Delhi</a>
+                <a href="/sell-gold-jewellery-in-south-delhi">Sell Gold Jewellery in South Delhi</a>
+                <a href="/sell-silver">Cash for Silver</a>
+                <a href="/sell-diamonds">Cash for Diamond</a>
+              </div>
             </li>
             <li className="dropdown">
               <a href="/our-locations">Our Locations ▾</a>
@@ -52,7 +71,7 @@ export function Header() {
         <div className={"mobile-menu" + (menuOpen ? " open" : "")} onClick={() => setMenuOpen(false)}>
           <a href="/">Home</a>
           <a href="/about">About Us</a>
-          <button type="button" className="mm-services-btn" onClick={(e) => { e.stopPropagation(); setMobileServices(true); }}>Our Services <span>›</span></button>{mobileServices && (<div className="mobile-services" onClick={(e) => e.stopPropagation()}><div className="ms-top"><a className="ms-logo" href="/"><img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="40" height="40" /><span>Bharat Gold Buyer<small>SONA LAO, PAISE PAO</small></span></a><button type="button" className="ms-close" aria-label="Close" onClick={() => { setMobileServices(false); setMenuOpen(false); }}>×</button></div><div className="ms-title"><button type="button" aria-label="Back" onClick={() => setMobileServices(false)}>←</button><h2>Our Services</h2></div><div className="ms-box"><button type="button" className="ms-head" onClick={() => setOpenSection(openSection === "gold" ? "" : "gold")}><span className="mega-img mega-img-gold" role="img" aria-label="Gold bangles"></span><span className="ms-name">Gold</span><span className="ms-arrow">{openSection === "gold" ? "⌃" : "⌄"}</span></button>{openSection === "gold" && (<div className="ms-items"><a href="/cash-for-gold">Cash for Gold</a><a href="/sell-gold">Cash Against Gold</a><a className="ms-highlight" href="/sell-old-gold">Sell Old Gold Jewellery <span>›</span></a><a href="/sell-broken-gold">Sell Broken Gold Jewellery</a><a href="/sell-coins">Sell Gold Coins &amp; Bars</a><a href="/scrap-gold-buyer">Sell Scrap Gold</a><a href="/release-pledged-gold">Release Pledged Gold</a></div>)}</div><div className="ms-box"><button type="button" className="ms-head" onClick={() => setOpenSection(openSection === "silver" ? "" : "silver")}><span className="mega-img mega-img-silver" role="img" aria-label="Silver bowl and coins"></span><span className="ms-name">Silver</span><span className="ms-arrow">{openSection === "silver" ? "⌃" : "⌄"}</span></button>{openSection === "silver" && (<div className="ms-items"><a href="/sell-silver">Cash for Silver</a><a href="/silver-buyer-in-delhi">Sell Silver Jewellery</a><a href="/sell-silver">Sell Silver Coins &amp; Utensils</a></div>)}</div><div className="ms-box"><button type="button" className="ms-head" onClick={() => setOpenSection(openSection === "diamond" ? "" : "diamond")}><span className="mega-img mega-img-diamond" role="img" aria-label="Diamond ring"></span><span className="ms-name">Diamond</span><span className="ms-arrow">{openSection === "diamond" ? "⌃" : "⌄"}</span></button>{openSection === "diamond" && (<div className="ms-items"><a href="/sell-diamonds">Cash for Diamonds</a><a href="/diamond-buyer-in-delhi">Sell Diamond Jewellery</a><a href="/sell-diamonds">Diamond Valuation</a></div>)}</div><div className="ms-box"><button type="button" className="ms-head" onClick={() => setOpenSection(openSection === "testing" ? "" : "testing")}><span className="ms-name">Testing &amp; Valuation</span><span className="ms-arrow">{openSection === "testing" ? "⌃" : "⌄"}</span></button>{openSection === "testing" && (<div className="ms-items"><a href="/gold-purity-testing">Gold Purity Testing</a><a href="/gold-valuation">Gold Valuation</a></div>)}</div><a className="ms-quote" href="/contact">Get a Free Quote</a></div>)}<a href="/what-we-buy">What We Buy</a>
+          <a href="/what-we-buy">What We Buy</a>
           <a href="/sell-gold">Cash Against Gold</a>
           <a href="/sell-silver">Cash For Silver</a>
           <a href="/sell-diamonds">Cash For Diamond</a>

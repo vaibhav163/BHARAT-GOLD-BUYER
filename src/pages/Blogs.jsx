@@ -72,6 +72,7 @@ export function BlogPostPage({ blog: b }) {
 // Market Guide); each slug is mapped to one of the four display buckets.
 const BUCKETS = ["All Articles", "Gold Selling Guides", "Gold Purity Testing", "Gold Rates & Valuation", "Documents & Safety"];
 const BUCKET_OF = {
+  "how-to-compare-gold-buyers-in-delhi": "Gold Selling Guides",
   "can-you-sell-only-part-of-your-gold-jewellery-set": "Gold Selling Guides",
   "things-to-know-before-selling-old-gold-jewellery-delhi": "Gold Selling Guides",
   "blog-questions-before-selling-gold": "Gold Selling Guides",
