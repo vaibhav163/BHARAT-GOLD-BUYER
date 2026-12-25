@@ -2,6 +2,7 @@ import React from "react"; import ReviewsCarousel from "../components/ReviewsCar
 import { PHONE, PHONE_D, PHONE2_D, WA, EMAIL, HOURS_D, MAPS_URL, IMG, AREAS } from "../config.js";
 import { SkeletonImg, GoldCalculator } from "../components/Blocks.jsx";
 import HomeCarousel from "../components/HomeCarousel.jsx";
+import GoldPurityChart from "../components/GoldPurityChart.jsx";
 import { BLOGS } from "../data/core.js";
 
 const FEATURES6 = [
@@ -60,44 +61,8 @@ export default function HomePage() {
 
       <StatsStrip />
 
-      {/* WATCH */}
-      <section className="sec">
-        <div className="ctr">
-          <div className="eyebrow">Watch</div>
-          <h2 className="sec-title">Bharat Gold Buyer in Action</h2>
-          <p className="sec-desc">Two short films on how selling your gold, silver and diamonds works with us — free purity testing, transparent valuation and payment in the same visit.</p>
-          <div className="watch-grid">
-            <div className="film-card">
-              <div className="film-media">
-                <span className="film-tag">Promo Film · 0:12</span>
-                <video controls preload="none" poster="/images/photo-gold2.webp" aria-label="Sona Lao, Paise Pao — Bharat Gold Buyer promotional film">
-                  <source src="/videos/sona-lao-paise-pao.mp4" type="video/mp4" />
-                </video>
-                <div className="film-caption">Sona Lao, Paise Pao — turn unused gold into money</div>
-              </div>
-              <div className="film-body">
-                <h3>Sona Lao, Paise Pao</h3>
-                <p>Old gold sitting unused? See how Bharat Gold Buyer tests it, values it transparently and pays you — with no obligation to sell.</p>
-              </div>
-            </div>
-            <div className="film-card">
-              <div className="film-media">
-                <a className="film-poster" href="/process" aria-label="How selling works — 3 simple steps">
-                  <img src={IMG.coins} alt="How selling gold works at Bharat Gold Buyer — visit, free testing and valuation, payment in the same visit" loading="lazy" />
-                  <span className="film-tag">Promo Film · 0:12</span>
-                  <span className="play-badge">▶</span>
-                  <span className="film-caption">Step 1 — Walk in any day, 10 AM–8 PM. No appointment needed</span>
-                </a>
-              </div>
-              <div className="film-body">
-                <h3>How Selling Works — 3 Simple Steps</h3>
-                <p>Visit, get tested and valued free, then decide. Watch the whole process before you visit our South Extension branch.</p>
-              </div>
-            </div>
-          </div>
-          <p className="film-note">Promotional films with illustrative jewellery imagery — not footage of our branch or staff. Visit us in South Extension to see the real process.</p>
-        </div>
-      </section>
+      {/* GOLD PURITY CHART (replaced Watch section 2026-12-25) */}
+      <GoldPurityChart />
 
       {/* ABOUT */}
       <section className="sec sec-dark" id="about">

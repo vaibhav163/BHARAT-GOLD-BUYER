@@ -7,10 +7,231 @@ import { BLOGS } from "../data/core.js";
 import { makeSubmitHandler, EnquiryStatus } from "../lib/enquiry.jsx";
 import AiAssistant from "./AiAssistant.jsx";
 
-// Topbar + header (dark theme, 2026-12-06): thin dark topbar, dark header,
-// white header, round gold BGB logo, services dropdown, gold quote button.
+// Topbar + header: thin maroon topbar, cream header, round gold BGB logo,
+// mega-menu dropdowns for Our Services / Our Locations (2026-12-25,
+// recreated from owner references — real coded panels, product photo crops
+// only), gold quote button. Hover opens with intent delay + invisible
+// bridge so the mouse path never crosses a gap; click toggles; Esc and
+// outside click close. Mobile uses accordion submenus with the same links.
+const SERVICE_MENU = [
+  {
+    title: "Gold", img: "/images/menu-gold.webp", alt: "Pair of engraved gold bangles",
+    links: [
+      ["Cash for Gold", "/cash-for-gold"],
+      ["Cash Against Gold", "/sell-gold"],
+      ["Sell Old Gold Jewellery", "/sell-old-gold"],
+      ["Sell Broken Gold Jewellery", "/sell-broken-gold"],
+      ["Sell Gold Coins & Bars", "/sell-coins"],
+      ["Sell Scrap Gold", "/scrap-gold-buyer"],
+      ["Release Pledged Gold", "/release-pledged-gold"],
+    ],
+  },
+  {
+    title: "Silver", img: "/images/menu-silver.webp", alt: "Engraved silver bowl with silver coins",
+    links: [
+      ["Cash for Silver", "/sell-silver"],
+      ["Sell Silver Jewellery", "/silver-buyer-in-delhi"],
+      ["Sell Silver Coins & Utensils", "/sell-coins"],
+    ],
+  },
+  {
+    title: "Diamond", img: "/images/menu-diamond.webp", alt: "Solitaire diamond ring",
+    links: [
+      ["Cash for Diamonds", "/sell-diamonds"],
+      ["Sell Diamond Jewellery", "/diamond-buyer-in-delhi"],
+      ["Diamond Valuation", "/diamond-buyer-in-delhi"],
+    ],
+  },
+];
+
+const LOCATION_MENU = [
+  [
+    ["Delhi", "/sell-gold-in-delhi"],
+    ["South Delhi", "/sell-gold-in-south-delhi"],
+    ["South Extension", "/gold-buyer-in-south-extension"],
+    ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"],
+    ["Defence Colony", "/gold-buyer-in-defence-colony"],
+  ],
+  [
+    ["Greater Kailash", "/gold-buyer-in-greater-kailash"],
+    ["Saket", "/gold-buyer-in-saket"],
+    ["Kotla Mubarakpur", "/gold-buyer-in-kotla-mubarakpur"],
+    ["Hauz Khas", "/gold-buyer-in-hauz-khas"],
+    ["Nehru Place", "/gold-buyer-in-nehru-place"],
+  ],
+  [
+    ["Kalkaji", "/gold-buyer-in-kalkaji"],
+    ["Malviya Nagar", "/gold-buyer-in-malviya-nagar"],
+    ["Green Park", "/gold-buyer-in-green-park"],
+    ["Sarita Vihar", "/gold-buyer-in-sarita-vihar"],
+    ["Okhla", "/gold-buyer-in-okhla"],
+  ],
+];
+
+const ScaleMenuIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3v18M6 21h12M12 6H5m7 0h7M5 6 2.5 12a3.5 3.5 0 0 0 5 0L5 6zm14 0L16.5 12a3.5 3.5 0 0 0 5 0L19 6z" /></svg>
+);
+const MicroscopeIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M10 3v6M8 3h4M10 9a5 5 0 0 0 5 5h1M6 21h13M9 21c0-3 1-5 3-6M14 14l3.5-3.5" /></svg>
+);
+const GoldBarsIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 8h6l1.5 4h-9L9 8zM4.5 15h6L12 19H3l1.5-4zM13.5 15h6L21 19h-9l1.5-4z" /></svg>
+);
+const PinMenuIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z" /><circle cx="12" cy="10" r="2.6" /></svg>
+);
+const NavArrowIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg>
+);
+
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState(null);
+  const [mobileSub, setMobileSub] = useState(null);
+  const closeTimer = React.useRef(null);
+
+  const openNow = (name) => {
+    if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; }
+    setOpenMenu(name);
+  };
+  const closeSoon = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setOpenMenu(null), 280);
+  };
+  const toggleMenu = (name) => {
+    if (closeTimer.current) { clearTimeout(closeTimer.current); closeTimer.current = null; }
+    setOpenMenu(openMenu === name ? null : name);
+  };
+
+  useEffect(() => {
+    if (!openMenu) return undefined;
+    const onKey = (e) => { if (e.key === "Escape") setOpenMenu(null); };
+    const onClick = (e) => {
+      if (!e.target.closest(".mega-item")) setOpenMenu(null);
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("click", onClick);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("click", onClick);
+    };
+  }, [openMenu]);
+
+  const megaItem = (name, label, panel) => (
+    <li
+      className={"mega-item" + (openMenu === name ? " open" : "")}
+      onMouseEnter={() => openNow(name)}
+      onMouseLeave={closeSoon}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) closeSoon(); }}
+    >
+      <button
+        type="button"
+        className="mega-trigger"
+        aria-expanded={openMenu === name}
+        aria-haspopup="true"
+        onClick={() => toggleMenu(name)}
+      >
+        {label}
+        <span className="mega-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div className="mega-bridge" aria-hidden={openMenu !== name}>
+        <div className="mega-panel" role="menu" aria-label={label}>
+          {panel}
+        </div>
+      </div>
+    </li>
+  );
+
+  const servicesPanel = (
+    <div className="mega-services">
+      {SERVICE_MENU.map((col) => (
+        <div key={col.title} className={"mega-col mega-col-" + col.title.toLowerCase()}>
+          <div className="mega-col-head">
+            <img src={col.img} alt={col.alt} width="242" height="154" loading="lazy" />
+            <div>
+              <span className="mega-col-title">{col.title}</span>
+              <span className="mega-col-rule" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div className="mega-links">
+            {col.links.map(([label, href]) => (
+              <a key={label} href={href} role="menuitem">
+                <span>{label}</span>
+                <span className="mega-link-arrow" aria-hidden="true"><NavArrowIcon /></span>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+      <div className="mega-testing">
+        <div className="mega-testing-head">
+          <span className="mega-testing-icon"><ScaleMenuIcon /></span>
+          <span className="mega-testing-title">Testing &amp; Valuation</span>
+          <span className="mega-testing-rule" aria-hidden="true"></span>
+        </div>
+        <div className="mega-testing-links">
+          <a href="/gold-purity-testing" role="menuitem">
+            <span className="mega-testing-link-icon"><MicroscopeIcon /></span>
+            Gold Purity Testing
+          </a>
+          <a href="/gold-valuation" role="menuitem">
+            <span className="mega-testing-link-icon"><GoldBarsIcon /></span>
+            Gold Valuation
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+
+  const locationsPanel = (
+    <div className="mega-locations">
+      <aside className="mega-branch">
+        <p className="mega-branch-eyebrow"><span className="mega-branch-pin"><PinMenuIcon /></span> Our Branch</p>
+        <p className="mega-branch-name">South Extension Part I</p>
+        <p className="mega-branch-addr">1515, Upper Ground Floor,<br />Wazir Nagar, New Delhi 110003</p>
+        <a className="mega-directions" href={MAPS_URL} target="_blank" rel="noreferrer" role="menuitem">
+          <span className="mega-directions-icon" aria-hidden="true">➤</span> Get Directions
+        </a>
+        <img className="mega-skyline" src="/images/menu-skyline.webp" width="414" height="100" loading="lazy"
+          alt="" aria-hidden="true" />
+      </aside>
+      <div className="mega-areas">
+        <p className="mega-areas-title">Areas We Serve</p>
+        <span className="mega-col-rule mega-areas-rule" aria-hidden="true"></span>
+        <div className="mega-areas-cols">
+          {LOCATION_MENU.map((col, i) => (
+            <div key={i} className="mega-links mega-area-col">
+              {col.map(([label, href]) => (
+                <a key={label} href={href} role="menuitem">
+                  <span>{label}</span>
+                  <span className="mega-link-arrow" aria-hidden="true"><NavArrowIcon /></span>
+                </a>
+              ))}
+            </div>
+          ))}
+        </div>
+        <a className="mega-view-all" href="/our-locations" role="menuitem">
+          View All Areas <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  );
+
+  const mobileAccordion = (name, label, content) => (
+    <div className={"mm-acc" + (mobileSub === name ? " open" : "")}>
+      <button
+        type="button"
+        className="mm-acc-btn"
+        aria-expanded={mobileSub === name}
+        onClick={(e) => { e.stopPropagation(); setMobileSub(mobileSub === name ? null : name); }}
+      >
+        {label}
+        <span className="mega-chevron" aria-hidden="true">▾</span>
+      </button>
+      {mobileSub === name ? <div className="mm-acc-body">{content}</div> : null}
+    </div>
+  );
+
   return (
     <>
       <div className="topbar">
@@ -31,36 +252,8 @@ export function Header() {
           <ul className="nav-links">
             <li><a href="/">Home</a></li>
             <li><a href="/about">About Us</a></li>
-            <li className="dropdown">
-              <a href="/what-we-buy">Our Services ▾</a>
-              <div className="dropdown-menu">
-                <a href="/sell-gold">Cash Against Gold</a>
-                <a href="/cash-for-gold">Cash for Gold</a>
-                <a href="/sell-old-gold">Sell Old Gold</a>
-                <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
-                <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
-                <a href="/gold-purity-testing">Gold Purity Testing</a>
-                <a href="/gold-valuation">Gold Valuation</a>
-                <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
-                <a href="/release-pledged-gold">Release Pledged Gold</a>
-                <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
-                <a href="/gold-rate-today">Gold Rate Today</a>
-                <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
-                <a href="/safe-place-to-sell-gold">Safe Place to Sell Gold</a>
-                <a href="/old-gold-buyer-in-delhi">Old Gold Buyer in Delhi</a>
-                <a href="/cash-for-gold-in-south-delhi">Cash for Gold in South Delhi</a>
-                <a href="/sell-gold-jewellery-in-south-delhi">Sell Gold Jewellery in South Delhi</a>
-                <a href="/sell-silver">Cash for Silver</a>
-                <a href="/sell-diamonds">Cash for Diamond</a>
-              </div>
-            </li>
-            <li className="dropdown">
-              <a href="/our-locations">Our Locations ▾</a>
-              <div className="dropdown-menu">
-                <a className="dd-all" href="/our-locations">All Locations &amp; Branch</a>
-                {AREAS.slice(0, 13).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
-              </div>
-            </li>
+            {megaItem("services", "Our Services", servicesPanel)}
+            {megaItem("locations", "Our Locations", locationsPanel)}
             <li><a href="/why-choose-us">Why Choose Us</a></li>
             <li><a href="/blog">Blog</a></li>
             <li><a href="/contact">Contact Us</a></li>
@@ -71,19 +264,26 @@ export function Header() {
         <div className={"mobile-menu" + (menuOpen ? " open" : "")} onClick={() => setMenuOpen(false)}>
           <a href="/">Home</a>
           <a href="/about">About Us</a>
-          <a href="/what-we-buy">What We Buy</a>
-          <a href="/sell-gold">Cash Against Gold</a>
-          <a href="/sell-silver">Cash For Silver</a>
-          <a href="/sell-diamonds">Cash For Diamond</a>
-          <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
-          <a href="/gold-buyer-near-me">Gold Buyer Near Me</a>
-          <a href="/instant-cash-for-gold">Instant Cash for Gold</a>
-          <a href="/release-pledged-gold">Release Pledged Gold</a>
-          <a href="/gold-rate-today">Gold Rate Today</a>
-          <a href="/process">How It Works</a>
-          <a href="/our-locations">Our Locations</a>
-          <span className="mm-label">Areas We Serve</span>
-          {AREAS.map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
+          {mobileAccordion("services", "Our Services", (
+            <>
+              {SERVICE_MENU.map((col) => (
+                <React.Fragment key={col.title}>
+                  <span className="mm-label">{col.title}</span>
+                  {col.links.map(([label, href]) => (<a key={label} href={href}>{label}</a>))}
+                </React.Fragment>
+              ))}
+              <span className="mm-label">Testing &amp; Valuation</span>
+              <a href="/gold-purity-testing">Gold Purity Testing</a>
+              <a href="/gold-valuation">Gold Valuation</a>
+            </>
+          ))}
+          {mobileAccordion("locations", "Our Locations", (
+            <>
+              <span className="mm-label">Areas We Serve</span>
+              {LOCATION_MENU.flat().map(([label, href]) => (<a key={label} href={href}>{label}</a>))}
+              <a href="/our-locations">View All Areas →</a>
+            </>
+          ))}
           <a href="/why-choose-us">Why Choose Us</a>
           <a href="/gallery">Gallery</a>
           <a href="/faq">FAQs</a>

@@ -25,6 +25,7 @@ import {
 } from "./pages/Areas.jsx";
 import DelhiGoldBuyerPage, { DELHI_FAQS } from "./pages/DelhiGoldBuyer.jsx";
 import LajpatGoldBuyerPage, { LAJPAT_FAQS } from "./pages/LajpatGoldBuyer.jsx";
+import AreaGoldBuyerPage, { NEW_AREAS, areaPageFaqs } from "./pages/AreaGoldBuyer.jsx";
 import { BlogIndexPage, BlogPostPage, blogPostSchemas } from "./pages/Blogs.jsx";
 import { PrivacyPage, TermsPage, SitemapPage, NotFoundPage } from "./pages/Legal.jsx";
 import {
@@ -308,6 +309,15 @@ export const ROUTES = [
   R("/gold-buyer-in-vasant-kunj", "Gold Buyer in Vasant Kunj | Sell Gold — Bharat Gold Buyer (South Extension)",
     "Sell gold near Vasant Kunj at Bharat Gold Buyer, South Extension — via Nelson Mandela Marg & Ring Road, or Chhatarpur metro to INA. Machine-tested valuation & instant payment.",
     <VasantKunjPage />, areaSchemas("Vasant Kunj", "gold-buyer-in-vasant-kunj", areaFaqs("Vasant Kunj")), { priority: "0.8" }),
+
+  // ----- new area pages (2026-12-25, owner order: NOT in navbar/footer) -----
+  ...NEW_AREAS.map((a) =>
+    R("/" + a.slug, `Gold Buyer in ${a.name} | Sell Gold — Bharat Gold Buyer (South Extension)`,
+      `Sell gold near ${a.name} at Bharat Gold Buyer, South Extension — free German Karat Meter purity testing, transparent valuation and same-visit payment. Open all 7 days, call +91 9990780499.`,
+      <AreaGoldBuyerPage area={a} />,
+      [bc([["Home", ""], ["Our Locations", "our-locations"], [a.name, a.slug]]), faqLd(areaPageFaqs(a))],
+      { priority: "0.8" })
+  ),
 
   // ----- blog -----
   R("/blog", "Blog | Gold Selling Tips & Guides, Delhi — Bharat Gold Buyer",
