@@ -33,26 +33,7 @@ export function Header() {
             <li><a href="/about">About Us</a></li>
             <li className="dropdown">
               <a href="/what-we-buy">Our Services ▾</a>
-              <div className="dropdown-menu">
-                <a href="/sell-gold">Cash Against Gold</a>
-                <a href="/cash-for-gold">Cash for Gold</a>
-                <a href="/sell-old-gold">Sell Old Gold</a>
-                <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
-                <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
-                <a href="/gold-purity-testing">Gold Purity Testing</a>
-                <a href="/gold-valuation">Gold Valuation</a>
-                <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
-                <a href="/release-pledged-gold">Release Pledged Gold</a>
-                <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
-                <a href="/gold-rate-today">Gold Rate Today</a>
-                <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
-                <a href="/safe-place-to-sell-gold">Safe Place to Sell Gold</a>
-                <a href="/old-gold-buyer-in-delhi">Old Gold Buyer in Delhi</a>
-                <a href="/cash-for-gold-in-south-delhi">Cash for Gold in South Delhi</a>
-                <a href="/sell-gold-jewellery-in-south-delhi">Sell Gold Jewellery in South Delhi</a>
-                <a href="/sell-silver">Cash for Silver</a>
-                <a href="/sell-diamonds">Cash for Diamond</a>
-              </div>
+              <div className="dropdown-menu mega-menu"><div className="mega-cols"><div className="mega-col"><img className="mega-img mega-img-gold" src={IMG.gold} alt="Gold bangles and jewellery" /><h3>Gold</h3><a href="/cash-for-gold">Cash for Gold</a><a href="/sell-gold">Cash Against Gold</a><a href="/sell-old-gold">Sell Old Gold Jewellery</a><a href="/sell-broken-gold">Sell Broken Gold Jewellery</a><a href="/sell-coins">Sell Gold Coins &amp; Bars</a><a href="/scrap-gold-buyer">Sell Scrap Gold</a><a href="/release-pledged-gold">Release Pledged Gold</a></div><div className="mega-col"><img className="mega-img mega-img-silver" src={IMG.silver} alt="Silver jewellery, coins and utensils" /><h3>Silver</h3><a href="/sell-silver">Cash for Silver</a><a href="/silver-buyer-in-delhi">Sell Silver Jewellery</a><a href="/sell-silver">Sell Silver Coins &amp; Utensils</a></div><div className="mega-col"><img className="mega-img mega-img-diamond" src={IMG.diamond} alt="Diamond ring and jewellery" /><h3>Diamond</h3><a href="/sell-diamonds">Cash for Diamonds</a><a href="/diamond-buyer-in-delhi">Sell Diamond Jewellery</a><a href="/sell-diamonds">Diamond Valuation</a></div></div><div className="mega-testing"><h3>Testing &amp; Valuation</h3><a href="/gold-purity-testing">Gold Purity Testing</a><a href="/gold-valuation">Gold Valuation</a></div></div>
             </li>
             <li className="dropdown">
               <a href="/our-locations">Our Locations ▾</a>
