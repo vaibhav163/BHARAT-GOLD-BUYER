@@ -4,12 +4,17 @@ import { faqLd, breadcrumbLd, serviceLd } from "./lib/schema.js";
 import { CORE_FAQS, HOME_FAQS, BLOGS } from "./data/core.js";
 import HomePage from "./pages/Home.jsx";
 import {
-  AboutPage, WhatWeBuyPage, ProcessPage, GalleryPage, FaqPage, LocationsPage,
+  ProcessPage, GalleryPage, LocationsPage,
 } from "./pages/Simple.jsx";
+import AboutPageNew from "./pages/AboutPageNew.jsx";
+import WhatWeBuyPageNew, { WHATWEBUY_FAQS } from "./pages/WhatWeBuyPageNew.jsx";
+import FaqPageNew, { FAQ_ALL } from "./pages/FaqPageNew.jsx";
+import SellSilverPageNew, { SILVER_FAQS } from "./pages/SellSilverPage.jsx";
+import SellDiamondsPageNew, { DIAMOND_FAQS } from "./pages/SellDiamondsPage.jsx";
 import ContactPage from "./pages/ContactPage.jsx";
 import WhyChooseUsPage from "./pages/WhyChooseUsPage.jsx";
 import {
-  SellGoldPage, CashForGoldPage, SellOldGoldPage, SellSilverPage, SellDiamondsPage,
+  SellGoldPage, CashForGoldPage, SellOldGoldPage,
   SellCoinsPage, ReleasePledgedGoldPage, GoldRatePage, ScrapGoldBuyerPage,
   SellBrokenGoldPage, GoldExchangePage, InstantCashPage,
   GoldCoinBuyerDelhiPage, SilverBuyerDelhiPage, DiamondBuyerDelhiPage,
@@ -60,11 +65,11 @@ export const ROUTES = [
 
   R("/about", "About Us | Bharat Gold Buyer — Trusted Gold Buyer in South Extension, Delhi",
     "Bharat Gold Buyer at Wazir Nagar, South Extension buys gold, silver, diamonds & coins with German Karat Meter testing, transparent valuation and instant payment. Know who you're selling to.",
-    <AboutPage />, [bc([["Home", ""], ["About Us", "about"]])]),
+    <AboutPageNew />, [bc([["Home", ""], ["About Us", "about"]])]),
 
   R("/what-we-buy", "What We Buy | Gold, Silver, Diamonds & Coins — Bharat Gold Buyer, Delhi",
     "We buy gold jewellery, silver articles, diamond jewellery and gold/silver coins in South Delhi — with or without hallmark or bill. Free German Karat Meter testing & instant payment.",
-    <WhatWeBuyPage />, [bc([["Home", ""], ["What We Buy", "what-we-buy"]])]),
+    <WhatWeBuyPageNew />, [bc([["Home", ""], ["What We Buy", "what-we-buy"]]), faqLd(WHATWEBUY_FAQS)]),
 
   R("/process", "How to Sell Gold in 3 Easy Steps | Bharat Gold Buyer, South Extension, Delhi",
     "Visit our South Extension branch, get your gold evaluated on a German Karat Meter, and receive instant payment. Selling gold at Bharat Gold Buyer in 3 easy steps.",
@@ -91,7 +96,7 @@ export const ROUTES = [
 
   R("/faq", "FAQs | Selling Gold, Silver & Diamonds in Delhi — Bharat Gold Buyer",
     "Appointment, items bought, how price is determined, testing charges, payment timing, documents and safety — every question about selling gold in Delhi, answered by Bharat Gold Buyer.",
-    <FaqPage />, [bc([["Home", ""], ["FAQs", "faq"]]), faqLd(F)]),
+    <FaqPageNew />, [bc([["Home", ""], ["FAQs", "faq"]]), faqLd(FAQ_ALL)]),
 
   R("/contact", "Contact Us | Bharat Gold Buyer — South Extension, New Delhi",
     `Visit Bharat Gold Buyer at ${STREET}, ${CITY} ${PIN}. Call or WhatsApp ${PHONE_D}. Open 7 days, ${HOURS_D}. Get directions & a free gold valuation.`,
@@ -112,11 +117,11 @@ export const ROUTES = [
 
   R("/sell-silver", "Cash For Silver in Delhi | Sell Silver Jewellery, Utensils & Coins — Bharat Gold Buyer",
     "Sell silver jewellery, utensils, articles & coins in Delhi. Weighed in front of you, valued at the day's silver rate, instant payment. Call +91 9990780499.",
-    <SellSilverPage />, svcSchemas("Cash For Silver", "sell-silver", [F[4], F[9]]), { priority: "0.8" }),
+    <SellSilverPageNew />, svcSchemas("Cash For Silver", "sell-silver", SILVER_FAQS), { priority: "0.8" }),
 
   R("/sell-diamonds", "Cash For Diamond in Delhi | Diamond Jewellery Buyer — Bharat Gold Buyer",
     "Sell diamond rings, solitaires & diamond jewellery in Delhi. Careful diamond evaluation plus the gold setting valued separately. Instant payment. Call +91 9990780499.",
-    <SellDiamondsPage />, svcSchemas("Cash For Diamond", "sell-diamonds", [F[0], F[4]]), { priority: "0.8" }),
+    <SellDiamondsPageNew />, svcSchemas("Cash For Diamond", "sell-diamonds", DIAMOND_FAQS), { priority: "0.8" }),
 
   R("/sell-coins", "Sell Gold & Silver Coins in Delhi | Coin Buyer — Bharat Gold Buyer, South Extension",
     "Sell gold and silver coins in Delhi — investment, temple & commemorative coins and bars valued by weight, purity & the day's rate. Instant payment. Call +91 9990780499.",
