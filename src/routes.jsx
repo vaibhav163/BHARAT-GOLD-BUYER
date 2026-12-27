@@ -11,6 +11,10 @@ import WhatWeBuyPageNew, { WHATWEBUY_FAQS } from "./pages/WhatWeBuyPageNew.jsx";
 import FaqPageNew, { FAQ_ALL } from "./pages/FaqPageNew.jsx";
 import SellSilverPageNew, { SILVER_FAQS } from "./pages/SellSilverPage.jsx";
 import SellDiamondsPageNew, { DIAMOND_FAQS } from "./pages/SellDiamondsPage.jsx";
+import GoldValuationPageNew, { VALUATION_FAQS } from "./pages/GoldValuationPageNew.jsx";
+import GoldPurityTestingPageNew, { PURITY_FAQS } from "./pages/GoldPurityTestingPageNew.jsx";
+import SouthDelhiPageNew, { SOUTH_DELHI_FAQS } from "./pages/SouthDelhiPageNew.jsx";
+import SouthExtensionPageNew, { SOUTH_EXTENSION_FAQS } from "./pages/SouthExtensionPageNew.jsx";
 import ContactPage from "./pages/ContactPage.jsx";
 import WhyChooseUsPage from "./pages/WhyChooseUsPage.jsx";
 import {
@@ -202,13 +206,13 @@ export const ROUTES = [
 
   R("/gold-purity-testing", "Gold Purity Testing in Delhi | Free German Karat Meter Test — Bharat Gold Buyer",
     "Free gold purity testing in Delhi — German Karat Meter, exact karat on screen, zero damage. No obligation to sell. South Extension branch.",
-    <GoldPurityTestingPage />,
-    [bc([["Home", ""], ["Gold Purity Testing", "gold-purity-testing"]]), faqLd([F[2]]), serviceLd("Gold Purity Testing", "Delhi")], { priority: "0.8" }),
+    <GoldPurityTestingPageNew />,
+    [bc([["Home", ""], ["Gold Purity Testing", "gold-purity-testing"]]), faqLd(PURITY_FAQS), serviceLd("Gold Purity Testing", "Delhi")], { priority: "0.8" }),
 
   R("/gold-valuation", "Gold Valuation in Delhi | Free Jewellery & Diamond Valuation — Bharat Gold Buyer",
     "Free gold valuation in Delhi — Karat Meter purity, counter weighing & the day's rate, every figure shown to you. Valuation without selling, no obligation.",
-    <GoldValuationPage />,
-    [bc([["Home", ""], ["Gold Valuation", "gold-valuation"]]), faqLd([F[9]]), serviceLd("Gold Valuation")], { priority: "0.8" }),
+    <GoldValuationPageNew />,
+    [bc([["Home", ""], ["Gold Valuation", "gold-valuation"]]), faqLd(VALUATION_FAQS), serviceLd("Gold Valuation")], { priority: "0.8" }),
 
   // ----- area pages (single branch in South Extension) -----
   R("/sell-gold-in-delhi", "Gold Buyer in Delhi | Sell Gold — Bharat Gold Buyer (South Extension Branch)",
@@ -219,11 +223,13 @@ export const ROUTES = [
 
   R("/sell-gold-in-south-delhi", "Sell Gold in South Delhi | Trusted Gold Buyer — Bharat Gold Buyer, South Extension",
     "Sell gold in South Delhi at Bharat Gold Buyer — in South Delhi itself, at Wazir Nagar, South Extension. Karat Meter testing, the day's rate, instant payment.",
-    <SouthDelhiPage />, areaSchemas("South Delhi", "sell-gold-in-south-delhi", areaFaqs("South Delhi")), { priority: "0.9" }),
+    <SouthDelhiPageNew />, areaSchemas("South Delhi", "sell-gold-in-south-delhi", SOUTH_DELHI_FAQS), { priority: "0.9" }),
 
   R("/gold-buyer-in-south-extension", "Gold Buyer in South Extension | Sell Gold at Wazir Nagar — Bharat Gold Buyer",
     "Gold buyer in South Extension — our branch is in South Extension Part I itself. Free Karat Meter testing, transparent valuation & instant payment. Call +91 9990780499.",
-    <SouthExtensionPage />, areaSchemas("South Extension", "gold-buyer-in-south-extension", areaFaqs("South Extension")), { priority: "0.9" }),
+    <SouthExtensionPageNew />,
+    [bc([["Home", ""], ["Our Locations", "our-locations"], ["South Extension", "gold-buyer-in-south-extension"]]), faqLd(SOUTH_EXTENSION_FAQS)],
+    { priority: "0.9" }),
 
   R("/gold-buyer-in-south-extension-part-1", "Gold Buyer in South Extension Part I | Bharat Gold Buyer, Wazir Nagar",
     "Gold buyer in South Extension Part I — Bharat Gold Buyer's branch is at 1515 Wazir Nagar, in Part I itself. Free purity testing & instant payment.",
