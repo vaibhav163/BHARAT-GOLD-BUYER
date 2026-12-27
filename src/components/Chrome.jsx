@@ -386,77 +386,46 @@ export function Footer() {
           <a className="btn-outline-light" href={MAPS_URL} target="_blank" rel="noreferrer">Get Directions</a>
         </div>
       </section>
-      <footer>
-        <div className="footer-grid">
-          <div>
+      
+      <footer className="bgb-footer">
+        <div className="bgb-foot-grid">
+          <div className="bgb-foot-col bgb-foot-brand">
             <div className="footer-logo-row">
-              <img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="46" height="46" style={{ borderRadius: "50%" }} />
-              <div className="footer-brand">Bharat Gold Buyer<small>Sona Lao, Paise Pao</small></div>
+              <img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="46" height="46" style={{ borderRadius: "50%", objectFit: "cover" }} />
+              <div className="footer-brand">Bharat Gold Buyer<small>SONA LAO, PAISE PAO</small></div>
             </div>
-            <p className="footer-desc">
-              Sona Lao, Paise Pao. We buy gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and convenient payment at our South Extension branch in New Delhi.
-            </p>
+            <p>Sona Lao, Paise Pao. We buy gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and convenient payment at our South Extension branch in New Delhi.</p>
           </div>
-          <div className="f-col">
-            <h4>Quick Links</h4>
-            <a href="/">Home</a>
-            <a href="/about">About Us</a>
-            <a href="/what-we-buy">What We Buy</a>
-            <a href="/process">How It Works</a>
-            <a href="/why-choose-us">Why Choose Us</a>
-            <a href="/gallery">Gallery</a>
-            <a href="/blog">Blog</a>
-            <a href="/faq">FAQs</a>
-            <a href="/contact">Contact Us</a>
-            <a href="/sitemap">Sitemap</a>
-          </div>
-          <div className="f-col">
-            <h4>Our Services</h4>
-            <a href="/sell-gold">Cash Against Gold</a>
-            <a href="/cash-for-gold">Cash for Gold</a>
-            <a href="/sell-old-gold">Sell Old Gold</a>
-            <a href="/sell-broken-gold">Sell Broken Gold Jewellery</a>
-            <a href="/scrap-gold-buyer">Scrap Gold Buyer</a>
-            <a href="/gold-purity-testing">Gold Purity Testing</a>
-            <a href="/gold-valuation">Gold Valuation</a>
-            <a href="/gold-exchange">Gold Exchange Service</a>
-            <a href="/instant-cash-for-gold">Instant Cash for Gold</a>
-            <a href="/gold-buyer-near-me">Gold Buyer Near Me</a>
-            <a href="/sell-silver">Cash for Silver</a>
-            <a href="/sell-diamonds">Cash for Diamond</a>
-            <a href="/sell-coins">Sell Gold &amp; Silver Coins</a>
-            <a href="/release-pledged-gold">Release Pledged Gold</a>
-            <a href="/best-gold-buyer-in-delhi">Best Gold Buyer in Delhi</a>
-            <a href="/gold-rate-today">Gold Rate Today</a>
-            <a href="/where-to-sell-gold">How &amp; Where to Sell Gold</a>
-          </div>
-          <div className="f-col">
-            <h4>Areas We Serve</h4>
-            {AREAS.slice(0, 13).map(([u, n]) => (<a key={u} href={"/" + u}>Gold Buyer in {n}</a>))}
-            <a href="/our-locations">All Areas &amp; Branch →</a>
-          </div>
-          <div className="f-col">
-            <h4>Latest Blogs</h4>
-            {[...BLOGS].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 4).map((b) => (
-              <a key={b.slug} href={"/" + b.slug}>{b.h1}</a>
-            ))}
-            <a href="/blog">All Articles →</a>
-          </div>
-          <div className="f-col">
-            <h4>Contact &amp; Hours</h4>
-            <p className="footer-desc">{ADDRESS_LINE}</p>
-            <p className="footer-desc">
-              <a href={`tel:${PHONE}`}>{PHONE_D}</a><br />
-              <a href="tel:+919821598950">{PHONE2_D}</a><br />
-              <a href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
-              Open All 7 Days: {HOURS_D}<br />
-              Nearest Metro: South Extension (Pink Line)
-            </p>
+          {[
+            ["QUICK LINKS", [["Home", "/"], ["About Us", "/about"], ["What We Buy", "/what-we-buy"], ["Why Choose Us", "/why-choose-us"], ["Blog", "/blog"], ["FAQs", "/faq"], ["Contact Us", "/contact"], ["Sitemap", "/sitemap"]]],
+            ["GOLD SERVICES", [["Cash for Gold", "/cash-for-gold"], ["Cash Against Gold", "/sell-gold"], ["Sell Old Gold Jewellery", "/sell-old-gold"], ["Sell Broken Gold Jewellery", "/sell-broken-gold"], ["Sell Gold Coins & Bars", "/sell-coins"], ["Sell Scrap Gold", "/scrap-gold-buyer"], ["Release Pledged Gold", "/release-pledged-gold"]]],
+            ["SILVER & DIAMONDS", [["Cash for Silver", "/sell-silver"], ["Sell Silver Jewellery", "/silver-buyer-in-delhi"], ["Sell Silver Coins & Utensils", "/sell-coins"], ["Cash for Diamonds", "/sell-diamonds"], ["Sell Diamond Jewellery", "/diamond-buyer-in-delhi"], ["Diamond Valuation", "/diamond-buyer-in-delhi"]]],
+            ["TESTING & VALUATION", [["Gold Purity Testing", "/gold-purity-testing"], ["Gold Valuation", "/gold-valuation"]]],
+          ].map(([heading, links]) => (
+            <nav className="bgb-foot-col" key={heading} aria-label={heading}>
+              <h4>{heading}</h4>
+              {links.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
+            </nav>
+          ))}
+          <div className="bgb-foot-col bgb-foot-contact">
+            <h4>CONTACT &amp; HOURS</h4>
+            <p><span className="bgb-ico" aria-hidden="true">📍</span><span>1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, New Delhi – 110003</span></p>
+            <a href="tel:+919990780499"><span className="bgb-ico" aria-hidden="true">📞</span>+91 9990780499</a>
+            <a href="https://wa.me/919821598950" target="_blank" rel="noreferrer"><span className="bgb-ico" aria-hidden="true">💬</span>+91 9821598950</a>
+            <a href="mailto:bharatgoldbuyer@gmail.com"><span className="bgb-ico" aria-hidden="true">✉️</span>bharatgoldbuyer@gmail.com</a>
+            <p><span className="bgb-ico" aria-hidden="true">🕙</span><span>Open all 7 days, 10:00 AM – 8:00 PM</span></p>
+            <a className="bgb-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bharat+Gold+Buyer%2C+1515+Upper+Ground+Floor%2C+Wazir+Nagar%2C+South+Extension+Part+I%2C+New+Delhi+110003" target="_blank" rel="noreferrer"><span className="bgb-ico" aria-hidden="true">📍</span>Get Directions</a>
           </div>
         </div>
-        <div className="footer-bottom">
-          <span>© 2026 Bharat Gold Buyer. All Rights Reserved. | {ADDRESS_LINE}</span>
+        <div className="bgb-areas">
+          <div className="bgb-areas-label">AREAS WE SERVE</div>
+          <div className="bgb-areas-links">
+            <div>{[["Delhi", "/sell-gold-in-delhi"], ["South Delhi", "/sell-gold-in-south-delhi"], ["South Extension", "/gold-buyer-in-south-extension"], ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"], ["Defence Colony", "/gold-buyer-in-defence-colony"]].map(([label, href]) => <a key={label} href={href}><span className="bgb-ico" aria-hidden="true">📍</span>{label}</a>)}</div>
+            <div>{[["Greater Kailash", "/gold-buyer-in-greater-kailash"], ["Saket", "/gold-buyer-in-saket"], ["Kotla Mubarakpur", "/gold-buyer-in-kotla-mubarakpur"], ["Hauz Khas", "/gold-buyer-in-hauz-khas"]].map(([label, href]) => <a key={label} href={href}><span className="bgb-ico" aria-hidden="true">📍</span>{label}</a>)}</div>
+          </div>
+          <a className="bgb-view-areas" href="/our-locations">View All Areas →</a>
         </div>
+        <div className="bgb-copy">© 2026 Bharat Gold Buyer. All Rights Reserved. | 1515, Upper Ground Floor, Wazir Nagar, South Extension Part I, New Delhi – 110003, India</div>
       </footer>
       <AiAssistant />
       <div className="sticky-call">
