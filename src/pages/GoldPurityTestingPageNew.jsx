@@ -94,26 +94,26 @@ const WaBtn = ({ className = "dl-btn-wa", children = "WhatsApp Us" }) => (
   <a className={className} href={WA} target="_blank" rel="noreferrer"><WaIcon /> {children}</a>
 );
 
-function QuoteForm({ id, nameId, title, sub, selectLabel, selectName, options, defaultValue, getItem, note, rowFields = false }) {
+function QuoteForm({ id, nameId, title, sub, selectLabel, selectName, options, defaultValue, getItem, note, rowFields = false, hideLabels = false }) {
   const [status, setStatus] = useState(null);
   const onSubmit = makeSubmitHandler(getItem, setStatus);
   const nameField = (
-    <label className="pt-field">Full Name
-      <input id={nameId} type="text" name="name" placeholder="Enter your full name" autoComplete="name" required />
+    <label className="pt-field"><span className={hideLabels ? "pt-sr-only" : undefined}>Full Name</span>
+      <input id={nameId} type="text" name="name" placeholder={hideLabels ? "Full Name" : "Enter your full name"} autoComplete="name" required />
     </label>
   );
   const phoneField = (
-    <label className="pt-field">Mobile Number
-      <input type="tel" name="phone" placeholder="Enter 10-digit mobile number" autoComplete="tel-national"
+    <label className="pt-field"><span className={hideLabels ? "pt-sr-only" : undefined}>Mobile Number</span>
+      <input type="tel" name="phone" placeholder={hideLabels ? "Mobile Number" : "Enter 10-digit mobile number"} autoComplete="tel-national"
         inputMode="numeric" pattern="[0-9]{10}" maxLength="10" required />
     </label>
   );
   return (
     <form className="pt-form-card" id={id} onSubmit={onSubmit}>
       <h2 className="pt-form-title">{title}</h2>
-      <p className="pt-form-sub">{sub}</p>
+      {sub ? <p className="pt-form-sub">{sub}</p> : null}
       {rowFields ? <div className="pt-form-row">{nameField}{phoneField}</div> : <>{nameField}{phoneField}</>}
-      <label className="pt-field">{selectLabel}
+      <label className="pt-field"><span className={hideLabels ? "pt-sr-only" : undefined}>{selectLabel}</span>
         <select name={selectName} defaultValue={defaultValue}>
           {options.map(([value, label]) => (
             <option key={label} value={value}>{label}</option>
@@ -150,9 +150,9 @@ const COMPARE = [
 ];
 
 const STEPS = [
-  { img: "/images/pt-step1.webp", alt: "Customer showing a gold bangle at the Bharat Gold Buyer counter", title: "Bring Your Gold", sub: "Visit our South Extension branch with the gold items you want tested." },
-  { img: "/images/pt-step2.webp", alt: "Gold bangle inside the Cube Karat Meter during an XRF purity test", title: "Watch the Purity Test", sub: "Our team checks the metal composition in your presence using XRF technology." },
-  { img: "/images/pt-step3.webp", alt: "Team member explaining the purity test results to a customer", title: "Understand the Results", sub: "We explain the estimated karat and gold content. Request a valuation if you wish." },
+  { img: "/images/pt-step-a.webp", alt: "Customer showing a gold bangle at the Bharat Gold Buyer counter", title: "Bring Your Gold", sub: "Visit our South Extension branch with the gold items you want tested." },
+  { img: "/images/pt-step-b.webp", alt: "Gold bangle inside the Cube Karat Meter during an XRF purity test", title: "Watch the Purity Test", sub: "Our team checks the metal composition in your presence using XRF technology." },
+  { img: "/images/pt-step-c.webp", alt: "Team member explaining the purity test results to a customer", title: "Understand the Results", sub: "We explain the estimated karat and gold content. Request a valuation if you wish." },
 ];
 
 function FaqAccordion() {
@@ -181,15 +181,12 @@ export default function GoldPurityTestingPageNew() {
     <div className="dl-page pt-page">
       {/* 1. HERO */}
       <section className="pt-hero">
+        <div className="pt-hero-shade" aria-hidden="true"></div>
         <div className="dl-container pt-hero-inner">
-          <nav className="dl-breadcrumb pt-breadcrumb" aria-label="Breadcrumb">
-            <a href="/">Home</a> <span aria-hidden="true">/</span>{" "}
-            <span aria-current="page">Gold Purity Testing</span>
-          </nav>
           <div className="pt-hero-grid">
             <div className="pt-hero-copy">
               <p className="pt-eyebrow"><PinIcon size={19} /> South Extension, New Delhi</p>
-              <h1 className="pt-hero-title">Gold Purity Testing in <span className="pt-gold">Delhi</span></h1>
+              <h1 className="pt-hero-title"><span className="pt-title-line">Gold Purity Testing</span><span className="pt-title-line">in <span className="pt-gold">Delhi</span></span></h1>
               <p className="pt-hero-sub">Know Your Gold&rsquo;s Purity Without Damage</p>
               <p className="pt-hero-text">
                 Get free gold purity testing using our German Karat Meter. Understand the
@@ -206,13 +203,9 @@ export default function GoldPurityTestingPageNew() {
                 <span><HandshakeIcon /> No Obligation to Sell</span>
               </div>
             </div>
-            <img className="pt-hero-photo" src="/images/pt-hero-machine.webp" width="558" height="674"
-              alt="Cube Karat Meter XRF machine testing a gold bangle, with gold jewellery on a maroon tray"
-              fetchpriority="high" />
             <QuoteForm
               id="pt-hero-form"
               title="Get a Free Quote"
-              sub="Tell us what you want tested."
               selectLabel="Select Service"
               selectName="service"
               defaultValue="Gold Purity Testing"
@@ -235,7 +228,7 @@ export default function GoldPurityTestingPageNew() {
       {/* 2. HOW IT WORKS */}
       <section className="dl-section dl-cream">
         <div className="dl-container pt-split">
-          <img className="pt-split-photo" src="/images/pt-how-machine.webp" width="684" height="618" loading="lazy"
+          <img className="pt-split-photo" src="/images/pt-how-machine.webp" width="636" height="600" loading="lazy"
             alt="Cube Karat Meter with a gold bangle inside and its XRF spectrum on screen" />
           <div className="pt-split-copy">
             <h2 className="dl-h2">How Does a German Karat Meter Work?</h2>
@@ -266,7 +259,7 @@ export default function GoldPurityTestingPageNew() {
       {/* 3. COMPARISON */}
       <section className="dl-section pt-compare-sec">
         <div className="dl-container">
-          <h2 className="dl-h2 pt-center">Karat Meter vs Traditional Gold Testing</h2>
+          <h2 className="dl-h2 pt-center pt-h2-rules"><span aria-hidden="true"></span>Karat Meter vs Traditional Gold Testing<span aria-hidden="true"></span></h2>
           <p className="pt-subtext pt-center">
             Understand the difference between modern XRF testing and the traditional touchstone method.
           </p>
@@ -275,9 +268,9 @@ export default function GoldPurityTestingPageNew() {
               <thead>
                 <tr className="pt-table-photos">
                   <th aria-hidden="true"></th>
-                  <th><img src="/images/pt-compare-xrf.webp" width="636" height="214" loading="lazy"
+                  <th><img src="/images/pt-compare-xrf.webp" width="510" height="197" loading="lazy"
                     alt="Cube Karat Meter XRF machine with gold jewellery on a tray" /></th>
-                  <th><img src="/images/pt-compare-touchstone.webp" width="584" height="214" loading="lazy"
+                  <th><img src="/images/pt-compare-touchstone.webp" width="743" height="197" loading="lazy"
                     alt="Gold bangle beside a traditional touchstone and testing bottle" /></th>
                 </tr>
                 <tr className="pt-table-head">
@@ -367,10 +360,12 @@ export default function GoldPurityTestingPageNew() {
             <h2 className="pt-faq-h2">Gold Purity Testing FAQs</h2>
             <span className="pt-ornament" aria-hidden="true"><i></i>✿<i></i></span>
             <p className="pt-faq-sub">Get answers to common questions about gold testing before you visit.</p>
-            <img className="pt-faq-photo" src="/images/pt-faq-bangle.webp" width="448" height="162" loading="lazy"
+            <img className="pt-faq-photo" src="/images/pt-faq-panel.webp" width="456" height="260" loading="lazy"
               alt="Engraved gold bangle and jeweller’s loupe on maroon velvet" />
-            <WaBtn className="dl-btn-gold pt-faq-wa" children="Ask Us on WhatsApp" />
-            <a className="pt-faq-call" href={`tel:${PHONE}`}><PhoneIcon /> Call {PHONE_D}</a>
+            <div className="pt-faq-actions">
+              <WaBtn className="dl-btn-gold pt-faq-wa" children="Ask Us on WhatsApp" />
+              <a className="pt-faq-call" href={`tel:${PHONE}`}><PhoneIcon /> Call {PHONE_D}</a>
+            </div>
           </div>
           <div className="pt-faq-main">
             <FaqAccordion />
@@ -407,7 +402,7 @@ export default function GoldPurityTestingPageNew() {
               <a href={WA} target="_blank" rel="noreferrer"><WaIcon /> WhatsApp Us</a>
             </p>
             <p className="pt-area-links">
-              <a href="/gold-buyer-in-delhi">Delhi</a>
+              <a href="/sell-gold-in-delhi">Delhi</a>
               <span aria-hidden="true">|</span>
               <a href="/sell-gold-in-south-delhi">South Delhi</a>
               <span aria-hidden="true">|</span>
@@ -423,6 +418,7 @@ export default function GoldPurityTestingPageNew() {
             selectName="item"
             defaultValue=""
             rowFields
+            hideLabels
             options={[
               ["", "Select item type"],
               ["Old Gold Jewellery", "Old Gold Jewellery"],
