@@ -46,7 +46,7 @@ const SERVICE_MENU = [
 
 const LOCATION_MENU = [
   [
-    ["Delhi", "/sell-gold-in-delhi"],
+    ["Delhi", "/gold-buyer-in-delhi"],
     ["South Delhi", "/sell-gold-in-south-delhi"],
     ["South Extension", "/gold-buyer-in-south-extension"],
     ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"],
@@ -420,7 +420,7 @@ export function Footer() {
         <div className="bgb-areas">
           <div className="bgb-areas-label">AREAS WE SERVE</div>
           <div className="bgb-areas-links">
-            <div>{[["Delhi", "/sell-gold-in-delhi"], ["South Delhi", "/sell-gold-in-south-delhi"], ["South Extension", "/gold-buyer-in-south-extension"], ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"], ["Defence Colony", "/gold-buyer-in-defence-colony"]].map(([label, href]) => <a key={label} href={href}><span className="bgb-ico" aria-hidden="true">📍</span>{label}</a>)}</div>
+            <div>{[["Delhi", "/gold-buyer-in-delhi"], ["South Delhi", "/sell-gold-in-south-delhi"], ["South Extension", "/gold-buyer-in-south-extension"], ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"], ["Defence Colony", "/gold-buyer-in-defence-colony"]].map(([label, href]) => <a key={label} href={href}><span className="bgb-ico" aria-hidden="true">📍</span>{label}</a>)}</div>
             <div>{[["Greater Kailash", "/gold-buyer-in-greater-kailash"], ["Saket", "/gold-buyer-in-saket"], ["Kotla Mubarakpur", "/gold-buyer-in-kotla-mubarakpur"], ["Hauz Khas", "/gold-buyer-in-hauz-khas"]].map(([label, href]) => <a key={label} href={href}><span className="bgb-ico" aria-hidden="true">📍</span>{label}</a>)}</div>
           </div>
           <a className="bgb-view-areas" href="/our-locations">View All Areas →</a>

@@ -4,7 +4,7 @@ Base: https://www.bharatgoldbuyer.com
 
 | # | Target keyword | Page (clean URL) |
 |---|---|---|
-| 1 | Gold buyer in Delhi | `/sell-gold-in-delhi` |
+| 1 | Gold buyer in Delhi | `/gold-buyer-in-delhi` |
 | 2 | Best gold buyer in Delhi | `/best-gold-buyer-in-delhi` |
 | 3 | Old gold buyer in Delhi | `/old-gold-buyer-in-delhi` |
 | 4 | Gold buyer near me | `/gold-buyer-near-me` |
@@ -24,7 +24,7 @@ Base: https://www.bharatgoldbuyer.com
 | 18 | Gold buyer in Nehru Place | `/gold-buyer-in-nehru-place` |
 | 19 | Gold buyer in Kalkaji | `/gold-buyer-in-kalkaji` |
 | 20 | Gold buyer in Malviya Nagar | `/gold-buyer-in-malviya-nagar` |
-| 21 | Sell gold in Delhi | `/sell-gold-in-delhi` |
+| 21 | Sell gold in Delhi | `/gold-buyer-in-delhi` |
 | 22 | Sell old gold | `/sell-old-gold` |
 | 23 | Sell broken gold jewellery | `/sell-broken-gold` |
 | 24 | Scrap gold buyer | `/scrap-gold-buyer` |

@@ -407,7 +407,7 @@ export default function GoldPurityTestingPageNew() {
               <a href={WA} target="_blank" rel="noreferrer"><WaIcon /> WhatsApp Us</a>
             </p>
             <p className="pt-area-links">
-              <a href="/sell-gold-in-delhi">Delhi</a>
+              <a href="/gold-buyer-in-delhi">Delhi</a>
               <span aria-hidden="true">|</span>
               <a href="/sell-gold-in-south-delhi">South Delhi</a>
               <span aria-hidden="true">|</span>

@@ -119,7 +119,7 @@ const BUY = [
 ];
 
 const AREAS = [
-  ["Delhi", "/sell-gold-in-delhi"],
+  ["Delhi", "/gold-buyer-in-delhi"],
   ["South Delhi", "/sell-gold-in-south-delhi"],
   ["South Extension", "/gold-buyer-in-south-extension"],
   ["Lajpat Nagar", "/gold-buyer-in-lajpat-nagar"],

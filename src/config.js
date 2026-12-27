@@ -41,7 +41,7 @@ export const IMG = {
 // Area pages \u2014 customers travel FROM these areas to our ONE branch in
 // South Extension. We have no branch in these areas and never claim one.
 export const AREAS = [
-  ["sell-gold-in-delhi", "Delhi"],
+  ["gold-buyer-in-delhi", "Delhi"],
   ["sell-gold-in-south-delhi", "South Delhi"],
   ["gold-buyer-in-south-extension", "South Extension"],
   ["gold-buyer-in-south-extension-part-1", "South Extension Part I"],

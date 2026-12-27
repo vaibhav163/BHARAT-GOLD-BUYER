@@ -59,7 +59,7 @@
    ]
   }
  ],
- "redirects": [
+ "redirects": [ { "source": "/sell-gold-in-delhi", "destination": "/gold-buyer-in-delhi", "statusCode": 301 },
   {
    "source": "/home",
    "destination": "/",

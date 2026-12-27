@@ -215,10 +215,10 @@ export const ROUTES = [
     [bc([["Home", ""], ["Gold Valuation", "gold-valuation"]]), faqLd(VALUATION_FAQS), serviceLd("Gold Valuation")], { priority: "0.8" }),
 
   // ----- area pages (single branch in South Extension) -----
-  R("/sell-gold-in-delhi", "Gold Buyer in Delhi | Sell Gold — Bharat Gold Buyer (South Extension Branch)",
-    "Sell gold in Delhi at Bharat Gold Buyer, South Extension. German Karat Meter testing, transparent valuation & instant payment. Call +91 9990780499.",
+  R("/gold-buyer-in-delhi", "Gold Buyer in Delhi | Sell Old Gold for Cash | Bharat Gold Buyer",
+    "Sell old gold for cash at Bharat Gold Buyer in Delhi. Get competitive gold buying rates, free purity testing and instant payment. Call +91 9990780499.",
     <DelhiGoldBuyerPage />,
-    [bc([["Home", ""], ["Our Locations", "our-locations"], ["Delhi", "sell-gold-in-delhi"]]), faqLd(DELHI_FAQS)],
+    [bc([["Home", ""], ["Our Locations", "our-locations"], ["Delhi", "gold-buyer-in-delhi"]]), faqLd(DELHI_FAQS)],
     { priority: "0.9" }),
 
   R("/sell-gold-in-south-delhi", "Sell Gold in South Delhi | Trusted Gold Buyer — Bharat Gold Buyer, South Extension",
