@@ -391,7 +391,7 @@ export function Footer() {
         <div className="bgb-foot-grid">
           <div className="bgb-foot-col bgb-foot-brand">
             <div className="footer-logo-row">
-              <img src="/img/logo-96.png" alt="Bharat Gold Buyer logo" width="46" height="46" />
+              <img src="/images/logo.png" alt="Bharat Gold Buyer logo" width="46" height="46" style={{ borderRadius: "50%", objectFit: "cover" }} />
               <div className="footer-brand">Bharat Gold Buyer<small>SONA LAO, PAISE PAO</small></div>
             </div>
             <p>Sona Lao, Paise Pao. We buy gold, silver, diamonds and coins with free German Karat Meter purity testing, transparent valuation and convenient payment at our South Extension branch in New Delhi.</p>
