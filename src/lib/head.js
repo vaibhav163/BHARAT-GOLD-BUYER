@@ -11,8 +11,8 @@ export function esc(s) {
 
 // Builds the <head> in the v2 site's order/format, but with CLEAN canonical
 // URLs (no .html). route.path is the clean path ("/" for home).
-export function buildHead({ title, desc, path, ogtype = "website", schemas = [] }) {
-  const url = DOMAIN + path;
+export function buildHead({ title, desc, path, ogtype = "website", schemas = [], image, imageAlt }) {
+  const url = DOMAIN + path; const ogImage = image ? DOMAIN + image : DOMAIN + "/images/og-image.jpg"; const ogImageMeta = image ? ['<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">', '<meta property="og:image:alt" content="' + esc(imageAlt || "Bharat Gold Buyer logo") + '">'].join(" ") : "";
   const ld = JSON.stringify(graphLd(schemas), null, 1);
   const gtmScript = GTM ? `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM}');</script>\n` : "";
   const verifyMeta = GVERIFY ? `<meta name="google-site-verification" content="${GVERIFY}">\n` : "";
@@ -38,13 +38,13 @@ ${gtmScript}<script type="text/javascript">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${DOMAIN}/images/og-image.jpg">
+<meta property="og:image" content="${ogImage}">${ogImageMeta}
 <meta property="og:site_name" content="${NAME}">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${DOMAIN}/images/og-image.jpg">
+<meta name="twitter:image" content="${ogImage}">
 <link rel="icon" href="/favicon.ico?v=20261221" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=20261221">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261221">
