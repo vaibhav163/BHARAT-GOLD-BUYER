@@ -1,6 +1,6 @@
 import React from "react";
 import { STREET, CITY, PIN, PHONE_D, HOURS_D } from "./config.js";
-import { faqLd, breadcrumbLd, serviceLd, websiteLd } from "./lib/schema.js";
+import { faqLd, breadcrumbLd, serviceLd, websiteLd, organizationLd, webpageLd } from "./lib/schema.js";
 import { CORE_FAQS, HOME_FAQS, BLOGS } from "./data/core.js";
 import HomePage from "./pages/Home.jsx";
 import {
@@ -65,7 +65,7 @@ const R = (path, title, desc, element, schemas, extra = {}) => ({
 export const ROUTES = [
   R("/", "Sell Gold, Silver & Diamonds for Cash | Bharat Gold Buyer",
     "Sell old gold, silver, diamonds & coins in Delhi. Release pledged gold, silver & diamonds. Free valuation, instant payment. Call +91 9990780499.",
-    <HomePage />, [websiteLd(), faqLd(HOME_FAQS), bc([["Home", ""]])], { popup: false, priority: "1.0" }), // hero already has quote form; popup covered it (preview 2026-12-18)
+    <HomePage />, [websiteLd(), organizationLd(), webpageLd(), faqLd(HOME_FAQS), { ...bc([["Home", ""]]), "@id": "https://www.bharatgoldbuyer.com/#breadcrumb" }], { popup: false, priority: "1.0" }), // hero already has quote form; popup covered it (preview 2026-12-18)
 
   R("/about", "About Us | Bharat Gold Buyer — Trusted Gold Buyer in South Extension, Delhi",
     "Bharat Gold Buyer at Wazir Nagar, South Extension buys gold, silver, diamonds & coins with German Karat Meter testing, transparent valuation and instant payment. Know who you're selling to.",
