@@ -38,9 +38,9 @@ export function localBusiness() {
     areaServed: [
       "South Extension", "South Delhi", "Lajpat Nagar", "Greater Kailash",
       "Defence Colony", "Saket", "Kotla Mubarakpur", "Hauz Khas",
-      "Nehru Place", "Kalkaji", "Malviya Nagar", "Delhi", "Delhi NCR",
+      "Nehru Place", "Kalkaji", "Malviya Nagar", "Green Park", "Sarita Vihar", "Okhla", "Delhi", "Delhi NCR",
     ].map((n) => ({ "@type": "Place", name: n })),
-    sameAs: [],
+    description: "Bharat Gold Buyer in Delhi buys old gold, silver, diamonds, jewellery, coins and bars. We provide free gold purity testing, transparent valuation, instant payment and pledged jewellery release assistance.", contactPoint: [{ "@type": "ContactPoint", telephone: "+91-9990780499", contactType: "customer service", areaServed: "IN" }, { "@type": "ContactPoint", telephone: "+91-9821598950", contactType: "customer service", areaServed: "IN" }], sameAs: [],
   };
 }
 
