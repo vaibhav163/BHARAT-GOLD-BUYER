@@ -79,6 +79,6 @@ export function serviceLd(name, areaServed = "South Delhi") {
 }
 
 // Wraps page schemas into the @graph document used in <head>, LB first (as v2).
-export function graphLd(schemas) {
+export function websiteLd() { return { "@type": "WebSite", "@id": DOMAIN + "/#website", url: DOMAIN + "/", name: NAME, description: "Bharat Gold Buyer in Delhi buys old gold, silver, diamonds, jewellery, coins and bars. We provide free gold purity testing, transparent valuation, instant payment and pledged jewellery release assistance.", inLanguage: "en-IN", publisher: { "@id": DOMAIN + "/#localbusiness" } }; } export function graphLd(schemas) {
   return { "@context": "https://schema.org", "@graph": [localBusiness(), ...schemas] };
 }
