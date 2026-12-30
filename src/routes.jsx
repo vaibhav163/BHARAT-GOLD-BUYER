@@ -56,7 +56,7 @@ const areaFaqs = (area) => [
 const R = (path, title, desc, element, schemas, extra = {}) => ({
   path,
   file: path === "/" ? "index.html" : path.slice(1) + "/index.html",
-  head: { title, desc, path, ogtype: extra.ogtype || "website", schemas },
+  head: { title, desc, path, ogtype: extra.ogtype || "website", schemas, image: extra.image, imageAlt: extra.imageAlt },
   element,
   popup: !!extra.popup,
   priority: extra.priority || "0.7",
@@ -65,7 +65,7 @@ const R = (path, title, desc, element, schemas, extra = {}) => ({
 export const ROUTES = [
   R("/", "Sell Gold, Silver & Diamonds for Cash | Bharat Gold Buyer",
     "Sell old gold, silver, diamonds & coins in Delhi. Release pledged gold, silver & diamonds. Free valuation, instant payment. Call +91 9990780499.",
-    <HomePage />, [websiteLd(), organizationLd(), webpageLd(), faqLd(HOME_FAQS), { ...bc([["Home", ""]]), "@id": "https://www.bharatgoldbuyer.com/#breadcrumb" }], { popup: false, priority: "1.0" }), // hero already has quote form; popup covered it (preview 2026-12-18)
+    <HomePage />, [websiteLd(), organizationLd(), webpageLd(), faqLd(HOME_FAQS), { ...bc([["Home", ""]]), "@id": "https://www.bharatgoldbuyer.com/#breadcrumb" }], { popup: false, priority: "1.0", image: "/images/og-image-home.jpg", imageAlt: "Bharat Gold Buyer logo" }), // hero already has quote form; popup covered it (preview 2026-12-18)
 
   R("/about", "About Us | Bharat Gold Buyer — Trusted Gold Buyer in South Extension, Delhi",
     "Bharat Gold Buyer at Wazir Nagar, South Extension buys gold, silver, diamonds & coins with German Karat Meter testing, transparent valuation and instant payment. Know who you're selling to.",
