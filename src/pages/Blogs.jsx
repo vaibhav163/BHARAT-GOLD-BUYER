@@ -83,7 +83,7 @@ const BUCKET_OF = {
   "blog-how-to-check-gold-purity-at-home": "Gold Purity Testing",
   "does-old-gold-jewellery-lose-value-after-20-30-years": "Gold Rates & Valuation",
   "blog-how-gold-price-is-calculated": "Gold Rates & Valuation",
-  "blog-why-gold-prices-are-high": "Gold Rates & Valuation",
+
   "blog-best-time-to-sell-old-gold": "Gold Rates & Valuation",
   "blog-documents-needed-to-sell-gold": "Documents & Safety",
 };

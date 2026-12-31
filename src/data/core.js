@@ -457,7 +457,7 @@ export const BLOGS = [
       "Before visiting a gold buyer, check the latest 22K and 24K benchmark rates per gram on <a href=\"https://www.ibjarates.com/\" target=\"_blank\" rel=\"noopener\">IBJA gold rates</a>. Our <a href=\"/gold-rate-today\">gold rate today in Delhi</a> page explains how the payout is calculated. Call the buyer for the current buying rate rather than assuming the benchmark is the amount you will receive.",
       "<h3>Is the gold selling rate different from the buying rate?</h3>",
       "Yes. The retail price of new gold jewellery and the price offered for old gold are not necessarily the same. Gold buyers may apply different buying rates depending on their pricing policy, costs and margins. Always ask which rate is being applied to your jewellery before agreeing to a sale.",
-      "<strong>Read Also:</strong> <a href=\"/blog-why-gold-prices-are-high\">Why Gold Prices Are at an All-Time High</a>",
+      
       "## 2. Know the Purity of Your Gold Jewellery",
       "Not all gold jewellery contains the same amount of pure gold. A traditional gold bangle may be made of 22K gold, while a diamond ring or designer necklace may contain 18K gold. Even if two pieces weigh exactly the same, their resale value can be different.",
       "<table><thead><tr><th>Gold purity</th><th>Gold content</th><th>Common fineness mark</th></tr></thead><tbody><tr><td>24K (999 gold)</td><td>99.9%</td><td>999</td></tr><tr><td>22K</td><td>91.6%</td><td>916</td></tr><tr><td>18K</td><td>75%</td><td>750</td></tr><tr><td>14K</td><td>58.5%</td><td>585</td></tr></tbody></table>",
