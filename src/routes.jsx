@@ -1,3 +1,4 @@
+// meta
 import React from "react";
 import { STREET, CITY, PIN, PHONE_D, HOURS_D } from "./config.js";
 import { faqLd, breadcrumbLd, serviceLd, websiteLd, organizationLd, webpageLd } from "./lib/schema.js";
