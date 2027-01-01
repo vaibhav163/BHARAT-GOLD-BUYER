@@ -180,8 +180,8 @@ export const ROUTES = [
     "Looking for the best gold buyer near you in South Delhi? How to choose a nearby buyer — machine testing, the day's rate, instant cash & red flags. South Extension branch.",
     <GoldBuyerNearMePage />, [bc([["Home", ""], ["Gold Buyer Near Me", "gold-buyer-near-me"]]), faqLd([F[9]])], { priority: "0.9" }),
 
-  R("/best-gold-buyer-in-delhi", "Best Gold Buyer in Delhi | Judge the Process, Not the Claim — Bharat Gold Buyer",
-    "What 'best gold buyer in Delhi' should actually mean: German Karat Meter testing in front of you, the day's rate, explained calculation, instant payment & documentation.",
+  R("/best-gold-buyer-in-delhi", "Best & Trusted Gold Buyer in Delhi NCR | Bharat Gold Buyer",
+    "Get the best value for your old gold! Choose a trusted gold buyer in Delhi NCR for free purity testing, transparent rates & instant payment. Call Now!",
     <BestGoldBuyerDelhiPage />, [bc([["Home", ""], ["Best Gold Buyer in Delhi", "best-gold-buyer-in-delhi"]]), faqLd([F[1], F[2], F[3], F[4]])], { priority: "0.8" }),
 
   R("/old-gold-buyer-in-delhi", "Old Gold Buyer in Delhi | Sell Old & Inherited Gold — Bharat Gold Buyer",
